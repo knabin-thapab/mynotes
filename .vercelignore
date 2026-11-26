@@ -1,0 +1,8 @@
+_sources
+*.zip
+*.pdf
+.aistudio
+.gemini
+node_modules
+.env*
+!.env.example
