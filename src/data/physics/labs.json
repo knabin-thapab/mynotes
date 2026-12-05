@@ -1,0 +1,385 @@
+{
+  "subject": "Engineering Physics (SH 402 / SH 102)",
+  "practicalMarks": 25,
+  "labs": [
+    {
+      "id": "lab-1-bar-pendulum",
+      "number": 1,
+      "title": "Acceleration Due to Gravity (g) and Radius of Gyration (k) Using Bar Pendulum",
+      "unitRef": 1,
+      "topicId": "osc-physical-pendulum",
+      "aim": "To determine the acceleration due to gravity (g) and the radius of gyration (k) of a uniform metallic bar about its centre of gravity using a bar pendulum.",
+      "apparatus": [
+        "Uniform metallic bar pendulum with holes drilled symmetrically about CG",
+        "Knife-edge rigid wall bracket",
+        "Stopwatch (least count 0.1 s or 0.01 s)",
+        "Meter scale",
+        "Spirit level"
+      ],
+      "theoryFormula": "g = \\frac{4\\pi^2 l}{T^2}, \\qquad l = h + \\frac{k^2}{h}, \\qquad k = \\sqrt{h_1 h_2}",
+      "procedure": [
+        "Balance the bar horizontally on a knife-edge to locate and mark its centre of gravity (G).",
+        "Suspend the bar from the first hole on side A, measure distance h from G, and set it into small-amplitude oscillation (< 5°).",
+        "Record the time for 20 complete oscillations twice using a stopwatch and calculate the mean time period T.",
+        "Repeat for all holes on side A and then symmetrically on side B.",
+        "Plot a smooth graph of T (y-axis) versus distance from G (x-axis, +ve on one side and -ve on the other).",
+        "Draw a horizontal line cutting the two symmetric branches at four collinear points A, B, C, D; measure l = AC = BD and h1, h2 to compute g and k."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Side of G", "Hole No.", "Distance from G, h (cm)", "Time for 20 osc t1 (s)", "Time for 20 osc t2 (s)", "Mean t (s)", "Period T = t/20 (s)"]
+      },
+      "calculation": "Read equivalent length l = AC = BD from the T vs h graph at a chosen T. Compute g = 4π²l/T² (in m/s²) and radius of gyration k = √(h1 × h2) (or from minimum T_min: k = l_min / 2).",
+      "precautions": [
+        "Keep angular amplitude small (< 5°) so sinθ ≈ θ holds.",
+        "Ensure the knife-edge is horizontal and rigid with zero wobble.",
+        "Use a vertical reference mark at the mean position to count oscillations accurately."
+      ],
+      "vivaQuestions": [
+        { "q": "Why are there four collinear points with the same time period?", "a": "Because l = h + k²/h is a quadratic in h giving two positive roots h1 and h2 on each side of the CG." },
+        { "q": "When is the time period of a bar pendulum minimum?", "a": "When the distance of suspension from CG equals the radius of gyration (h = k), giving T_min = 2π√(2k/g)." },
+        { "q": "What happens to T if the pendulum is suspended at its CG?", "a": "h = 0, so restoring torque is zero and T becomes infinite (it does not oscillate)." }
+      ]
+    },
+    {
+      "id": "lab-2-torsional-pendulum",
+      "number": 2,
+      "title": "Modulus of Rigidity (η) of a Wire Using Torsional Pendulum",
+      "unitRef": 1,
+      "topicId": "osc-torsional-pendulum",
+      "aim": "To determine the modulus of rigidity (η) of the material of a metallic wire by torsional oscillations of a circular disc.",
+      "apparatus": [
+        "Torsional pendulum (uniform circular brass/iron disc + test wire)",
+        "Rigid chuck/clamp support",
+        "Stopwatch",
+        "Screw gauge (for wire diameter)",
+        "Vernier calipers (for disc diameter)",
+        "Meter scale and physical balance"
+      ],
+      "theoryFormula": "\\eta = \\frac{8\\pi I L}{T^2 r^4}, \\qquad I = \\frac{1}{2} M R^2",
+      "procedure": [
+        "Measure the mass M and diameter D (= 2R) of the circular disc to calculate its moment of inertia I = ½MR².",
+        "Measure the diameter d (= 2r) of the suspension wire at 5 different places along two perpendicular directions using a screw gauge.",
+        "Clamp the wire firmly to a fixed length L (say 60 cm) and mark a reference line on the disc.",
+        "Give a small horizontal twist to the disc (avoiding lateral pendulum swing) and measure the time for 20 oscillations twice to find T.",
+        "Repeat for 4–5 different lengths L of the wire and find the mean L/T²."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Trial", "Length of wire L (cm)", "Time for 20 osc t1 (s)", "Time for 20 osc t2 (s)", "Mean t (s)", "Period T (s)", "L / T² (m/s²)"]
+      },
+      "calculation": "Compute mean wire radius r = d/2 (in m), I = ½MR² (in kg·m²), and substitute mean L/T² into η = 8π I (L/T²) / r⁴ (in N/m²).",
+      "precautions": [
+        "Ensure pure torsional oscillation without lateral swinging.",
+        "Measure wire radius r very carefully because η depends on r⁴.",
+        "Keep the twist within the elastic limit of the wire."
+      ],
+      "vivaQuestions": [
+        { "q": "Why is the time period of a torsional pendulum independent of amplitude even for large twists?", "a": "Because restoring torque τ = -Cθ is strictly linear within the elastic limit without any sinθ ≈ θ approximation." },
+        { "q": "Why must the wire radius be measured at multiple places?", "a": "Because radius appears as r⁴ in the formula, so a 1% error in r causes a 4% error in η." }
+      ]
+    },
+    {
+      "id": "lab-3-sonometer-ac",
+      "number": 3,
+      "title": "Frequency of AC Mains / Tuning Fork Using Sonometer",
+      "unitRef": 2,
+      "topicId": "acoustics-progressive-wave",
+      "aim": "To determine the frequency of alternating current (AC) mains (or an unknown tuning fork) using a sonometer and a horseshoe/electromagnet.",
+      "apparatus": [
+        "Sonometer with steel/brass wire and two movable bridges",
+        "Step-down transformer (6V AC) and electromagnet (or tuning fork)",
+        "Slotted weights with hanger",
+        "Paper rider",
+        "Screw gauge / balance"
+      ],
+      "theoryFormula": "f = \\frac{1}{2 l}\\sqrt{\\frac{T}{\\mu}}, \\qquad f_{\\text{AC}} = \\frac{f_{\\text{wire}}}{2} \\; (\\text{if non-magnetized}) \\text{ or } f_{\\text{wire}} \\; (\\text{if DC-biased/magnetized})",
+      "procedure": [
+        "Place a known mass M on the hanger so tension T = Mg.",
+        "Position the electromagnet close to the center of the steel wire and energize it with 6V AC (or strike the tuning fork and place its stem on the sonometer box).",
+        "Place a small V-shaped paper rider on the middle of the wire between the bridges.",
+        "Adjust the bridge separation l until the paper rider vibrates violently and falls off (resonance).",
+        "Measure resonant length l and repeat for increasing and decreasing lengths with 4 different tensions T."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Load M (kg)", "Tension T = Mg (N)", "Resonant length l1 (cm)", "Resonant length l2 (cm)", "Mean l (m)", "f = (1/2l)√(T/μ) (Hz)"]
+      },
+      "calculation": "Determine linear mass density μ of the wire (kg/m) and compute f = (1/2l)√(T/μ) for each load; take mean.",
+      "precautions": [
+        "Ensure the pulley is frictionless so T = Mg accurately.",
+        "Avoid kinks in the sonometer wire.",
+        "Place the paper rider exactly midway between the two bridges."
+      ],
+      "vivaQuestions": [
+        { "q": "Why does a steel wire vibrate at twice the AC frequency when excited by an unpolarized AC electromagnet?", "a": "Because the wire is attracted during both positive and negative half-cycles of AC, experiencing two magnetic pulls per AC cycle." },
+        { "q": "What is the purpose of the hollow wooden box in a sonometer?", "a": "It acts as a sounding board, setting a large volume of air into forced vibration to amplify the sound." }
+      ]
+    },
+    {
+      "id": "lab-4-newtons-rings",
+      "number": 4,
+      "title": "Wavelength of Sodium Light Using Newton's Rings",
+      "unitRef": 4,
+      "topicId": "optics-interference",
+      "aim": "To determine the wavelength (λ) of monochromatic sodium light using Newton's rings apparatus.",
+      "apparatus": [
+        "Newton's rings apparatus (plano-convex lens of large R on optically flat glass plate)",
+        "Sodium vapor lamp",
+        "45° inclined glass plate beam splitter",
+        "Travelling microscope with micrometer scale",
+        "Converging lens"
+      ],
+      "theoryFormula": "\\lambda = \\frac{D_{n+p}^2 - D_n^2}{4 p R}",
+      "procedure": [
+        "Clean the glass plate and plano-convex lens thoroughly and place them in contact inside the frame.",
+        "Illuminate the setup with parallel sodium light reflected downward by the 45° glass plate.",
+        "Focus the travelling microscope on the center where concentric dark and bright rings with a dark central spot are clearly seen.",
+        "Move the crosswire to the 20th dark ring on the left side and take the reading; move inward reading every 2nd dark ring (18th, 16th, ..., 4th).",
+        "Cross the center and record readings for the corresponding dark rings on the right side (4th, 6th, ..., 20th).",
+        "Compute ring diameters D_n = |Left_n - Right_n| and plot D_n² vs n (or take mean D²_{n+p} - D²_n) to find λ."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Ring order n", "Microscope Left (cm)", "Microscope Right (cm)", "Diameter D_n (cm)", "D_n² (cm²)", "D²_{n+p} - D²_n (cm²)"]
+      },
+      "calculation": "Using known radius of curvature R of the plano-convex lens and p = 8 or 10, compute λ = (D²_{n+p} - D²_n) / (4 p R).",
+      "precautions": [
+        "Move the travelling microscope in one direction only to avoid backlash error.",
+        "Ensure the lens and glass plate surfaces are dust-free.",
+        "Keep the crosswire tangential to the center of each dark ring."
+      ],
+      "vivaQuestions": [
+        { "q": "Why is the central spot dark in reflected Newton's rings?", "a": "At the point of contact t = 0, but reflection at the denser lower glass plate introduces a π phase shift (λ/2 path difference), causing destructive interference." },
+        { "q": "Why do the rings get closer as the order increases?", "a": "Because D_n ∝ √n, so the radial spacing Δr ∝ √(n+1) - √n decreases as n increases." }
+      ]
+    },
+    {
+      "id": "lab-5-diffraction-grating",
+      "number": 5,
+      "title": "Wavelength of Light Using Plane Transmission Diffraction Grating",
+      "unitRef": 4,
+      "topicId": "optics-diffraction",
+      "aim": "To determine the wavelength of spectral lines (e.g., sodium or mercury lamp) using a plane transmission diffraction grating and spectrometer.",
+      "apparatus": [
+        "Spectrometer with collimator, prism table, and telescope",
+        "Plane transmission diffraction grating (e.g., 15,000 lines/inch or 6000 lines/cm)",
+        "Sodium / Mercury vapor lamp",
+        "Spirit level and reading lens"
+      ],
+      "theoryFormula": "d \\sin\\theta = m \\lambda, \\qquad d = \\frac{1}{N_{\\text{lines/m}}}",
+      "procedure": [
+        "Level the spectrometer and adjust the telescope for parallel rays (Schuster's method) and narrow slit.",
+        "Align the telescope with the direct collimator beam and note the zero reading.",
+        "Rotate the telescope by 90° and mount the grating on the prism table so the reflected slit image coincides with the crosswire (45° incidence), then turn the table by 45° so light falls normally on the grating.",
+        "Rotate the telescope to the left and right of the direct beam to record angular positions of the 1st-order (m = 1) and 2nd-order (m = 2) spectral lines.",
+        "Calculate θ = |θ_left - θ_right| / 2 and compute λ = (d sinθ) / m."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Order m", "Color / Line", "Left Vernier θ_L", "Right Vernier θ_R", "2θ = |θ_L - θ_R|", "θ", "λ = d sinθ / m (nm)"]
+      },
+      "calculation": "Convert lines per cm (or per inch) to grating element d = 1/N (in m), then λ = d sinθ / m.",
+      "precautions": [
+        "Ensure light falls normally on the grating surface.",
+        "Read both Verniers V1 and V2 to eliminate eccentricity error.",
+        "Handle the grating only by its edges."
+      ],
+      "vivaQuestions": [
+        { "q": "Why is the central maximum white when white light is used?", "a": "At θ = 0° (m = 0), path difference d sin0° = 0 for all wavelengths, so all colors interfere constructively at the center." },
+        { "q": "What is grating element d?", "a": "The distance between the centers of two consecutive slits (transparent + opaque width), d = 1 / (lines per unit length)." }
+      ]
+    },
+    {
+      "id": "lab-6-polarimeter",
+      "number": 6,
+      "title": "Specific Rotation of Sugar Solution Using Polarimeter",
+      "unitRef": 4,
+      "topicId": "optics-polarization",
+      "aim": "To determine the specific rotation of cane sugar solution using a Laurent's half-shade (or biquartz) polarimeter.",
+      "apparatus": [
+        "Laurent's half-shade polarimeter",
+        "Sodium lamp",
+        "Polarimeter glass tube (length 20 cm = 2 dm)",
+        "Cane sugar, distilled water, measuring flask, and balance"
+      ],
+      "theoryFormula": "S = \\frac{\\theta}{l \\cdot c}",
+      "procedure": [
+        "Fill the polarimeter tube with distilled water (zero concentration), place it in the trough, and focus the eyepiece on the half-shade plate.",
+        "Rotate the analyzer until both halves of the field of view appear equally bright (or equally dark) and record the zero reading θ0.",
+        "Prepare sugar solutions of known concentrations (e.g., 5%, 10%, 15%, 20% in g/cm³).",
+        "Rinse and fill the tube with each sugar solution (avoiding air bubbles), find the equal-brightness position θ1, and compute optical rotation θ = θ1 - θ0.",
+        "Plot θ vs concentration c and calculate specific rotation S = slope / l (with l in dm)."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Concentration c (g/cm³)", "Analyzer reading clockwise", "Analyzer reading anti-clockwise", "Mean θ1 (°)", "Rotation θ = θ1 - θ0 (°)", "S = θ/(l·c)"]
+      },
+      "calculation": "Using tube length l in decimeters (e.g., 20 cm = 2 dm) and c in g/cm³, calculate S = θ / (l · c).",
+      "precautions": [
+        "Remove all air bubbles from the polarimeter tube (trap them in the side bulb).",
+        "Clean the end glass plates before every reading.",
+        "Use monochromatic sodium light for Laurent's half-shade polarimeter."
+      ],
+      "vivaQuestions": [
+        { "q": "What is the role of the half-shade plate?", "a": "It divides the field of view into two halves so the eye can detect equal brightness much more sensitively than total darkness." },
+        { "q": "What is the SI-style unit of specific rotation used in labs?", "a": "Degrees per decimeter per (g/cm³), i.e., ° dm⁻¹ (g/cm³)⁻¹." }
+      ]
+    },
+    {
+      "id": "lab-7-nodal-slide",
+      "number": 7,
+      "title": "Equivalent Focal Length and Cardinal Points of Two-Lens System",
+      "unitRef": 4,
+      "topicId": "optics-geometrical",
+      "aim": "To determine the equivalent focal length and positions of principal and focal points of a coaxial combination of two convex lenses using a nodal slide assembly.",
+      "apparatus": [
+        "Optical bench with uprights",
+        "Nodal slide carriage with two thin convex lenses",
+        "Illuminated cross-slit object",
+        "Plane mirror"
+      ],
+      "theoryFormula": "\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2} - \\frac{d}{f_1 f_2}, \\qquad \\alpha_1 = \\frac{Fd}{f_2}, \\quad \\alpha_2 = -\\frac{Fd}{f_1}",
+      "procedure": [
+        "Mount the two lenses on the nodal slide at a fixed separation d.",
+        "Place the plane mirror behind the nodal slide and adjust the carriage until a sharp inverted image of the cross-slit forms right beside the slit.",
+        "Rotate the nodal slide slightly about its vertical axis; adjust the lens carriage relative to the rotation axis until the image shows no lateral shift (nodal point N1 coincides with rotation axis).",
+        "Measure the distance from the rotation axis to the slit (gives F) and to L1 (gives α1).",
+        "Turn the nodal slide by 180° and repeat to find the second focal length and α2."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Face toward slit", "Slit position (cm)", "Axis position (cm)", "L1 / L2 position (cm)", "Equivalent F (cm)", "Principal point shift α (cm)"]
+      },
+      "calculation": "Compare measured F, α1, and α2 with theoretical values from 1/F = 1/f1 + 1/f2 - d/(f1 f2).",
+      "precautions": [
+        "Ensure the optical axes of both lenses and the slit are at the same height.",
+        "Rotate the nodal slide through only small angles (~5°) when checking for no lateral shift."
+      ],
+      "vivaQuestions": [
+        { "q": "When do nodal points coincide with principal points?", "a": "Whenever the media on both sides of the optical system have the same refractive index (e.g., air on both sides)." }
+      ]
+    },
+    {
+      "id": "lab-8-rc-time-constant",
+      "number": 8,
+      "title": "Charging & Discharging of a Capacitor in RC Circuit",
+      "unitRef": 5,
+      "topicId": "electro-capacitors-rc",
+      "aim": "To study the exponential charging and discharging of a capacitor through a resistor and determine the capacitive time constant τ = RC.",
+      "apparatus": [
+        "DC power supply (10–12 V)",
+        "High-value resistor R (e.g., 100 kΩ)",
+        "Electrolytic capacitor C (e.g., 470 μF or 1000 μF)",
+        "High-impedance digital voltmeter",
+        "Two-way switch and stopwatch"
+      ],
+      "theoryFormula": "V_c(t) = V_0\\left(1 - e^{-t/RC}\\right) \\; (\\text{charging}), \\qquad V_c(t) = V_0 e^{-t/RC} \\; (\\text{discharging}), \\qquad \\tau = RC",
+      "procedure": [
+        "Connect the DC supply, two-way switch, resistor R, and capacitor C in series with the voltmeter across C.",
+        "Throw the switch to the charging position and start the stopwatch simultaneously; record V_c every 10 s until V_c saturates near V0.",
+        "Switch to the discharging position (shorting supply out) and record V_c every 10 s as it decays toward 0.",
+        "Plot V_c vs t for both curves and find τ as the time when V_c = 0.632 V0 (charging) or 0.368 V0 (discharging), and compare with RC."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Time t (s)", "Charging Voltage V_c (V)", "Discharging Voltage V_c (V)", "ln(V0 / V_c) (discharging)"]
+      },
+      "calculation": "Plot ln(V0/V_c) vs t during discharging; slope = 1/τ, hence τ = 1/slope and C = τ/R.",
+      "precautions": [
+        "Observe correct polarity for electrolytic capacitors.",
+        "Short-circuit the capacitor briefly before starting a fresh charging run."
+      ],
+      "vivaQuestions": [
+        { "q": "What is the physical meaning of capacitive time constant τ = RC?", "a": "It is the time required for the capacitor charge/voltage to reach 63.2% of its final value during charging, or decay to 36.8% during discharging." }
+      ]
+    },
+    {
+      "id": "lab-9-lcr-resonance",
+      "number": 9,
+      "title": "Series LCR Resonance Curve & Quality Factor",
+      "unitRef": 1,
+      "topicId": "osc-forced-oscillation-resonance",
+      "aim": "To plot the frequency response (current vs frequency) of a series LCR circuit and determine the resonant frequency f_r, bandwidth Δf, and quality factor Q.",
+      "apparatus": [
+        "Audio/function generator (AC source)",
+        "Inductor coil L, standard capacitor C, and non-inductive resistor R",
+        "AC milliammeter and AC voltmeter"
+      ],
+      "theoryFormula": "f_r = \\frac{1}{2\\pi\\sqrt{LC}}, \\qquad Q = \\frac{f_r}{\\Delta f} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}",
+      "procedure": [
+        "Connect the signal generator, ammeter, L, C, and R in series, keeping input AC voltage V_rms constant.",
+        "Vary the frequency f from low to high values and record the current I at regular intervals, taking finer steps near the peak.",
+        "Repeat for a second higher value of R.",
+        "Plot I vs f, locate f_r at peak current I_max, draw a horizontal line at I_max / √2 to find half-power frequencies f1 and f2, and compute Q = f_r / (f2 - f1)."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Frequency f (Hz)", "Current I for R1 (mA)", "Current I for R2 (mA)"]
+      },
+      "calculation": "Read f_r, f1, f2 from the resonance curve; calculate Δf = f2 - f1 and Q = f_r / Δf.",
+      "precautions": [
+        "Keep the generator output voltage constant at every frequency step.",
+        "Take closely spaced readings around the resonance peak."
+      ],
+      "vivaQuestions": [
+        { "q": "How does resistance R affect the sharpness of resonance?", "a": "Smaller R gives a taller, narrower peak (larger Q and sharper resonance); larger R flattens the curve." }
+      ]
+    },
+    {
+      "id": "lab-10-carey-foster",
+      "number": 10,
+      "title": "Low Resistance & Specific Resistance Using Carey Foster's Bridge",
+      "unitRef": 6,
+      "topicId": "em-conduction-superconductivity",
+      "aim": "To determine the resistance per unit length of a bridge wire and the specific resistance (resistivity) of a given wire using Carey Foster's bridge.",
+      "apparatus": [
+        "Carey Foster's bridge (meter bridge with 4 gaps)",
+        "Two equal standard ratio coils P and Q",
+        "Fractional resistance box (0.1–10 Ω)",
+        "Unknown low-resistance wire, galvanometer, Leclanché cell, jockey, screw gauge"
+      ],
+      "theoryFormula": "\\rho_w = \\frac{X - Y}{l_2 - l_1}, \\qquad R_x = R_{\\text{known}} - \\rho_w (l_2 - l_1), \\qquad \\rho_{\\text{mat}} = \\frac{R_x \\pi r^2}{L}",
+      "procedure": [
+        "Connect P and Q in the inner gaps, a known resistance X in the left outer gap, and a thick copper strip (Y = 0) in the right outer gap; find null point l1.",
+        "Interchange X and Y, and find the new null point l2; calculate resistance per unit length ρ_w = X / (l2 - l1).",
+        "Replace the copper strip with the unknown resistance wire R_x and repeat null-point measurements before and after interchanging X and R_x to get R_x.",
+        "Measure length L and radius r of the unknown wire to compute resistivity ρ_mat = R_x π r² / L."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Known X (Ω)", "Null length l1 (cm)", "Null length l2 (cm)", "l2 - l1 (cm)", "ρ_w (Ω/cm) or R_x (Ω)"]
+      },
+      "calculation": "Use ρ_w from step 2 to find R_x, then compute resistivity ρ_mat = R_x π r² / L.",
+      "precautions": [
+        "Do not slide the jockey tightly over the bridge wire (tap gently to preserve uniform cross-section).",
+        "Keep contact connections clean and tight."
+      ],
+      "vivaQuestions": [
+        { "q": "Why does Carey Foster's bridge eliminate end-resistance errors?", "a": "Because interchanging X and Y cancels out the unknown end resistances at both ends of the bridge wire." }
+      ]
+    },
+    {
+      "id": "lab-11-hall-effect",
+      "number": 11,
+      "title": "Hall Coefficient and Carrier Concentration of a Semiconductor",
+      "unitRef": 6,
+      "topicId": "em-hall-effect",
+      "aim": "To determine the Hall coefficient (R_H), carrier type, and carrier concentration (n) of a semiconductor specimen using Hall effect apparatus.",
+      "apparatus": [
+        "Semiconductor crystal (Ge/Si) mounted on PCB",
+        "Electromagnet with DC power supply and Gaussmeter",
+        "Constant current source (0–10 mA)",
+        "Digital millivoltmeter"
+      ],
+      "theoryFormula": "R_H = \\frac{V_H \\cdot t}{I \\cdot B}, \\qquad n = \\frac{1}{e |R_H|}",
+      "procedure": [
+        "Place the semiconductor probe between the poles of the electromagnet perpendicular to the magnetic field B.",
+        "Measure the magnetic field B using a Gaussmeter for a fixed magnetizing current.",
+        "Pass a known constant current I through the crystal and measure the transverse Hall voltage V_H for 4–5 values of I (and also vary B at constant I).",
+        "Plot V_H vs I (or V_H vs B) and determine R_H = (slope × t) / B and n = 1 / (e |R_H|)."
+      ],
+      "observationTableTemplate": {
+        "columns": ["Trial", "Magnetic field B (T)", "Sample current I (mA)", "Hall voltage V_H (mV)", "R_H = V_H t / (I B) (m³/C)"]
+      },
+      "calculation": "Using crystal thickness t (in m), compute R_H = (V_H t)/(I B) and carrier density n = 1/(e |R_H|).",
+      "precautions": [
+        "Zero the offset voltage at B = 0 before recording V_H.",
+        "Ensure the crystal plane is strictly perpendicular to the magnetic field."
+      ],
+      "vivaQuestions": [
+        { "q": "How do you identify p-type vs n-type semiconductor from this experiment?", "a": "By the polarity of the Hall voltage V_H (and sign of R_H): negative R_H indicates n-type (electrons), positive R_H indicates p-type (holes)." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3587 @@
+{
+  "subject": "Engineering Physics (SH 402 / SH 102)",
+  "sourcePdf": "_sources/1st-sem_Engineering Physics_1 (1).pdf",
+  "totalUniquePapers": 27,
+  "totalQuestionEntries": 536,
+  "repeatCountByTopic": {
+    "osc-physical-pendulum": 20,
+    "osc-torsional-pendulum": 9,
+    "osc-shm-energy": 8,
+    "osc-lc-oscillation": 12,
+    "osc-damped-oscillation": 16,
+    "osc-forced-oscillation-resonance": 11,
+    "acoustics-progressive-wave": 12,
+    "acoustics-reverberation-sabine": 19,
+    "acoustics-ultrasound-piezoelectric": 1,
+    "heat-specific-heat-real-gas": 0,
+    "heat-thermodynamics-maxwell": 0,
+    "heat-transfer-radiation": 0,
+    "optics-geometrical": 28,
+    "optics-interference": 41,
+    "optics-diffraction": 36,
+    "optics-polarization": 29,
+    "optics-laser": 9,
+    "optics-fiber-optics": 18,
+    "electro-dipole-quadrupole": 28,
+    "electro-ring-disc": 31,
+    "electro-gauss-law": 6,
+    "electro-capacitors-rc": 20,
+    "electro-dielectrics": 8,
+    "em-conduction-superconductivity": 22,
+    "em-hall-effect": 15,
+    "em-biot-savart-ampere": 28,
+    "em-inductance-lr": 34,
+    "em-displacement-eddy": 4,
+    "em-cyclotron-synchrotron": 17,
+    "emwaves-maxwell-wave-eq": 12,
+    "emwaves-poynting-radiation": 14,
+    "quantum-debroglie-uncertainty": 1,
+    "quantum-schrodinger-box": 19,
+    "quantum-barrier-tunneling": 8
+  },
+  "mostRepeatedTopics": [
+    {
+      "topicId": "optics-interference",
+      "repeatCount": 41
+    },
+    {
+      "topicId": "optics-diffraction",
+      "repeatCount": 36
+    },
+    {
+      "topicId": "em-inductance-lr",
+      "repeatCount": 34
+    },
+    {
+      "topicId": "electro-ring-disc",
+      "repeatCount": 31
+    },
+    {
+      "topicId": "optics-polarization",
+      "repeatCount": 29
+    },
+    {
+      "topicId": "optics-geometrical",
+      "repeatCount": 28
+    },
+    {
+      "topicId": "electro-dipole-quadrupole",
+      "repeatCount": 28
+    },
+    {
+      "topicId": "em-biot-savart-ampere",
+      "repeatCount": 28
+    },
+    {
+      "topicId": "em-conduction-superconductivity",
+      "repeatCount": 22
+    },
+    {
+      "topicId": "osc-physical-pendulum",
+      "repeatCount": 20
+    },
+    {
+      "topicId": "electro-capacitors-rc",
+      "repeatCount": 20
+    },
+    {
+      "topicId": "acoustics-reverberation-sabine",
+      "repeatCount": 19
+    },
+    {
+      "topicId": "quantum-schrodinger-box",
+      "repeatCount": 19
+    },
+    {
+      "topicId": "optics-fiber-optics",
+      "repeatCount": 18
+    },
+    {
+      "topicId": "em-cyclotron-synchrotron",
+      "repeatCount": 17
+    },
+    {
+      "topicId": "osc-damped-oscillation",
+      "repeatCount": 16
+    },
+    {
+      "topicId": "em-hall-effect",
+      "repeatCount": 15
+    },
+    {
+      "topicId": "emwaves-poynting-radiation",
+      "repeatCount": 14
+    },
+    {
+      "topicId": "osc-lc-oscillation",
+      "repeatCount": 12
+    },
+    {
+      "topicId": "acoustics-progressive-wave",
+      "repeatCount": 12
+    },
+    {
+      "topicId": "emwaves-maxwell-wave-eq",
+      "repeatCount": 12
+    },
+    {
+      "topicId": "osc-forced-oscillation-resonance",
+      "repeatCount": 11
+    },
+    {
+      "topicId": "osc-torsional-pendulum",
+      "repeatCount": 9
+    },
+    {
+      "topicId": "optics-laser",
+      "repeatCount": 9
+    },
+    {
+      "topicId": "osc-shm-energy",
+      "repeatCount": 8
+    },
+    {
+      "topicId": "electro-dielectrics",
+      "repeatCount": 8
+    },
+    {
+      "topicId": "quantum-barrier-tunneling",
+      "repeatCount": 8
+    },
+    {
+      "topicId": "electro-gauss-law",
+      "repeatCount": 6
+    },
+    {
+      "topicId": "em-displacement-eddy",
+      "repeatCount": 4
+    },
+    {
+      "topicId": "acoustics-ultrasound-piezoelectric",
+      "repeatCount": 1
+    },
+    {
+      "topicId": "quantum-debroglie-uncertainty",
+      "repeatCount": 1
+    },
+    {
+      "topicId": "heat-specific-heat-real-gas",
+      "repeatCount": 0
+    },
+    {
+      "topicId": "heat-thermodynamics-maxwell",
+      "repeatCount": 0
+    },
+    {
+      "topicId": "heat-transfer-radiation",
+      "repeatCount": 0
+    }
+  ],
+  "papers": [
+    {
+      "session": "2083 Baishakh",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Derive an expression for the time period of a physical pendulum and establish the interchangeability of the point of oscillation and point of suspension."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Derive a differential equation for damped harmonic oscillation. Write its solution and angular frequency. Hence discuss all three cases of damped angular frequency and corresponding motion."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "A spring is stretched by 5 cm when a load of 1 kg is suspended to the lower end (upper end of spring is fixed). What will be the maximum velocity of object if it is pulled down further by 5 cm from equilibrium position and then released?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "What are particle velocity and wave velocity? Find the relation between them."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "In Newton's rings experiment, 'Central spot is dark in reflected system' and 'Fringes get closer as the number of orders increased' explain. Is it possible to make central spot bright in reflected system? If so, how?"
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "How can you produce linearly, circularly and elliptically polarized light and explain with mathematical expressions?"
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A plane transmission grating of width 6 cm has 5000 lines/cm. Find the resolving power of grating for second order spectrum and the smallest wavelength difference that can be resolved for light of wavelength 5000 Å."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "A soap film 5×10^-5 cm thick is viewed at an angle of 35° to the normal. Find the wavelength of the visible light which will be absent from the reflected light."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define an optical fiber and mention its types. Explain the numerical aperture and acceptance angle for the optical fiber and derive the expression to establish a relationship between them."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin lenses of focal lengths f1 and f2 separated by a distance d have an equivalent focal length 0.3 m and both lenses are of same material. The combination of lenses satisfies the condition of achromatism and minimization of spherical aberration. Find the value of f1 and f2."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Derive an expression for the electric field intensity due to a uniformly distributed charged plastic ring of radius R at a distance x from the center on its axis. Also locate the point where electric field is maximum."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Determine the electric potential at any point due to electric quadrupole and extend your result on axial line."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "An electric dipole consists of charges 10 μC and -10 μC separated by a distance of 1 mm. What is the maximum torque experienced by the dipole if placed in the uniform electric field of intensity 400 V/cm?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "A parallel plate capacitor has a capacitance of 110 pF, with a plate area of 90 cm² is filled with a substance of dielectric constant k = 5.5. A potential difference of 50 V is maintained between plates. Determine (i) The electric field strength in the dielectrics. (ii) The magnitude of free charge on the plate. (iii) The magnitude of induced surface charge. And (iv) the magnitude of polarization vector."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Discuss microscopic view of conduction. Show that resistivity and conductivity are independent of applied field and depends on nature of material."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Describe the working mechanism of cyclotron. Find the expression for maximum energy of a rotating particles in a cyclotron. Write its limitation. How can you overcome its limitation?"
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "State Ampere's law in magnetism. Calculate the magnetic field outside and inside a current carrying long straight conductor."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive expression for inductance of a solenoid and show that the inductance depends on the geometry of the solenoid."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Write Maxwell's equations in integral form. Convert them into differential form."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "A beam of electrons having energy of each 3 eV is incident on a potential barrier of height 4 eV. If the width of the barrier is 20 nm, calculate the percentage transmission of the beam through the barrier."
+        }
+      ]
+    },
+    {
+      "session": "2082 Shrawan",
+      "examType": "Batch Out",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define bar pendulum. Prove that there are four points in bar pendulum having same time period."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "Prove that average kinetic and average potential energies of a particle executing simple harmonic motion are equal."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "A circuit has L = 12 mH, C = 1.6 μF and R = 1.5 Ω. (i) After what time t, will the amplitude of the charge oscillations drop to one half of its initial value? (ii) To how many periods of oscillation does this correspond?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Give an account of bad acoustic properties of a hall and discuss the method to improve these defects."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Explain the formation of Newton's ring in reflected system of monochromatic light. Prove that in reflected light diameters of the dark rings are proportional to the square root of natural numbers."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that the intensity of second order maxima of Fraunhoffer's single slit diffraction is (2/5π)² times the intensity of central maxima."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A plane transmission grating having 5000 lines/cm is used to obtain a spectrum of light from a sodium lamp in the second order. Calculate the angular separation between the two sodium lines whose wavelengths are 589 nm and 589.6 nm."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Light of wavelength 580 nm falls on a calcite crystal of certain thickness. The emerging light is circularly polarized. What must be the thickness of such crystal?"
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Trace the ray diagram that shows the propagation of light through the step and graded index optical fiber. Write the importance of self-focusing in an optical fiber."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two lenses of focal lengths 8 cm each are identical and co-axially separated by 4 cm. Determine the equivalent focal length of the combination. If the image is formed at infinity at a particular position of the object, find the object distance."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Determine the electric field at a point on axial line of uniformly charged disc of radius R."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Derive an expression for the electric potential on axial line of electric linear quadrupole. Also, extend for large distance."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "The potential at any point due to charge is given by V = 2x²y. Determine the acceleration gained by an electron along x-direction at point (-1, 2)."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Derive the expression for the charge in a capacitor when the capacitor (C) is charged through a resistor (R) and define capacitive time constant for charging of capacitor."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Calculate the mean free time and mean free path between the collisions for the free electrons in copper with number density of the electron 8.5 × 10^28 m^-3 and resistivity 1.7 × 10^-8 ohm-m. (e = 1.6 × 10^-19 C, m_e = 9.1 × 10^-31 kg and effective speed of the electron = 1.6 × 10^6 m/s)."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Compare Biot-Savart law with Ampere's law to calculate magnetic field due to current carrying conductor. Calculate the magnetic flux density at an axial distance 'x' from the centre of the coil of radius 'R' carrying a current 'i'."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Define the cyclotron and cyclotron frequency. Show that energy of a charged particle in a cyclotron is independent to the oscillating electric field."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A series circuit has 25 Ω resistance and 0.1 H inductance. What will be initial rate of increase of current if the circuit contains a 12 V steady source? What time is required for the current to attain a value of 100 mA?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "The sun delivers about 10³ W/m² of energy to the earth's surface through electromagnetic radiation. Calculate (i) the total power incident on a roof of dimensions 8 m × 20 m, (ii) radiation pressure and (iii) force exerted on the roof, assuming roof is perfect absorber."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "What is the physical significance of wave function? Derive the relation of Schrodinger wave equation in time dependent form."
+        }
+      ]
+    },
+    {
+      "session": "2082 Baishakh",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define physical pendulum. Show that time period is minimum when length of pendulum is equal to radius of gyration."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "What is electromagnetic oscillation? Prove that LC circuit is an analogy of spring-mass system and hence find its frequency."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "A metallic disc of mass 0.5 kg and radius 0.1 m is suspended by a wire of length 40 cm and radius 1 mm. The torsion oscillations of the disc are found to have a period of 2.5 sec. Find the modulus of rigidity of the wire."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "A room has dimensions of 6×4×5 m. Find (a) the mean free path of the sound wave in the room (b) no. of reflections made per second by sound waves with the walls of the room. Given velocity of sound in air 350 m/s."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are Newton's rings? Give the necessary theory for the determination of the wavelength of monochromatic light using Newton's rings method."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that the intensity of second order maxima of Fraunhoffer's single slit diffraction is (2/5π)² times the intensity of central maxima."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Light of wavelength 6000 Å falls normally on a thin wedge shaped film of refractive index 1.4 forming fringes that are 2 mm apart. Find the angle of wedge."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "The refractive indices for O-ray and E-ray are 1.65 and 1.55. Calculate the thickness of retardation plate such that (i) the emergent ray is plane polarized (ii) emergent ray is elliptically polarized. (Given wavelength of light is 6000 Å)."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Derive the expression for the equivalent focal length of two thin lenses having focal lengths f1 and f2 separated by a distance d. Also find the position of principal points."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define acceptance angle of an optical fiber. Derive the expressions for acceptance angle and numerical aperture. Also show N.A. = μ1√(2Δ), where the symbols have their usual meanings."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Derive an expression for the electric field intensity due to a uniformly distributed charged plastic ring of radius R at a distance x from the center on its axis. Also locate the point where electric field is maximum."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Define electric quadrupole and electric quadrupole moment. Show that electric potential due to a linear quadrupole for a large distance r is proportional to r^-3."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Mention the steps to calculate the capacitance of a capacitor. Show that the capacitance of a cylindrical capacitor is inversely proportional to logarithmic of the ratio between outer radius to inner radius."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "A typical copper wire of household wiring has a cross-sectional area 3.31×10^-6 m² and carries a current of 5 A. What is the drift speed of the electrons? Given, density of copper 8.95 g/cm³, Avogadro's number 6.02×10^23 mol^-1, molar mass of copper 63.5 gm."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Compare Ampere's law with Biot-Savart's law. Calculate the magnetic field outside and inside a long straight wire carrying current using Ampere's law."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "What is Hall effect? Derive the expressions for Hall coefficient and Hall resistance. Also show the variation of Hall resistance with magnetic field."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Deuterons in a cyclotron describe a circle of radius 0.3 m just before emerging from dees. The frequency of the applied emf is 10 MHz. Find the flux density of the magnetic field and the velocity of deuterons emerging out of the cyclotron. (Mass of deuteron 3.32×10^-27 kg and charge 1.6×10^-19 C)"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "What is magnetic flux density at the center of a circular coil of radius 2 cm and with 20 turns carrying current of 2 A?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Write Maxwell equation in differential form. Convert them into integral form. Explain the physical significance of each of them."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Derive Schrodinger's time dependent wave equation. Explain the physical significance of the wave functions."
+        }
+      ]
+    },
+    {
+      "session": "2081 Bhadra",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "Show that the motion of torsional pendulum is angular simple harmonic in nature and find the time period of torsional pendulum."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Derive the differential equation of LC oscillation and find its frequency."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "A mass of 1 kg is suspended from a spring of spring constant 25 N/m. If the undamped frequency is 2/√3 times the damped frequency, what will be the damping factor?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "The volume of a room is 980 m³. The wall area of the room is 140 m², ceiling floor area is 85 m². The average sound absorption coefficient (i) for wall is 0.03, (ii) for ceiling is 0.80 and (iii) for the floor is 0.06, calculate the average sound absorption coefficient and reverberation time."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are Newton's rings? Show that the radius of nth bright ring in reflected system is proportional to square root of odd natural number and that of nth dark ring is proportional to square root of natural number in Newton's ring."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that both dispersive power and resolving power of grating are proportional to the number of order."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Light of wavelength 600 nm is incident normally on a slit of width 0.1 mm. What is the intensity at θ = 0.3° in terms of the intensity of central maximum?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "A 200 mm long glass tube is filled with a solution of sugar, containing 15 gram of sugar in 100 ml of water. The plane of polarized light, passing through this solution, is rotated through 20°. Find the specific rotation of sugar."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Derive the expression for the equivalent focal length of two thin lenses having focal lengths f1 and f2 separated by a finite distance. Also find the expression for equivalent power."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Name the principle on which optical fiber works. Derive the expressions for acceptance angle and numerical aperture of optical fiber."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Derive an expression for the electric field intensity due to a uniformly distributed charged plastic ring at a point on its axis."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Derive the expression for energy stored in a capacitor and hence show that the electrical energy density is proportional to square of electric field."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Over certain region of space, the electric potential is V = (2x - x²y + y²z) volt. Find the expressions for the x, y and z components of the electric field over this region. What is the magnitude of the field at a point that has coordinates (1, 3, -2) m?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "A typical copper wire of household wiring has a cross-sectional area 3.3 × 10^-6 m² and carries a current of 6 A. What is the drift speed of the electrons? Given, density of copper is 8.95 × 10³ kg/m³, Avogadro's number 6.02 × 10^23 mol^-1, molar mass of copper is 63.5 gm."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Compare Ampere's law with Biot-Savart's law. Calculate the magnetic field inside and outside a long straight wire carrying current I."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "What is Hall effect? Derive the expressions for Hall coefficient and Hall voltage."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "A physicist designed a cyclotron to accelerate protons to 1/10th the speed of light. The magnet used will produce a field of 1.4 T. Calculate (i) the radius of the cyclotron (ii) the corresponding oscillator frequency. (m_p = 1.67 × 10^-27 kg)"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A solenoid having an inductance of 6.3 μH is connected in series with a 1.2 kΩ resistor. If a 14 V battery is connected across the pair, how long will it take for the current through the resistor to reach 90% of its final value?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "What is Poynting vector? Show that the intensity of electromagnetic wave in free space is proportional to square of the amplitude of electric field."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "An electron is confined in one dimensional infinite potential well. Show that energy levels are quantized. Also derive the wave function."
+        }
+      ]
+    },
+    {
+      "session": "2081 Baishakh",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "Define Torsional pendulum. Derive the time period of oscillation for this pendulum."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Prove that LC circuit is an analogy of spring mass system and hence prove that maximum energy stored in capacitor is equal to maximum energy stored in inductor."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "A mass of 1 kg is attached to a spring of spring constant 300 N/m, the damping constant 1.5 kg/sec. It is driven by a sinusoidal force of maximum value 8 N and angular frequency 9 rad/sec. Find the resonant frequency and amplitude of vibration at resonance."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Define reverberation. Derive the Sabine's relation of reverberation time."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Explain how interference fringes are formed by thin wedge-shaped film, when examined by normally reflected light. How will you establish the difference of film thickness two points?"
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Differentiate between quarter wave plate and half wave plate. Use the reference of double refraction to describe with diagram, how you distinguish positive and negative crystal."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A diffraction grating is used at normal incidence. In such arrangement a green line (λ = 5400 Å) of certain order is superimposed on the violet line (λ = 4050 Å) of the next order. If the angle of diffraction is 30°, how many lines are there in 1 centimeter?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Light of wavelength 6000 Å is reflected at near normal incidence from a soap film of reflective index 1.4. What is the least thickness of the film that appear (a) bright (b) dark?"
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lens L1 and L2 of focal length 20 cm and 25 cm are placed coaxially 10 cm apart. Find the equivalent focal length f of the combination and positions of principle points P1 and P2."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "What is principle of laser? Describe how population inversion is carried out? With the help of energy level diagram, explain how He-Ne laser works?"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Find the electric field at a distance x above the center of flat circular disc of radius R which carries a uniform surface charge density σ. Extend your result in the limit R → ∞."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Find the potential at any point at an angle θ at a distance r from the center of the short dipole. What result do you obtain if the point is along axial line?"
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "What is the magnitude of the electric field at the point (3, 2) m if the electric potential is given by V = 2x + 5xy + 3y² volts. What acceleration does an electron experiences in the x-direction?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Mention the steps to calculate the capacitance of a capacitor. Show that the capacitance of a cylindrical capacitor is inversely proportional to logarithmic of the ratio between outer radius to inner radius."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "State Ampere's law. Use it to determine the magnetic field at a point (i) inside and (ii) outside due current I through a straight wire. Also plot B versus r graph."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "What is Cyclotron? Explain the construction and working principle of Cyclotron and determine an expression for maximum kinetic energy of charge particles coming out of dees of cyclotron."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "A flat silver strip of width 1.5 cm and thickness 1.5 mm carries a current of 150 A. A magnetic field of 2.0 Tesla is applied perpendicular to the flat face of the strip. The emf developed across the width of strip is measured to be 17.9 μV. Estimate the number density of free electrons in the silver."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-displacement-eddy",
+          "wording": "Calculate the displacement current between the capacitor plates of area 1.5×10^-2 m² and rate of electric field change is 1.5×10^12 V/(m·s). Also, calculate displacement current density."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Sun light just outside the earth atmosphere has an intensity of 1.4 kW/m². Calculate the maximum electric and magnetic fields for the sun light, assuming it to be plane wave."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "What is wave function? Give its physical significance. Derive Schrodinger's time dependent wave equation."
+        }
+      ]
+    },
+    {
+      "session": "2080 Bhadra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define physical pendulum. Derive the time period of physical pendulum in terms of equivalent length of simple pendulum."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "What is electromagnetic oscillation? Derive the differential equation of LC oscillation and hence find its frequency."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "A 0.5 kg block is attached to a spring of spring constant 12.5 N/m. The damped frequency is 0.2% lower than the natural frequency. Calculate the damping constant."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "A room has dimensions of 6×4×5 m. Find (i) the mean free path of the sound wave in the room (ii) no. of reflections made per second by sound waves with the walls of the room. Given velocity of sound in air is 350 m/s."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Give the necessary theory for the determination of the wavelength of monochromatic light using Newton's rings method."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that the intensity of second order maxima of Fraunhoffer's single slit diffraction is (2/5π)² times the intensity of central maxima."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Light of wavelength 6000 Å falls normally on a thin wedge shaped film of refractive index 1.4 forming fringes that are 2 mm apart. Find the angle of wedge."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Explain the construction of a Nicol prism and explain how it can be used as a polarizer and as an analyzer."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define acceptance angle of an optical fiber. Derive the expressions for acceptance angle and numerical aperture. Also show that N.A. = μ1√(2Δ), where the symbols have their usual meanings."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Derive the expression for the equivalent focal length of two thin lenses having focal lengths f1 and f2 separated by a distance d. Also find the position of principal points."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Derive an expression for the electric field intensity due to a uniformly distributed charged plastic ring of radius R at a distance x from the center on its axis. Also locate the point where electric field is maximum."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Define electric quadrupole and electric quadrupole moment. Show that electric potential due to a linear quadrupole for large distance r along the axis is proportional to r^-3."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Mention the steps to calculate the capacitance of a capacitor. Show that the capacitance of a cylindrical capacitor is inversely proportional to logarithmic of the ratio between outer radius to inner radius."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "What is the magnitude of the electric field at point (3i - 2j + 4k) m if the electric potential is given by V = 2xyz², where V is in volts, x, y, z are in meters."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "The super conducting state of a lead specimen has critical temperature 6.2 K at zero magnetic field and the critical field is 0.064×10^6 A/m at 0 K. Estimate the critical field at 5 K. What is the meaning of estimated value?"
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Compare Ampere's law with Biot-Savart's law. Calculate the magnetic field outside and inside a long straight wire carrying current using Ampere's law."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "What is Hall effect? Derive the expressions for Hall coefficient and Hall resistance. Also show the variation of Hall resistance with magnetic field."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "An electron moves in a circular path of radius 20 cm in a uniform magnetic field of 2×10^-3 T. Find the speed of the electron, time period of revolution and its frequency. (m_e = 9.1×10^-31 kg)"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Define poynting vector. Prove that S = (1/μ)(E × B), where the symbols have their usual meanings. Also point out the direction along which electromagnetic wave transfers energy."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "An electron is trapped in a one dimensional box of length 0.1 nm. Calculate the energy required to excite the electron from its ground state to the fourth excited state in term of eV unit. (ħ = 1.05×10^-34 Js, m_e = 9.1×10^-31 kg)"
+        }
+      ]
+    },
+    {
+      "session": "2080 Baishakh",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "What is torsional pendulum? Derive an expression for modulus of rigidity of a wire by using torsional pendulum."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Define damping force. Derive differential equation of damped harmonic motion and write its plane solution. Also explain the conditions for under damping, critical damping and over damping with sketch."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "An oscillating LC circuit consists of a 75 mH inductor and a 3.6 μF capacitor. If the maximum charge on the capacitor is 2.9 μC. What are the total energy circuit and the maximum current?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "The reverberation time for empty hall is 1.5 sec with 500 audiences in the hall, the reverberation time falls 1.4 sec. Find the number of persons present in the hall if the reverberation time falls down to 1.312 sec."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lens each of focal length 0.15 m and 0.2 m are 0.10 m apart. An object is placed at a distance 0.24 m from the first lens. Find the positions of focal points and position and nature of image."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What is interference of light? Give the necessary theory to obtain relation for path difference in the interference due to reflected light in thin film."
+        },
+        {
+          "qNo": "5 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that the intensity of second order maxima is 1.62% of central maxima in Fraunhoffer's single slit diffraction."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is double refraction? Explain the construction and working of Nicol prism."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "In a Newton's ring arrangement source emitting two wavelengths λ1 = 6000 Å and λ2 = 5900 Å is used. It is found that nth dark ring due to wavelength λ1 coincides with (n+1)th dark ring due to λ2. Find the diameter of nth dark ring if the radius of curvature of lens is 90 cm."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "Draw a well labeled He-Ne Laser and its energy level diagram and explain briefly its working principle. How can it be used in scientific technology?"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "What is quadrupole moment? Prove that the Electric field intensity on its axial line due to quadrupole varies inversely with the fourth power of distance."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Define an electric dipole. Discuss the behavior of dipole in electric field. Mention the condition for maximum torque and maximum potential energy in the electric field."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Explain the term 'continuous charge distribution'. Derive an expression for electric intensity due to ring of uniformly distributed charge."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Derive an expression for growth and decay of charges in RC series circuits. Also, show the variation of charge and current with time graphically."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "A copper wire has cross-sectional area 3.31×10^-6 m² and carries a current of 5 A. What is the drift speed of the electrons? (density of Copper = 8.95 g/cm³ and Avogadro's number = 6.02×10^23 mol^-1, Molar mass of copper = 64 gm)"
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "What is Hall mobility? Explain how will you determine the carrier charge density and sign of charge carrier from Hall experiment."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "What is self inductance? Derive an expression for self inductance per unit length of a solenoid and hence prove that magnetic energy is proportional to square of magnetic field."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "A long coil consisting of 100 turns with diameter 100 cm carries a current of 5 A. Find the magnetic field at a point along the axis 100 cm from the center."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Write Maxwell Equation in integral form and convert into differential form."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "An electron with kinetic energy 5 eV is incident on a barrier of height 10 eV and width 0.25 nm. Calculate the probability that an electron (a) will tunnel through the barrier? and (b) will be reflected?"
+        }
+      ]
+    },
+    {
+      "session": "2079 Bhadra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define centers of suspension and oscillation of a compound pendulum and show that they are interchangeable. Find the expression for minimum time period."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Define EM oscillation. Compare it with Mechanical Oscillation. Develop a relation of frequency of LC oscillation for under damped condition."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "A 750 gm block oscillates on the end of a spring whose force constant is 56 N/m. The mass moves in a fluid of damping const 0.162 Ns/m. Find the period of oscillation."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "A room has dimension 5 m × 4 m × 4 m. Find (i) the mean free path of the sound wave in the room. (ii) No. of reflection made/sec by sound waves with the walls of the room. Given the velocity of sound in air is 350 m/sec."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "What is the power of combination of lenses of focal lengths 50 cm and 10 cm which are separated by 10 cm?"
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Explain briefly, with well-labeled ray diagram, the diffraction at single slit. Show that the intensity of first maxima is 4.54% of intensity of central maxima."
+        },
+        {
+          "qNo": "5 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is Nicol prism? How can linearly, circularly and elliptically polarized light be produced? Derive the relation."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What is Newton's ring? Describe a necessary theory of Newton's rings method for the determination of wavelength of light."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Calculate the minimum number of lines in a grating which will just resolve the sodium lines in the first order spectrum. The wavelengths are 5890 Å and 5896 Å."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "Starting from energy level diagram, explain how lasers can be produced by Helium-Neon gas."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "What is an electric quadrupole? Calculate potential for points on the axis of the quadrupole."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Find the electric field at a distance z above the center of a flat circular disc of radius R which carries a uniform surface charge density σ. What does your formula give in the limit R → ∞?"
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A long cylindrical conductor has length 1 m and is surrounded by a coaxial cylindrical conducting shell with inner radius double that of long cylindrical conductor. Calculate the capacitance for this capacitor assuming that is vacuum in space between cylinders."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-gauss-law",
+          "wording": "State Gauss Law of electrostatics. Show that electric field intensity at the surface of infinitely long non-conducting cylindrical symmetric uniform charge distribution is maximum."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Calculate the mean free path and mean free time between collisions for the conduction electrons in copper having electron density 8.5×10^22/cm³ and resistivity 1.7×10^-8 Ω·m. Given: charge of an electron = 1.6×10^-19 C, mass of an electron = 9.1×10^-31 kg and speed of an electron = 1.6×10^6 m/s."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Compare the methods of Biot and Savart law and Ampere's law to calculate magnetic fields due to current carrying conductor. Calculate magnetic field at an axial distance 'x' from the center of the circular coil carrying current."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "Explain Hall Effect. Derive an expression for Hall coefficient for an electron."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "In a LR circuit, the current builds up to 20% of its steady state value in 3 sec. What is the inductive time constant?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Prove that E/B = 1/√(μ0ε0) where E is electric field, B is magnetic field; μ0 and ε0 are the permeability and permittivity of free space."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "A beam of electrons having energy of each 3 eV is incident on a potential barrier of finite height 4 eV. If the width of the barrier is 1 nm, calculate the percentage transmission of the beam through barrier."
+        }
+      ]
+    },
+    {
+      "session": "2078 Bhadra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Deduce the formula for the time period of compound pendulum and show that it is minimum when length of the pendulum is equal to radius of gyration."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Develop a differential equation of forced oscillations in LCR series circuit and find an expression for resonant frequency."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "A string has linear density 525 gm/m and tension 45 N. When a sinusoidal wave of frequency 120 Hz and amplitude 8.5 mm is sent along the string, at what average rate does the wave transport energy."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "What is meant by reverberation time. Derive the relation of sabine's formula. Also explain the growth and decay of sound in a hall."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "What is chromatic aberration? Derive an expression for the condition of achromatism of two thin lenses in contact."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What do you mean by coherent sources? Derive necessary theory of interference due to wedge shape thin film."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "The spacing of atomic planes in a crystal is 3.1×10^-10 m. When a monochromatic beam of X-ray is incident on them at incident angle 82°30' second order image is produced, calculate the glancing angle for the 4th order image."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "A 200 mm long glass tube is filled with a solution of sugar, containing 15 gram of sugar in 100 ml of water. The plane of polarized light, passing through this solution, is rotated though 20° 30'. Find the specific rotation of sugar."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "An optical fiber has numerical aperture 0.22 and refractive index change 0.012. What are the values of refractive index of core and cladding?"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Define the term quadrupole. Derive the relation of the electric potential due to linear quadrupole along its axial line."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-gauss-law",
+          "wording": "Derive an expression for electric field intensity due to the non-conducting spherically symmetric charge distribution of radius R at point (i) inside sphere (ii) outside sphere by using Gauss law. Also write down the significance of Gaussian surface."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Two similar balls of mass m and charge q are hanging from silk thread of length l. These two balls are repelled by angle 2θ, prove that the separation of the balls as x = (q² l / (2πε0 m g))^(1/3), assuming θ is very small."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "An electron with kinetic energy 2.5 keV circles in a plane perpendicular to a uniform magnetic field. The radius of the orbit is 25 cm. Calculate (i) the speed of the electron (ii) the flux density of magnetic field (iii) the number of revolutions per second."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "What is the average time between collisions of free electrons in copper wire? Given, atomic weight = 63 gm/mol, density = 9 gm/cm³, resistivity = 1.7×10^-8 Ω·m and Avogadro's no = 6.02×10^23 mol^-1."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "State and explain Biot and Savart's law. Derive an expression for magnetic field due to current carrying circular loop at axial line."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive an expression for the growth and decay of current in LR circuit. Explain the meaning of inductive time constant."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "A 10 eV electron is circulating in a plane at right angles to a uniform field of magnetic induction of 1×10^-4 Wb/m². Calculate its orbital radius, cyclotron frequency and period of revolution."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Sun light just outside the earth in atmosphere has an intensity of 1.4 kW/m². Calculate the maximum electric and magnetic fields for sun light, assuming it to be a plane wave. Given c = 2.99×10^8 m/s."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Show that energy of an electron that is confined in the infinite potential well is quantized and sketch that energy level and wave function diagram for n = 1, 2 and 3 for that well."
+        }
+      ]
+    },
+    {
+      "session": "2078 Kartik",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Derive the time period of physical pendulum. Show that its time period is minimum when length of pendulum is equal to radius of gyration."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Derive a differential equation for LC oscillation. Show that the maximum values of electric and magnetic energies stored in LC circuit is equal."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "A solid sphere of mass 3 kg and diameter 0.20 m is suspended on a wire. Find the period of angular oscillation for small displacements if the torsional constant of the wire is 6×10^-3 Nm/rad."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "A string has linear mass density 530 g/m and tension 50 N. We send a sinusoidal wave with frequency 120 Hz and amplitude 6.5 mm along the string. At what average rate does the wave transport energy?"
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are Newton's rings? Give the necessary theory for the determination of refractive index of liquid using Newton's ring method."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is double refraction? Show that linearly and circularly polarized light are the special cases of elliptically polarized light."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Light is incident normally on a grating 0.5 cm wide with 2500 lines. Find the angular separation for the principle maxima of two sodium lines (λ1 = 589.0 nm and λ2 = 589.6 nm) in the first order. Are the two lines resolved?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Show that diameter of the circle of least confusion is independent of the focal length of lens in the case when object is at infinity."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two lenses of focal length +5.5 cm and +4.5 cm are separated by a finite distance. Find the position of principle points if the combination satisfies the condition of achromatism."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define optical fiber. Derive the expressions for acceptance angle and numerical aperture of optical fiber."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Prove that the electric field due to a short dipole at a point on axial line is twice that on the equatorial line."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-gauss-law",
+          "wording": "Discuss Gauss's law in electrostatics. Find the electric field intensity at a point outside and inside the uniformly charged non-conducting sphere of radius R."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A capacitor of capacitance C is discharged through a resistor of resistance R. After how many time constants is the stored energy 1/4 of its initial value."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Discuss a microscopic view of Ohm's law and show that resistivity of a conductor is independent of the external electric field."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Derive the expression of magnetic flux density at a point on the axis of a circular coil carrying current with N number of turns. Explain how the coil behaves for large distance."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Show that the electrical energy density and the magnetic energy density are proportional to square of their corresponding fields."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Deuterons in cyclotron describe a circle of radius 0.32 m just before emerging from dees. The frequency of the applied emf is 10 MHz. Find the flux density of the magnetic field and velocity of deuterons emerging out of the cyclotrons. (Mass of deuteron is 3.32×10^-27 kg)"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Find an expression of the self inductance of a toroid having N number of turns, radius r and carrying current i."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "The maximum electric field 20 m from an isotropic point source is 1.5 V/m. Determine: a) the maximum value of magnetic field b) average intensity of light c) power of the source."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Prove that the energy levels are quantized, when an electron is confined in an infinite potential well of width a."
+        }
+      ]
+    },
+    {
+      "session": "2076 Chaitra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define point of suspension & oscillation of bar pendulum & show that they are interchangeable. Also show that the time period will be minimum, when these points are equidistance from centre of gravity."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "What is damped oscillation? Develop a relation for damped frequency in LCR oscillation. Hence discuss the underdamped, overdamped and critically damped oscillations."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "In an oscillation, the amplitude drops to 1/e of its original amplitude in 50 sec. Find the relaxation time. Also, obtain the time required to drop the amplitude to 1/e² of the original amplitude."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "The reverberation time for an empty hall is 1.5 sec. With 500 audiences present in the hall, the reverberation time falls to 1.4 secs. Find the number of persons present in the hall if the reverberation time falls to 1.312 sec."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "A coaxial lens system placed in air has two lens of focal length 36 cm & 12 cm separated by a distance 24 cm. Find the position of the cardinal points."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What is Newton's Ring? How can it be used to determine the refractive index of the liquid?"
+        },
+        {
+          "qNo": "5 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Discuss the similarities & difference of Young's double slit interference & single slit diffraction. Interrelate the discussion to explain the formation of spectra by diffraction in a single slit."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show the intensity in the first and second order in a single slit diffraction reduced approximately to 4.5% and 1.6% of its central maxima."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Two polarizing sheets are placed together with their transmission axes crossed. A third sheet is inserted between them with its transmission axis at an angle of 45° with respect to each of the other axes. Find the fraction of incident unpolarised light intensity transmitted by the combination."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "What is the fiber optics? Discuss the physics behind the optical fiber transmission. Derive an expression for acceptance angle of an optical fiber."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Define electric quadrupole and quadrupole moment. Hence, determine the expression for electric field intensity due to the quadrupole at axial line."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-gauss-law",
+          "wording": "State and prove the Gauss's law in electrostatics. Apply this law to determine the electric field intensity at a point inside the uniformly charged non conducting solid sphere."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "A parallel plate capacitor each of area 100 cm² has potential difference of 50 V and capacitance 100 pF, if a mica of dielectric constant 5.4 is inserted between plate, find the magnitude of a) Electric field intensity b) Displacement vector c) Polarization vector."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Define Faraday's laws of electromagnetic induction and Lenz's law. Obtain an expression for self inductance of toroid."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "If the carrier density of intrinsic Germanium at 300 K is 2.29×10^13/cm³. Calculate the resistivity at the same temperature given that electron & hole mobilities are 0.39 m² V^-1 s^-1 & 0.19 m² V^-1 s^-1 respectively."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Compare Biot-Savart law with Ampere's law. Calculate the magnetic field outside & inside due to a long, straight wire of radius R carrying a steady current 'I' that is uniformly distributed through the cross-section of the wire."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A long solenoid of radius 2 cm has 1×10³ turns per meter and carries a sinusoidally varying current I = 5 sin(100πt), where I is in ampere & t is in second. Determine the magnitude of induced electric field at a radius r = 1 cm & r = 3 cm from its central axis."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "What is Displacement current? Define and derive the relation of poynting vector in electromagnetism."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "An electron with an energy of 8 eV is incident on a potential barrier which is 9.2 eV high & 0.2 nm wide. a) what is the maximum transmission coefficient that the electron will pass through the barrier? b) what is the probability of transmission that the electron will pass through the barrier."
+        }
+      ]
+    },
+    {
+      "session": "2076 Ashwin",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Derive an expression for the time period of a physical pendulum and establish the interchangeability of the center of oscillation and suspension."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Give the necessary theory of forced electromagnetic oscillation and deduce the condition for resonance amplitude in LCR series circuit with ac source."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "Write down the characteristics of simple harmonic progressive wave. Derive an expression of energy of a progressive wave."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "A spring is stretched by 5 cm when a load of 1 kg is suspended to the lower end (upper end of spring is fixed). What will be the maximum velocity of object if it is pulled down further by 5 cm from equilibrium position and then released?"
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin lenses of focal lengths f1 and f2 separated by a distance d have an equivalent focal length 0.3 m and both lenses are of same material. The combination of lenses satisfies the condition of achromatism and minimization of spherical aberration. Find the value of f1 and f2."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Explain the formation of Newton's ring in reflected system of monochromatic light. Prove that in reflected light diameters of the dark rings are proportional to the square root of natural numbers."
+        },
+        {
+          "qNo": "5 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is double refraction of light? Using the concept of double refraction, show that the plane polarized light and circularly polarized light are the special cases of elliptically polarized light."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A plane transmission grating of width 6 cm has 5000 lines/cm. Find the resolving power of grating for second order spectrum and the smallest wavelength difference that can be resolved for light of wavelength 5000 Å."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "A plano-convex lens of radius 300 cm is placed on an optically flat glass plate and is illuminated by monochromatic light. The diameter of the 8th dark ring in the transmitted system is 0.72 cm. Calculate the wavelength of light used."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "Differentiate between LASER and white light. Why the light in He-Ne laser is produced from Neon and not from Helium?"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A ring shaped conductor with radius R carries a charge q uniformly distributed around it. Find the electric field intensity at an axial point of ring at distance y from the centre."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Define capacitance. Give a general method to calculate capacitance of a capacitor. Find expression for the capacitance of a cylindrical capacitor."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "An electric dipole consists of charges 10 μC and -10 μC separated by a distance of 1 mm. What is the maximum torque experienced by the dipole if placed in the uniform electric field of intensity 400 V/cm?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Calculate the (i) mean free time and (ii) mean free path between collisions for the conduction electrons in copper having electron density 8.5×10^28 /m³ and resistivity 1.7×10^-8 Ωm. Charge of electron 1.6×10^-19 C, mass of electron 9.1×10^-31 kg, effective speed of electron 1.6×10^6 m/s."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Using Ampere's law, calculate the magnetic field inside, outside and on the surface of a long current carrying conductor and hence plot a graph between the magnetic field and the distance from the center of the conductor."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Show that the energy per unit volume in an electric field and magnetic field are proportional to the square of their fields."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A series circuit has 25 ohm resistance and 0.1 henry inductance. What will be initial rate of increase of current if the circuit contains a 12 V steady source? What time is required for the current to attain a value of 100 mA?"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "A wire of length L carries a current I. If the wire is formed into a circular coil, then the maximum torque in a given magnetic field B developed for a single turn is τ = (1/4π) L² I B."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Write Maxwell's equations in integral form. Convert them into differential form."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "An electron is confined to an infinite potential well of size 8.5 nm. Calculate the ground state energy of the electron and radian frequency. Given: Planck's constant = 6.62×10^-34 Js, mass of electron = 9.1×10^-31 kg."
+        }
+      ]
+    },
+    {
+      "session": "2075 Chaitra",
+      "examType": "Regular / Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "Define torsional pendulum. Derive an expression for its time period. Explain why the time period of the torsional pendulum remains unaffected even if the amplitude is large."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "What is a damped EM oscillations? Which factor in the circuit is responsible to produce such a motion? Derive a differential equation for this motion and write its solution. What will be the remedy of such motion to make it smooth?"
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "A meter stick swings as a compound pendulum when suspended from one of its end. Calculate (a) period of the oscillations and (b) equivalent length of the simple pendulum that would have the same period."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Mention the conditions for good acoustics of a hall and derive an expression for reverberation time."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Why Newton's interference fringes are circular? Derive an expression for radius of the Newton's ring due to the transmitted light."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Define dispersive and resolving power of a diffraction grating. Derive an expression for the resolving power of the grating having N slits."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A plane transmission grating having 5000 lines/cm is used to obtain a spectrum of light from a sodium lamp in the second order. Calculate the angular separation between the two sodium lines whose wavelengths are 589 nm and 589.6 nm."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Calculate the specific rotation if the plane of polarization is turned through 30.5° traversing 25 cm length of 10% sugar solution."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define an optical fiber and mention its types. Explain the numerical aperture and acceptance angle for the optical fiber and derive the expression to establish a relationship between them."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Dispersive powers for crown and flint glass lenses are 0.015 and 0.030 respectively. How can you design an achromatic contact of the lenses of focal length 50 cm?"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "What is an electric Quadrupole? Derive an expression for the electric potential at any point on the axial line at a distance 'r' from the centre of a short Quadrupole. Also, show that the electric potential at that point is inversely proportional to r³."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "Discuss the modification of Gauss law due to the presence of the dielectrics and derive a relation among displacement vector, polarization vector and the electric field."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A particle of charge -q and mass m is placed midway between two equal positive charges q0 of separation d. If the negative charge executes SHM between the positive charges, then derive an expression for the time period of the oscillations."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Calculate the mean free time and mean free path between the collisions for the free electrons in copper with number density of the electron 8.5×10^28 m^-3 and resistivity 1.7×10^-8 ohm-m. (e = 1.6×10^-19 C, m_e = 9.1×10^-31 kg and effective speed of the electron = 1.6×10^6 m/s)"
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Define the cyclotron and cyclotron frequency. Show that energy of a charged particle in a cyclotron is independent to the oscillating electric field."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "State Ampere's law in magnetism. Calculate the magnetic field outside and inside a current carrying long straight conductor."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "An inductance of an inductor L connected to a battery of emf ε through a resistor of resistance R. Show that the p.d. across the inductor after time t is V_L = ε e^-(R/L)t. At what time the p.d. across the inductor is equal to the p.d. across the resistor such that i = i0/2."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "What is magnetic flux density at the center of a circular coil of radius 2 cm and with 20 turns carrying current of 10 A?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Write Maxwell equations in differential form. State and explain the pointing vector and theorem."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "What is the physical significance of wave function? Derive the relation of Schrodinger wave equation in time dependent form."
+        }
+      ]
+    },
+    {
+      "session": "2075 Ashwin",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "Deduce the time period of a simple harmonic vibration. Explain why a loaded bus is more comfortable than an empty bus."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Explain forced oscillation with its differential equation. Write the relation for the frequency dependent amplitude and hence give a rough sketch of the resonance curve."
+        },
+        {
+          "qNo": "2 (OR)",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "Calculate the average amplitude of a sinusoidal sound wave in air of a frequency of 1.5 kHz and average intensity 10^-5 W/cm², where density of air is 1.29 kg/m³."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Give an account of bad acoustic properties of a hall and discuss the method to improve these defects."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Explain the physical meaning of Dispersive and resolving powers of a Grating. Two spectral lines have wavelengths λ and λ+Δλ respectively where Δλ << λ. Show that their angular separation Δθ in a grating spectrometer is Δθ = Δλ / √((d/m)² - λ²), where 'd' and 'm' are grating elements and no. of order respectively."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "In newton's ring experiment, 'Central spot is dark in reflected system' and 'Fringes get closer as the no. of order increased' explain. Is it possible to make central spot bright in reflected system? If so how?"
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "A soap film 5×10^-5 cm thick is viewed at an angle of 35° to the normal. Find the wavelength of the visible light which will be absent from the reflected light."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Light of wavelength 580 nm falls on a calcite crystal of certain thickness. The emerging light is circularly polarized. What must be the thickness of such crystal?"
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Calculate the focal length of combination of two thin lenses of focal length f1 and f2 separated by a distance 'd'. Find the position of two principal points."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Trace the ray diagram that shows the propagation of light through the step and graded index optical fiber. Write the importance of self-focusing in an optical fiber."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-gauss-law",
+          "wording": "Charge of uniform density ρ = 3.2 μC/m³ fills a non-conducting solid sphere of radius of 5.0 cm. What is the magnitude of the electric field a) at 3.5 cm b) 8.0 cm from the sphere's center."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "Two large parallel plates are separated by a distance of 5 cm. The plates have equal but opposite charges that create an electric field in the region between the plates. An alpha particle (q = 3.2×10^-19 C, m = 6.68×10^-27 kg) is released from the positively charged plate, and it strikes the negatively charged plate 2×10^-6 sec later. Assuming that the electric field between plates is uniform and perpendicular to the plates, what is the strength of electric field?"
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Calculate the potential at a point due to a uniform line of charge of length L at a distance D from its one end which lies in the perpendicular line."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Explain how electric energy is stored in a capacitor and derive an expression for energy density of electric field."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Explain super conductivity and its types with examples. Write the difference(s) between super conductor and perfect conductor."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "If a test charge revolves round a circular path of radius 8.5 cm where the magnetic field increases at steady rate 0.13 T/s, calculate the magnitude of induced electric field at a point 12.5 cm?"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive expression for inductances of a solenoid and toroid. Then show that inductance is the property of the coil."
+        },
+        {
+          "qNo": "14 (OR)",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "What is Hall Effect? Write its importance. Show that the hall coefficient R_H = -1/ne, where the symbols have their own meanings."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "The Sun delivers about 10³ W/m² of energy to the earth's surface through EM radiation calculate a) the total power incident on a roof of dimensions 8 m × 20 m. b) Radiation pressure and force exerted on the roof, assuming roof is perfect absorber."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "A beam of electrons having energy of each 3 eV is incident on a potential barrier of height 4 eV. If the width of the barrier is 20 nm, calculate the percentage transmission of the beam through the barrier."
+        }
+      ]
+    },
+    {
+      "session": "2074 Chaitra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Describe L.C oscillation qualitatively by using necessary circuits and graph."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Define the terms sharpness of resonance and quality factor. Derive the relation of quality factor in terms of band width."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "Define transverse wave. Develop a differential equation of the wave in a stretched string and then find the velocity of transverse wave."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "A reverberation time of 2.3 sec is observed in a hall of volume 5500 m³. The sound absorbing surface of the hall has an area of 750 m². Calculate the average absorption coefficient."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are constructive and destructive interference? Prove that the path difference for constructive interference is integer multiple of λ and that for destructive interference is odd integer multiple of λ/2."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "How can you distinguish the plane, circularly and elliptically polarized light by using nicol prism and wave plate?"
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "What is diffraction of light? Explain the dispersive power and resolving power of a diffraction grating. Derive the relation and also relate them."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "A 30 cm long polarimeter tube containing 50 cm³ of sugar solution produces an optical rotation 14.5° when placed on a polarimeter tube. If the specific rotation of sugar solution is 65°, calculate the quantity of sugar contained in the tube."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lenses of focal lengths 30 cm and 40 cm respectively are placed co-axially in air separated by a distance of 20 cm. An object is placed 40 cm in front of the first lens. Find the position and nature of the image."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "What is optical fiber? Explain numerical aperture and acceptance angle. Also compare the attenuation property, efficiency and cost of single mode and multimode optical fibers."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "What is electrical dipole and dipole moment? Derive an expression of the electric field intensity at a point due to dipole at equatorial line?"
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "Define the three electric vectors E, P, D and develop a relation between them."
+        },
+        {
+          "qNo": "10 (OR)",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A cylindrical capacitor has radii 'a' and 'b'. Show that half the energy stored lies within the cylinder whose radius is r = √(ab)."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "What will be the conductivity of sodium metal having atomic weight 22.9 and density 1.013 gm/cm³? The relaxation time of sodium metal is 3×10^-14 sec."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "What type of particles can be accelerated by a cyclotron? Explain the working of cyclotron and synchrotron with their differences."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Differentiate between electromagnetic induction and self-induction. Develop an expression for self-inductance of a toroid."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Using Ampere's law, calculate the magnetic field inside, outside and on the surface of a long current carrying conductor and hence plot a graph between the magnetic field versus distance from the center of the conductor."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Determine the energy stored in an inductor. Also, determine the energy density in magnetic field."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "A radio wave transmits 25 W/m² of power per unit area. The flat surface area is perpendicular to the direction of propagation of the wave. Calculate the radiation pressure on it and maximum electric and magnetic field associated with the wave."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "What are the significances of wave-function? Using the wave function derive an expression for the time dependent Schrodinger wave equation."
+        }
+      ]
+    },
+    {
+      "session": "2074 Ashwin",
+      "examType": "Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define centers of suspension and oscillation of a compound pendulum and show that they are interchangeable. What length of the pendulum has its minimum time period?"
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "Define SHM. Derive the expression for energy of SHM. Show that the KE and PE of simple harmonically oscillating object changes with time however the total energy is invariant."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "What is LC oscillation? Derive the differential equation of free oscillation and compare its solution with mass spring system."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-ultrasound-piezoelectric",
+          "wording": "What is piezoelectric effect? Describe the construction of a piezoelectric oscillator for the production of ultrasonic waves."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Explain how interference fringes are formed by a thin wedge shaped film examining by normally reflected light. Derive a relation for the fringe width on such system of interference fringes."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is double refraction? Explain how would you use the phenomenon to produce linear polarized light and circularly polarized light."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A diffraction grating used at normal incidence gives a line (540 nm) in a certain order superposed on the violet line (405 nm) of the next higher order. How many lines per cm are there in the grating if the angle of diffraction is 30°?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "In Ramsden's eyepiece a coaxial lens system is used. There are two lenses in air and are of equal focal length separated by a distance 2f/3. Find positions of the cardinal points."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Discuss the physical significance of numerical aperture (NA). How does it depend on refractive index of core and cladding?"
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Calculate the thickness of doubly refracting plate capable of producing a path differences of λ/4 between extraordinary and ordinary rays of wavelength 5890 Å. (Use μo = 1.53; and μe = 1.54)"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "What is an electric dipole and dipole moment? Show that electric field for a short dipole drops inversely to cube of the distance at any point from the dipole on an axial line."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "What is an electric quadrupole? Calculate potential for points on the axis of the quadrupole."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Two point charges 6 μC and -24 μC are 18 cm apart in air. Locate the positions of zero potential on the line joining the charges."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Two capacitors having capacitance 25 μF and 5 μF are connected in parallel and charged with a 100 V power supply. Calculate the total energy stored in the two capacitors."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "What is superconductor? Explain critical magnetic field. Describe the characteristics of superconductor."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Explain Biot-Savart law. Show that a current carrying circular coil behaves as a magnetic dipole for a large distance."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Explain meaning of self induction. Calculate inductance for a solenoid and Toroid."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Deuterons in a cyclotron describe a circle of radius 0.32 m just before emerging from dees. The frequency of the applied emf is 10 MHz. Find the flux density of the magnetic field and the energy of deuterons emerging out of the cyclotron. (mass of deuterons = 3.32×10^-27 kg)"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "What are Maxwell's equations? Using Maxwell equations derive electromagnetic (em) wave equation in dielectric medium. Prove that em wave travels with velocity less than velocity of light in such medium."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-debroglie-uncertainty",
+          "wording": "A non relativistic particle is moving three times as fast as an electron. The ratio of the de-Broglie wavelength of the particle to that of the electron is 1.813×10^-4. Calculate the mass of the particle."
+        }
+      ]
+    },
+    {
+      "session": "2073 Shrawan",
+      "examType": "New Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Write the differences between mechanical oscillation and e.m. oscillation. Set up the differential equation of damped harmonic mechanical oscillation. Obtain the relation for frequency of such oscillation. Hence explain the conditions for different types of damped oscillation."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Define sharpness of resonance. Derive the relation for current amplitude of forced e-m oscillation."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "What are the measures of good acoustic building? Show that the reverberation time decrease with increase in absorbing factors in a hall."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin lenses of focal length f1 and f2 separated by a distance having an equivalent focal length 50 cm. The combination satisfies the condition for no chromatic aberration and minimum spherical aberration. Find the separation between the two lenses if both lenses are of same materials."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Prove that the intensity of first maxima is 4.54% of the central maxima in Fraunhoffer's single slit diffraction."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Write the physical meaning of dispersive power and resolving power of grating. Show that resolving power is directly proportional to the total number of rulings on the grating."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Newton's Rings arrangement is used with a source emitting two wavelength λ1 and λ2. It is found that the nth dark ring due to λ1 coincides with (n+1)th dark ring to λ2. Find the diameter of nth dark ring. (λ1 = 6×10^-5 cm, λ2 = 5.9×10^-5 cm, radius of curvature of the lens R = 90 cm)."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "A quartz crystal has refractive indices 1.553 and 1.544. Calculate the thickness of a quarter wave plate for sodium light of wavelength 5890 Å."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "Explain the terms stimulated emission, population inversion, optical pumping and metastable. Explain working principle of He-Ne laser."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "A heavy circular ring of radius R oscillates in a vertical plane about a horizontal axis at a distance x from the center. Show that the time period is minimum when x = R."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Derive the relation for potential at any point due to an electric dipole and show that no work is done in bringing a charge from infinity to dipole along the perpendicular bisector of the dipole."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A plastic rod contains uniformly distributed Q charge. The rod has been bent in 120° circular arc of radius 'r' as shown in figure. Prove that the electric field intensity at the center of bent rod is E = 0.83 Q / (4πε0 r²)."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Derive the relation for rise and fall of current in charging and discharging of capacitor through resistor. Plot graphs between current and time and explain the figures."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "The space between two concentric conducting spherical shells of radii b = 1.70 cm and a = 1.20 cm is filled with a substance of dielectric constant k = 23.5. A potential difference V = 73 V is applied across the inner and outer shells. Determine (a) the capacitance of the device (b) the free charge q on the inner shell."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "What is Hall-effect? Derive an expression for the Hall coefficient and established the relation between mobility of charge carrier and conductivity of material of wire."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Derive a relation resistivity of a conductor using microscopic view. From your result, explain why resistivity of a conductor increase with increasing temperature."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Explain the phenomenon of self induction. Calculate the value of inductance for (a) long solenoid and (b) Toroid."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "What is Ampere's law? Derive the expression for magnetic flux density outside and inside a long straight conductor carrying current I."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Define Poynting vector. Prove that S = (E × B)/μ0, where the symbols have their usual meanings."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Discuss the significance of the wave function and deduce the time independent Schrodinger's wave equation."
+        }
+      ]
+    },
+    {
+      "session": "2072 Chaitra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Differentiate between bar pendulum and torsional pendulum. Prove that there exists four collinear points in bar pendulum."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Prove that LC circuit is an analogy of simple harmonic motion and hence prove that maximum energy stored in electric field is equal to maximum energy stored in magnetic field."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "In simple harmonic motion, when the displacement is one-half the amplitude, what fraction of the total energy is KE and what fraction is PE? At what displacement is the energy half KE and half PE?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "A source of sound has a frequency of 256 Hz and amplitude of 0.50 cm, calculate the energy flow across a square cm per sec. The velocity of sound in air is 330 m/s and density of air is 1.29 kg/m³."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Prove that interference in thin film of reflected and transmitted light are complementary to each other."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "What is diffraction of light? Discuss the intensity distribution with special reference to diffraction of light in a single slit."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lenses of focal lengths 30 cm and 40 cm respectively are placed co-axially in air separated by a distance of 20 cm. An object is placed 40 cm in front of the first lens. Find the position and nature of the image."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "A 200 mm long tube and containing 48 cm³ of sugar solution produces an optical rotation of 11° when placed in a saccharimeter. If the specific rotation of sugar solution is 66°, calculate the quantity of sugar contained in the tube in the form of a solution."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "In a Newton's ring experiment the diameter of the 10th ring changes from 1.40 cm to 1.27 cm when a liquid is introduced between the lens and the plate. Calculate the refractive index of the liquid."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "What is an optical fiber? Show that Numerical aperture of an optical fiber is given by the expression, NA = μ1√(2Δ), where the symbols carry their usual meanings."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Determine the electric field at a distance z on the central axis from the center of a charged ring. Also, find the maximum value of electric field."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Calculate the potential at any point due to an electric dipole. Also, find the potential on the axial line."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Over certain region of space the electric potential is V = 15x - 3x²y + 12yz². Find the expression for the x, y and z components of the electric field over this region. What is the magnitude of the field at the point P that has coordinates (1, 0, -2) m?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Write the general methods to calculate the capacitance of a capacitor and hence determine the capacitance of a cylindrical capacitor of inner and outer radii 'a' and 'b' respectively."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Calculate the drift speed of electrons when 20 A current is supplied through a copper wire of cross-sectional area 1 mm² and electron density 10^28 m^-3."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Determine the energy stored in an inductor. Hence, prove that the energy density in magnetic field is directly proportional to square of magnetic field."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Obtain an expression for magnetic field intensity due to a circular coil carrying current at its axial point."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "A copper strip 3.0 cm wide and 2.0 mm thick is placed in a magnetic field 1.75 T. If a current of 150 A is setup in the strip, calculate (i) Hall voltage and (ii) Hall mobility if the number of electrons per unit volume is 8.4×10^28 m^-3 and resistivity is 1.72×10^-8 ohm-m."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Define poynting vector. Prove that S = (1/μ)(E × B)."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "A beam of electrons having energy of 3 eV is incident on a potential barrier of height 4 eV. If the width of the barrier is 20 Å, calculate the percentage transmission of the beam through the barrier."
+        }
+      ]
+    },
+    {
+      "session": "2072 Kartik",
+      "examType": "New Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "Differentiate between bar pendulum and torsional pendulum. Using a torsional pendulum, derive a relation for modulus of rigidity of the metallic wire."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Compare the damped and forced LCR oscillation. Derive the differential equation of forced em-oscillation and compare it with driven mechanical oscillation."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Show that in a bar pendulum, minimum time period is achieved if radius of gyration is equal to the distance of point of suspension or point of oscillation from center of gravity."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Write some features of acoustically good auditorium. Derive Sabine's formula."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lenses of focal lengths 3 cm and 4 cm respectively are placed coaxially in air separated by a distance of 2 cm. An object is placed at 4 cm in front of first lens. Locate the positions of the principal points and final image."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is polarization? Derive the relation for plane, elliptical and circular polarized light."
+        },
+        {
+          "qNo": "5 (OR)",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are the coherent sources of light? How such sources develop in lab? Show that the square of diameters of the nth dark ring by the reflected light of Newton's ring is directly proportional to the natural number."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define acceptance angle and numerical aperture. In an optical fiber, show that Numerical Aperture (NA) = μ_core√(2Δ), symbols have their usual meanings."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "In a Fraunhofer Single slit diffraction, a convex lens of focal length 20 cm is placed just after a slit of width 0.6 mm. If a plane wave of wavelength 6000 Å falls on slit normally, calculate the separation between the second minima on either side of central maximum."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Calculate the minimum no of lines per cm in a 2.5 cm wide grating which will just resolve the sodium lines 5890 Å and 5896 Å in second order spectrum."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A thin ring made of plastic of radius R is uniformly charged with linear charge density λ. Calculate the electric field intensity at any point at an axial distance y from the center. If electron is constrained to be in axial line of the same ring, show that the motion of electron is SHM."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "Discuss the behavior of dielectrics in a parallel plate capacitor. Based on Gauss law of electrostatic in dielectric, show that D = ε0 E + P, where symbols have their usual meaning."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "The potential in a region between x = 0 m and x = 6 m is V = a + bx² where a = 10 V and b = -7 V/m². Determine (i) the potentials at x = 0 m, 3 m and 6 m and (ii) the magnitude and direction of electric fields at x = 0 m, 3 m and 6 m."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "What are the current density and mobility? Explain the atomic view of the resistivity and show that ρ = m/(ne²τ), where symbols have their usual meanings."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "Give general method of calculating capacitance of a capacitor. Use the method to calculate the capacitance of a spherical capacitor."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A toroid has number of turns 1250, internal radius 52 mm, external radius 95 mm and thickness of the ring 13 mm, calculate the inductance."
+        },
+        {
+          "qNo": "13 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A solenoid having an inductance of 6.3 μH is connected in series with a 1.2 kΩ resistance. If a 14 V battery is connected across the pair, how long will it take for the current through the resistor to reach 80% of its final value?"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "Explain Hall effect. What results you can draw from Hall experiment? Obtain an expression for the Hall voltage in a current carrying specimen placed in a magnetic field."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "State Maxwell equation in integral form. Convert them into differential form. Explain each of these equations."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "A free particle is confined in a box of width L. Using Schrodinger wave equation find an expression for energy eigen value."
+        }
+      ]
+    },
+    {
+      "session": "2071 Shawan",
+      "examType": "New Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "Derive a relation to find the moment of inertia of a rigid body about an axis passing through its center of gravity using the torsional pendulum."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "What is resonance? Formulate the differential equation of forced electromagnetic oscillation. Then determine the expression for resonant frequency."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "A string has a linear density of 625 gm/m and is stretched with a tension 50 N. A wave, whose frequency and amplitude are 160 Hz and 10 mm respectively, is travelling along the string. At what average rate is the wave transporting energy along the string?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Why is it important to study the reverberation time, before the construction of a Cinema Hall? Derive a relation for reverberation time based on absorption coefficient, volume and surface area of the hall."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What happens to the energy when waves perfectly cancel to each other in interference? Derive the relations for thin film interference by reflected light."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Show that the diameters of the Newton's rings when two surfaces of radii R1 and R2 are placed in contact are related by the relation (1/R1) - (1/R2) = (4nλ/d_n²), where n is the integer number of the fringes."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A grating with 250 grooves/mm is used with an incandescent light source. Assume the visible spectrum to range in wavelength from 400 to 700 nm. In how many orders can one see the entire visible spectrum?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Define the polarization of light. Write its importance in different optical instruments. Derive the relation for the thickness of quarter wave plate and half wave plate."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lenses of focal length 3 cm and 4 cm respectively are placed coaxially in air and separated by distance of 2 cm. An object is placed 4 cm in front of the first lens. Find the position, the nature of the image and its lateral magnification."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "A glass-clad fiber is made with a core glass of refractive index 1.55 and the cladding is doped to give a fractional index difference of 5.5×10^-4. Determine (i) Cladding index (ii) the critical internal reflection angle (iii) the external critical acceptance angle and (iv) numerical aperture (NA)."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A particle of charge -q and mass m is placed midway between two equal positive charges q0 of separation d. If the negative charge -q is displaced in perpendicular direction to the line joining them and released. Show that the particle describes a SHM with a period T = √(ε0 m π³ d³ / (q q0))."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Calculate electric field at any point in axial distance due to a dipole and a quadrupole. What conclusion you can draw from your results."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-gauss-law",
+          "wording": "Charges are uniformly distributed throughout the volume of an infinitely large cylinder of radius 'a'. Show that the electric field at a distance 'r' from the cylinder axis r < a is given by E = ρr/(2ε0) where ρ is the volume charge density."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A cylindrical capacitor has radii a and b. Show that half the stored electric potential energy lies within a cylinder whose radius is r = √(ab)."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "Explain Hall Effect. Derive a relation for hall resistance. From this relation explain the meaning of quantization of hall resistance."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "The current density in a cylindrical wire of radius R = 2 mm and uniform cross-sectional area is given by J = 2×10^5 A/m². What is the current through the outer portion of the wire between radial distances R/2 and R?"
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Explain the phenomenon of 'self-induction'. Find an expression for the self-induction of a toroid having N numbers of turns, radius r and carrying current i."
+        },
+        {
+          "qNo": "14 (OR)",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "State Ampere's law. Find the expressions for magnetic field outside and inside the long straight wire by using this law."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Write down the Maxwell's equations for non conducting medium. Find the equation of propagation of plane electromagnetic wave for E-field and B-field for such medium. Show that electromagnetic wave travels with velocity less than velocity of light in such medium."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Derive schrodinger time independent wave equation. A particle is moving in one dimensional potential well of infinite height and width 'a'. Find the expression for energy of the particle."
+        }
+      ]
+    },
+    {
+      "session": "2070 Chaitra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Distinguish between free and forced vibrations. Write the differential equation of forced oscillation. Determine the amplitude of oscillation for forced oscillation and hence explain sharpness of the resonance."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "Define simple harmonic motion. Show the average kinetic energy is half of the total energy of a particle executing simple harmonic motion."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "A 2 μF capacitor is charged upto 50 V. The battery is disconnected and 50 mH coil is connected across the capacitor so that LC oscillation occurs. Calculate the maximum value of the current in the circuit."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "The elastic limit of steel forming a piece of wire is equal to 2.70×10^8 Pa. What is the maximum speed at which transverse wave pulses can propagate along this wire without exceeding this stress? (density of steel = 7.89×10³ kg/m³)"
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are Newton's rings? How can you use these rings to determine the refractive index of a given liquid?"
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Discuss the phenomenon of Fraunhofer diffraction at a single slit. Show that the relative intensities of the successive maxima are 1 : 4/(9π²) : 4/(25π²) ..."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Light of wavelength 6000 Å falls normally on a thin wedge shaped film of refractive index 1.4, forming fringes that are 2 mm apart. Find the angle of the wedge."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "If the plane of vibration of the incident beam makes an angle of 30° with the optic axis, compare the intensities of extraordinary and ordinary light."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Show that the diameter of circle of least confusion depends on the diameter of lens aperture and dispersive power of the material of the lens but is independent of the focal length of the lens."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "An optical fiber has a numerical aperture of 0.22 and core refractive index 1.62. Determine the acceptance angle for the fiber in a liquid which has a refractive index of 1.25. Also, determine the fractional refractive index change."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Prove that electric field due to a short dipole at axial point is twice that at equatorial point."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A capacitor of capacitance C is discharging through a resistor of resistance R. After how many time constants is the stored energy 1/8 of its initial value?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Give a general method to calculate electric field and potential due to continuous charge distribution. Using your method, calculate electric field at an equatorial distance y due to a long charged rod having linear charge density λ."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Consider a circular coil of radius R carrying current I. Find the magnetic field at any point on the axis of the loop at a distance z from the center of the loop. Show that the circular current carrying coil behaves as a magnetic dipole for large distance."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "In a Hall Effect experiment, a current of 3.2 A lengthwise in a conductor 1.2 cm wide, 4.0 cm long and 9.5 μm thick produces a transverse Hall voltage (across the width) of 40 μV when a magnetic field of 1.4 T is passed perpendicularly through the thin conductor. From this data, find (a) the drift velocity of the charge carriers and (b) the number density of charge carriers."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive an expression for growth and decay of current in LR circuit. Explain inductive time constant by sketching graph between current and time for both cases."
+        },
+        {
+          "qNo": "14 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive expressions for inductance of a Solenoid and Toroid. Then show that inductance is the property of the coil."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "em-displacement-eddy",
+          "wording": "Write and explain Ampere's law in magnetism. How Maxwell modified it. Based on this modified equation, explain the term displacement current. Prove displacement current is equal to conduction current."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Explain Schrodinger's wave equation. Derive time independent Schrodinger wave equation. Use this equation to find energy for a particle in a box of infinite square well potential."
+        }
+      ]
+    },
+    {
+      "session": "2069 Chaitra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Point out the similarities and dissimilarities between the oscillations of bar pendulum and torsional pendulum. Show that the radius of gyration is equal to distance from center of suspension to center of gravity of compound pendulum, when time period is minimum."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Derive a differential equation for LC Oscillation. Show that the maximum value of electric and magnetic energies stored in LC circuit is equal."
+        },
+        {
+          "qNo": "2 (OR)",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "Prove that if a transverse wave is travelling along a string, then the slope at any point of the string is numerically equal to the ratio of the particle speed to the wave speed at that point."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "The time of reverberation of an empty hall is 1.5 sec with 500 audiences present in the hall the reverberation time falls to 1.4 sec. Find the no. of persons present in the hall if the reverberation time falls down to 1.32 sec."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that the intensity of the first subsidiary maxima of Fraunhoffer's diffraction at a single slit is 4.5% of that of principal maxima."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is double refraction? Explain how Nicol prism can be used as polarizer and analyzer?"
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "In a Newton's ring experiment, the radius of curvature of the lens is 5 cm and the lens diameter is 20 mm. (a) How many bright rings are produced? Assume that λ = 589 nm (b) How many bright rings would be produced if the arrangement were immersed in water (μ = 1.33)?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A diffraction grating 3 cm wide produces the second order at 33° with light of wavelength 600 nm. What is the total number of lines on the grating."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "What is population inversion? Explain why laser action cannot occur without population inversion between atomic levels?"
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "What are cardinal points of an optical system? Determine the equivalent focal length of a combination of two thin lenses separated by a finite distances."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A ring has a charge q uniform distributed in it. Derive an expression for the electric field at any point on the axial line of the ring. Extend your result to find the potential."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Write an expression for electric field at any point in the axial line of a charged ring. Using this equation, calculate the electric field at any point in the axial line of a charged disk."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "What is the magnitude of the electric field at the point (3, 2) m if the electric potential is given by V = 2x + 5xy + 3y² volts. What acceleration does an electron experiences in the x-direction."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Derive an equation J = σE. Explain why resistivity of a conductor increases with increasing temperature plot a graph between R_θ (Resistance at any temperature θ) and temperature. Based on the graph, explain what are superconductor? How they differ from perfect conductor? Describe the characteristics of superconductor."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive an expression for energy stored in magnetic field. Show that the energy stored per unit volume is directly proportional to the square of the magnetic flux density. Compare this result with electric energy density."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "What is self induction? Define inductance of a coil. Show by calculation inductance of a coil depends on the permeability of a medium and the geometry of the coil."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "A long circuit coil consisting of 50 turns with diameter 1.2 m carries a current of 10 Amp. (a) Find the magnetic field at a point along the axis 90 cm from the center. (b) At what distance from the center, along the axis, the field is 1/8 as great as at the center."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Describe the principal and working of Cyclotron. Show that the time taken by the ion in a Dee to travel a semicircle is exactly same whatever be its radius and velocity."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Write Maxwell's equations in free space and dielectric medium. With the help of Maxwell's equations, Derive charge conservation theorem."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "A beam of electrons having energy of each 3 eV is incident on a potential barrier of height 4 eV. If the width of the barrier is 20 Å, calculate the transmission coefficient of the beam through the barrier."
+        }
+      ]
+    },
+    {
+      "session": "2069 Ashad",
+      "examType": "New Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Obtain an expression for the time period of a compound pendulum and show that its time period is unaffected by the fixing of a small additional mass to it at its centre of suspension."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "What is electromagnetic oscillation? Derive differential equation of damped LCR oscillation and find its frequency."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-shm-energy",
+          "wording": "A particle is moving with simple harmonic motion in a straight line. If it has a speed v1 when the displacement is x1 and speed v2 when the displacement is x2 then show that the amplitude of the motion is, a = [(v2² x1² - v1² x2²)/(v2² - v1²)]^(1/2)."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "In the progressive wave, show that the potential energy and kinetic energy of every particle will change with time but the average K.E. per unit volume and P.E. per unit volume remains constant."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Two coherent sources having constant phase δ but different amplitudes A1 and A2 superimpose, prove that the intensity of superimposed beam is I = A1² + A2² + 2 A1 A2 cosδ."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Explain the phenomenon of double refraction. Describe the construction and action of Nicol prism."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "White light is incident on a soap film at an angle sin^-1(4/5) and the reflected light on examination by a spectrometer shows dark bands. The consecutive dark bands correspond to wavelength 6.1×10^-5 cm and 6.0×10^-5 cm. If μ = 1.33 for the film, calculate its thickness."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Light of wavelength 600 nm is incident normally on a slit of width 0.1 mm. Calculate the intensity at θ = 0.2°."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two lenses of focal lengths 8 cm and 4 cm are placed at a certain distance apart. Calculate the position of principal points if they form an achromatic combination."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "An optical fiber has a NA of 0.2 and a cladding refractive index of 1.59. Determine acceptance angle for the fiber in water which has a refractive index of 1.33."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A ring has a charge q uniformly distributed in it. Find the expression for the electric field at any point on the axial line of the ring. Locate the point at which the field is maximum."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Prove that electric field due to a short dipole at axial point is twice that at equatorial point."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "A particle of charge -q and a mass m is placed midway between two equal positive charges q0 of separation d. If the negative charge -q is displaced in perpendicular direction to the line joining them and released, show that the particle describes a SHM with a period T = [ε0 m π³ d³ / (q q0)]^(1/2)."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A cylindrical capacitor has radii a and b. Show that half the stored electric potential energy lies within a cylinder of radius r = √(ab)."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "A flat silver strip of width 1.5 cm and thickness 1.5 mm carries a current of 150 A. A magnetic field of 2.0 Tesla is applied perpendicular to the flat face of the strip. The emf developed across the width of strip is measured to be 17.9 μV. Estimate the number density of free electrons in the metal."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "A straight wire segment of length l carries current I. Show that the magnetic field B produced by that segment at a distance y from it along a perpendicular bisector is B = (μ0 / 2πy) [l / (l² + 4y²)^(1/2)]."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Find the inductance of a toroid having N number of turns and radius R."
+        },
+        {
+          "qNo": "14 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Show that the energy per unit volume in electric field and magnetic field are proportional to the square of their fields."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "State and explain Maxwell's equations. Derive the continuity equation: ∇·J = -∂ρ/∂t."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Determine the total energy of a particle using Schrodinger equation, when the potential energy has value V = 0 for 0 < x < a, and V = ∞ for x ≤ 0 and x ≥ a."
+        }
+      ]
+    },
+    {
+      "session": "2068 Chaitra",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-torsional-pendulum",
+          "wording": "Differentiate between linear and angular harmonic motion. Show that the motion of torsion pendulum is angular harmonic motion. Also find its time period."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "Derive the differential equation of the forced oscillation of LCR circuit with an AC source and find the expression for the current amplitude. Hence explain the condition of current resonance in such circuit."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "A 750 g block oscillates on the end of a spring whose force constant, k = 56 N/m. The mass moves in a fluid which offers a resistive force F = -bv, where b = 0.162 Ns/m. What is the period of the oscillation?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "A room has dimensions 6 m × 4 m × 5 m. Find: i) Mean free path of sound wave in the room ii) The number of reflections made per second by the sound wave with the walls of the room. (Take velocity of sound in air = 350 m/s)."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Define interference. Show that interference in thin film due to reflected and transmitted lights are complementary."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are Newton's rings? How can you determine the refractive index of given liquid using Newton's rings experiment?"
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Explain the dispersive and resolving power of a diffraction grating. Derive expressions and develop a relation between them."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "A 200 mm long tube containing 48 cm³ of sugar solution produces an optical rotation of 11° when placed on a saccharimeter. If the specific rotation of sugar solution is 66°, calculate the quantity of sugar contained in the tube in the form of solution."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Prove that the condition for achromatism for the combination of two lenses of focal length f1 and f2 having dispersive power ω1 and ω2 placed at a separate distance x is (ω1/f1) + (ω2/f2) = (x/f1 f2)(ω1 + ω2)."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "Differentiate between spontaneous and stimulated emission of radiation. Explain the construction and working of He-Ne laser with a suitable energy level diagram."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Derive an expression for the electric field at a point P at a distance x from a circular plastic disc of radius a along its central axis. Does this expression for E reduces to an expected result for x >> a?"
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A capacitor of capacitance 'C' is discharged through a resistor of resistance 'R'. After how many time constants is the energy stored becomes one fourth of initial value?"
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Calculate the electric field due to a uniformly charged rod of length l at a point along its long axis at a distance 'a' from its nearest end."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "Explain the principle and working of cyclotron. Show that the time spent by the particle in a Dee is independent of its speed and radius of its circular path."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "Use Biot Savart Law to calculate magnetic field on the axial line of a current carrying circular loop. Explain how the coil behaves for a large distance point."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "A copper strip 150 μm thick is placed in a magnetic field of strength 0.65 T perpendicular to the plane of the strip and current of 23 Amp is set up in the strip. Calculate: (i) the Hall voltage (ii) Hall coefficient and (iii) Hall mobility, if the number of electrons per unit volume is 8.5×10^28 /m³ and resistivity is 1.72×10^-8 Ohm-m."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-displacement-eddy",
+          "wording": "A parallel plate capacitor with circular plates of 10 cm radius is charged producing uniform displacement current density of magnitude 20 A/m². Calculate (i) dE/dt in the region (ii) Displacement current and (iii) Induced magnetic field."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Obtain an expression for energy transfer rate by electromagnetic wave. From your result show that I ∝ E_rms². Where I is the intensity em wave and E_rms is root mean square value of electric field."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Derive the schrodinger time independent wave equation. Also what do you mean by a potential barrier?"
+        }
+      ]
+    },
+    {
+      "session": "2067 Ashadh",
+      "examType": "Regular/Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Show that there are four collinear points within compound pendulum having same time period. Give their physical significance."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Derive the differential equation of damped harmonic oscillation in LCR circuit. Solving the equation find the damped frequency of the oscillation and explain its significance."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "A uniform circular disk whose radius R is 12.6 cm is suspended as a physical pendulum from a point on its rim. (a) What is its period? (b) At what radial distance r < R, is there a pivot point that gives the same period?"
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Define absorption coefficient of sound. Derive a relation between reverberation time and absorption coefficient for acoustically good hall."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Explain how interference fringes are formed by a thin wedge shaped film, when examined by normally reflected light. How will you estimate the difference of film thickness between two points?"
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Show that the intensity of second order maxima of Fraunhoffer's single slit diffraction is (2/5π)² times the intensity of central maxima."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "In Newton's ring arrangement a source emitting two wavelengths 6×10^-7 m and 5.9×10^-7 m is used. It is found that nth dark ring due to one wavelength coincides with (n + 1)th dark ring due to other. Find the diameter of the nth dark ring if radius of curvature of lens is 0.9 m."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Calculate the thickness of quarter wave plate for light of wavelength 5893 Å. Given refractive indices of ordinary and extraordinary ray are 1.544 and 1.553 respectively."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-fiber-optics",
+          "wording": "Define acceptance angle of an optical fiber. Derive the relation for Numerical Aperture (NA) of the optical fiber. Also write down its significance."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lenses of focal lengths 0.2 m and 0.3 m are placed coaxially 0.10 m apart in air. An object is located 0.6 m in front of the lens of smaller focal length. Find the position of the two principal points and that of image."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Derive an expression for the electric potential at any point on the axis of the uniformly charged disk. Extend your result to calculate electric field."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Derive an expression for the electric field at any point on the axis of the short linear quadrupole."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-capacitors-rc",
+          "wording": "A copper slab of thickness b is inserted into a parallel plate capacitor exactly half way between the plates. If the separation of the plate is d and the area of each plate is A, show that the change in capacitance is equal to ε0 A b / ((d - b)d)."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "What is the drift speed of the conduction electrons in a copper wire (molecular mass = 63.54 g/mol, density 8.96 g/cm³) with radius 900 μm when it has a uniform current 17 mA flowing in the wire?"
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "A long straight wire of radius R carries a uniformly distributed current I. Calculate magnetic fields at any points inside and outside the wire."
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "The conducting rod shown in figure has length L and is being pulled along horizontal, frictionless conducting rails at a constant velocity v. The rails are connected at one end with a metal strip. A uniform magnetic field B, directed out of the page, fills the region in which the rod moves. Derive an expression for the rate of thermal energy being generated in the rod."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A coil has an inductance of 53 mH and a resistance of 0.35 Ω. If a 12 V emf is applied across the coil, how much energy is stored in the magnetic field after the current has built up to its equilibrium value? After how many time constants will half this equilibrium be stored in the magnetic field?"
+        },
+        {
+          "qNo": "14 (OR)",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "In a certain cyclotron a proton moves in a circle of radius 0.5 m. The magnitude of the magnetic field is 1.20 T. What is the oscillator frequency? What is the kinetic energy of the proton in eV?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-poynting-radiation",
+          "wording": "Define poynting vector. Prove that S = (1/μ0)(E × B), where the symbols have their usual meanings."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "An electron is trapped in an one dimensional infinite potential well of width 'a' such that V = ∞ for 0 ≥ x and x ≥ a, V = 0 for 0 < x < a. Using boundary condition, prove that the total energy of the system is E = π² n² ħ² / (2 m a²). Where symbols carry their usual meanings."
+        }
+      ]
+    },
+    {
+      "session": "2067 Ashwin",
+      "examType": "New Back",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Define forced oscillation. Show that the total energy of the damped oscillation decreases with increasing time."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-lc-oscillation",
+          "wording": "Derive a differential equation for LC oscillation. Solve the equation and show that the maximum value of electric and magnetic energies stored in L.C. circuit are equal."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "A meter stick swings about pivot point at one end, at distance 'h' from the stick's center of mass. Calculate the period of oscillation using parallel axis theorem."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "acoustics-reverberation-sabine",
+          "wording": "Give an account of bad acoustic properties of a hall. Derive the expression for reverberation time in a good acoustics of a hall."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "What are coherent sources? Describe a method for determining the refractive index of transparent liquid film using the interference phenomenon."
+        },
+        {
+          "qNo": "4 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "Describe the construction of Nicol Prism. Explain how it can be used as polarizer and analyzer."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "A diffraction grating is used at normal incidence. In such arrangement a green line (λ = 5400 Å) of certain order is superimposed on the violet line (λ = 4050 Å) of the next order. If the angle of diffraction is 30°, how many lines are there in 1 centimeter?"
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "A light source emits light of two wavelengths 4300 Å and 5100 Å. The source is used in a double slit experiment. The distance between the sources and the screen is 1.5 m and the distance between the slits is 0.025 mm. Calculate the separation between the third order bright fringes due to these two wavelengths."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "A thin convex and thin concave lens, each of focal length 50 cm, are coaxially situated and separated by 10 cm. Find the position and nature of the final image formed of an object placed 20 cm from the convex lens."
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "What is population inversion? Explain the lasing action of a gas laser with necessary energy level diagram."
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-ring-disc",
+          "wording": "Consider a circular plastic disk of radius R that has a positive surface charge of uniform density on its upper surface. Find the electric field at any point at a distance x from the centre of the disk along its central axis."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Define electric quadrupole. Calculate the electric potential of linear quadrupole of separation 2a at an axial distance r from its centre."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "em-displacement-eddy",
+          "wording": "As a parallel plate capacitor with circular plates 20 cm in diameter is being charged, the current density of the displacement current in the region between the plates is uniform and has a magnitude of 20 A/m². Calculate the magnitude of magnetic field (B) at a distance r = 50 mm from the axis of symmetry of this region. Also calculate dE/dt in this region."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Assuming that each atom of copper contributes one free electron, calculate the drift velocity of free electrons in copper conductor of cross sectional area 10^-4 m² carrying a current of 200 A. Given: Atomic weight of copper = 63.5 g/mol, Density of copper = 8.94×10³ kg/m³, Charge of an electron = 1.6×10^-19 C."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-biot-savart-ampere",
+          "wording": "State Ampere's law. Use this law to find magnetic field that a current produces inside and outside a long straight wire of circular cross section."
+        },
+        {
+          "qNo": "12 (OR)",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "Derive an expression for energy stored in an inductor. Show that the magnetic energy density is directly proportional to the square of the magnetic flux density. How can you compare electric energy density with this result?"
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "A cyclotron which has the dees of radius 42 cm and magnetic field of flux density 0.5 weber/m² is employed to accelerate protons. If the final velocity of the proton is 2.02×10^7 m/sec, calculate the charge to mass ratio for the proton and the frequency of the alternating potential between the dees."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "In the given figure, when switch S is closed on a, the current rises and approaches a limiting value ε/R. a) Find the current through the inductor as a function of time. b) When the switch is closed on b, the current reduces to zero. Find the rate of decay of current through the inductor."
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "State Maxwell equations in integral form. Convert them into differential form. Explain each of these equations."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Discuss the significance of the wave function and deduce the time independent Schrodinger equation."
+        }
+      ]
+    },
+    {
+      "session": "Model Question",
+      "examType": "Regular",
+      "courseCode": "SH 402",
+      "questions": [
+        {
+          "qNo": "1",
+          "marks": 5,
+          "topicId": "osc-physical-pendulum",
+          "wording": "Define physical pendulum show that point of Suspension and point of oscillation are interchangeable."
+        },
+        {
+          "qNo": "1 (OR)",
+          "marks": 5,
+          "topicId": "osc-damped-oscillation",
+          "wording": "Define damped harmonic oscillator; find time period and frequency for under damping oscillation."
+        },
+        {
+          "qNo": "2",
+          "marks": 5,
+          "topicId": "optics-interference",
+          "wording": "Define interference. Show that interference in thin film due to reflected and transmitted light are complementary."
+        },
+        {
+          "qNo": "2 (OR)",
+          "marks": 5,
+          "topicId": "optics-polarization",
+          "wording": "What is double refraction? Obtain the mathematical relation for linearly, circularly and elliptically polarized light."
+        },
+        {
+          "qNo": "3",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Define diffraction. Derive the intensity distribution pattern of single slit due to diffraction."
+        },
+        {
+          "qNo": "4",
+          "marks": 5,
+          "topicId": "optics-laser",
+          "wording": "What is the importance of laser? Discuss the laser action of He-Ne laser with labeled diagram."
+        },
+        {
+          "qNo": "5",
+          "marks": 5,
+          "topicId": "acoustics-progressive-wave",
+          "wording": "The maximum Pressure Variation that the ear can tolerate in loud Sound is about 20 N/m². If normal atmospheric pressure is about 10^5 Pascal what is the corresponding maximum displacement for sound wave in air of frequency 1000 Hz. (density of air 1.3 kg/m³ and velocity of sound in air is 343 m/sec)."
+        },
+        {
+          "qNo": "6",
+          "marks": 5,
+          "topicId": "optics-geometrical",
+          "wording": "Two thin converging lenses of focal length 20 cm and 40 cm respectively are placed Coaxially 10 cm apart. An object is located at a distance 48 cm from the first lens. Find (a) Position of image (b) Position of principal point and (c) position of focal points."
+        },
+        {
+          "qNo": "7",
+          "marks": 5,
+          "topicId": "optics-diffraction",
+          "wording": "Light is incident normally on a grating 0.5 cm wide having 2500 lines? Find the angle of diffraction for the principal maxima of two sodium line in first order spectrum. (λ1 = 5890 Å, λ2 = 5896 Å). Are the two lines resolved?"
+        },
+        {
+          "qNo": "8",
+          "marks": 5,
+          "topicId": "osc-forced-oscillation-resonance",
+          "wording": "A circuit has L = 10 mH and C = 1 μF, How much resistance must be inserted in the circuit to reduce the (undamped) resonance frequency by 0.01%?"
+        },
+        {
+          "qNo": "9",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Design an electric-quadrupole. Derive the electric field intensity at point on the axial line of the quadrupole."
+        },
+        {
+          "qNo": "9 (OR)",
+          "marks": 5,
+          "topicId": "electro-dipole-quadrupole",
+          "wording": "Derive an expression for the potential at any point due to an electric dipole."
+        },
+        {
+          "qNo": "10",
+          "marks": 5,
+          "topicId": "electro-dielectrics",
+          "wording": "An air filled parallel plates Capacitor has a Capacitance of 1.3 pF. The separation of the plates is doubled and wax is inserted between them. The new Capacitance is 2.6 pF. Find the dielectric constant of the wax."
+        },
+        {
+          "qNo": "11",
+          "marks": 5,
+          "topicId": "em-conduction-superconductivity",
+          "wording": "Define resistivity. Discuss Atomic view of resistivity and show that ρ = m/(ne²τ). Where symbols carry to their usual meaning."
+        },
+        {
+          "qNo": "12",
+          "marks": 5,
+          "topicId": "em-cyclotron-synchrotron",
+          "wording": "What is the magnitude of magnetic field needed for deuteron to be accelerated in the cyclotron? (m_d = 3.34×10^-27 kg)"
+        },
+        {
+          "qNo": "13",
+          "marks": 5,
+          "topicId": "em-hall-effect",
+          "wording": "State & explain Hall Effect. Derive an expression for Hall coefficient for an Electron."
+        },
+        {
+          "qNo": "14",
+          "marks": 5,
+          "topicId": "em-inductance-lr",
+          "wording": "A circular loop of wire 10 cm in radius carries a current 100 Amp. What is the energy density at the center of the loop?"
+        },
+        {
+          "qNo": "15",
+          "marks": 5,
+          "topicId": "emwaves-maxwell-wave-eq",
+          "wording": "Prove that the speed of electromagnetic wave is equal to velocity of light in free space."
+        },
+        {
+          "qNo": "16",
+          "marks": 5,
+          "topicId": "quantum-schrodinger-box",
+          "wording": "Derive an expression for one dimensional time independent Schrodinger wave equation."
+        },
+        {
+          "qNo": "16 (OR)",
+          "marks": 5,
+          "topicId": "quantum-barrier-tunneling",
+          "wording": "Define tunneling effect and derive the expression for transmission coefficient for a barrier of width a and potential of height V0."
+        }
+      ]
+    }
+  ]
+}

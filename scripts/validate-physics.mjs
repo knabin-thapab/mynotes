@@ -149,9 +149,115 @@ function validateTopicFile(filePath) {
   return data;
 }
 
+function validateLabs(labsPath, validTopicIds) {
+  if (!fs.existsSync(labsPath)) {
+    fail('labs.json', 'Missing labs.json');
+    return;
+  }
+  let data;
+  try {
+    data = JSON.parse(fs.readFileSync(labsPath, 'utf8'));
+  } catch (err) {
+    fail('labs.json', `Invalid JSON: ${err.message}`);
+    return;
+  }
+
+  if (!Array.isArray(data.labs) || data.labs.length < 10) {
+    fail('labs.json', `Expected at least 10 labs, got ${data.labs?.length || 0}`);
+    return;
+  }
+
+  data.labs.forEach((lab, idx) => {
+    const ctx = `labs.json.labs[${idx}]`;
+    validateNonEmptyString(ctx, lab.id, 'id');
+    validateNonEmptyString(ctx, lab.title, 'title');
+    if (!validTopicIds.has(lab.topicId)) {
+      fail(ctx, `Unknown topicId "${lab.topicId}"`);
+    }
+    validateNonEmptyString(ctx, lab.aim, 'aim');
+    if (!Array.isArray(lab.apparatus) || lab.apparatus.length === 0) {
+      fail(ctx, `"apparatus" must be non-empty`);
+    }
+    validateLatex(`${ctx}.theoryFormula`, lab.theoryFormula);
+    if (!Array.isArray(lab.procedure) || lab.procedure.length === 0) {
+      fail(ctx, `"procedure" must be non-empty`);
+    }
+    if (!Array.isArray(lab.observationTableTemplate?.columns) || lab.observationTableTemplate.columns.length === 0) {
+      fail(ctx, `"observationTableTemplate.columns" must be non-empty`);
+    }
+    validateNonEmptyString(ctx, lab.calculation, 'calculation');
+    if (!Array.isArray(lab.precautions) || lab.precautions.length === 0) {
+      fail(ctx, `"precautions" must be non-empty`);
+    }
+    if (!Array.isArray(lab.vivaQuestions) || lab.vivaQuestions.length === 0) {
+      fail(ctx, `"vivaQuestions" must be non-empty`);
+    }
+  });
+  console.log(`labs.json OK (${data.labs.length} lab experiments validated)`);
+}
+
+function validatePastPapers(pastPapersPath, validTopicIds) {
+  if (!fs.existsSync(pastPapersPath)) {
+    fail('pastPapers.json', 'Missing pastPapers.json');
+    return;
+  }
+  let data;
+  try {
+    data = JSON.parse(fs.readFileSync(pastPapersPath, 'utf8'));
+  } catch (err) {
+    fail('pastPapers.json', `Invalid JSON: ${err.message}`);
+    return;
+  }
+
+  if (!Array.isArray(data.papers) || data.papers.length === 0) {
+    fail('pastPapers.json', '"papers" must be a non-empty array');
+    return;
+  }
+
+  const computedCounts = {};
+  for (const tid of validTopicIds) computedCounts[tid] = 0;
+
+  let totalQuestions = 0;
+  data.papers.forEach((paper, pIdx) => {
+    const pCtx = `pastPapers.json.papers[${pIdx}]`;
+    validateNonEmptyString(pCtx, paper.session, 'session');
+    if (!Array.isArray(paper.questions) || paper.questions.length === 0) {
+      fail(pCtx, '"questions" must be non-empty');
+      return;
+    }
+    paper.questions.forEach((q, qIdx) => {
+      const qCtx = `${pCtx}.questions[${qIdx}]`;
+      validateNonEmptyString(qCtx, q.qNo, 'qNo');
+      if (typeof q.marks !== 'number' || q.marks <= 0) {
+        fail(qCtx, '"marks" must be a positive number');
+      }
+      if (!validTopicIds.has(q.topicId)) {
+        fail(qCtx, `Unknown topicId "${q.topicId}"`);
+      } else {
+        computedCounts[q.topicId]++;
+      }
+      validateNonEmptyString(qCtx, q.wording, 'wording');
+      totalQuestions++;
+    });
+  });
+
+  if (typeof data.repeatCountByTopic !== 'object' || data.repeatCountByTopic === null) {
+    fail('pastPapers.json', 'Missing repeatCountByTopic');
+  } else {
+    for (const [tid, count] of Object.entries(computedCounts)) {
+      if (data.repeatCountByTopic[tid] !== count) {
+        fail('pastPapers.json', `repeatCountByTopic["${tid}"] is ${data.repeatCountByTopic[tid]}, expected ${count}`);
+      }
+    }
+  }
+
+  console.log(`pastPapers.json OK (${data.papers.length} papers, ${totalQuestions} question entries validated)`);
+}
+
 function main() {
   console.log('Validating Engineering Physics (SH 402/SH 102) content pack...\n');
 
+  const unitTopicIds = new Set();
   const unitsPath = path.join(physicsDir, 'units.json');
   if (!fs.existsSync(unitsPath)) {
     fail('units.json', 'Missing units.json');
@@ -164,51 +270,43 @@ function main() {
       if (totalHours !== 60) {
         fail('units.json', `Total hours must equal 60, got ${totalHours}`);
       }
-      console.log(`units.json OK (8 units, ${totalHours}h total)`);
+      for (const u of unitsData.units) {
+        for (const tid of u.topics || []) {
+          unitTopicIds.add(tid);
+        }
+      }
+      console.log(`units.json OK (8 units, ${totalHours}h total, ${unitTopicIds.size} indexed topics)`);
     }
   }
 
+  const fileTopicIds = new Set();
   if (!fs.existsSync(topicsDir)) {
     fail('topics', 'Missing topics directory');
   } else {
     const files = fs.readdirSync(topicsDir).filter((f) => f.endsWith('.json')).sort();
     console.log(`Found ${files.length} topic JSON file(s):`);
-    const ids = new Set();
     for (const file of files) {
       const topic = validateTopicFile(path.join(topicsDir, file));
       if (topic) {
-        if (ids.has(topic.id)) {
+        if (fileTopicIds.has(topic.id)) {
           fail(file, `Duplicate topic id "${topic.id}"`);
         }
-        ids.add(topic.id);
+        fileTopicIds.add(topic.id);
+        if (!unitTopicIds.has(topic.id)) {
+          fail(file, `Topic id "${topic.id}" is not listed in units.json`);
+        }
         console.log(`  - ${file} (${topic.id}): ${topic.derivationSteps.length} steps, ${topic.numericalTemplates.length} numericals${topic.verify ? ' [VERIFY]' : ''}`);
+      }
+    }
+    for (const tid of unitTopicIds) {
+      if (!fileTopicIds.has(tid)) {
+        fail('units.json', `Topic id "${tid}" in units.json has no matching file in topics/`);
       }
     }
   }
 
-  const pastPapersPath = path.join(physicsDir, 'pastPapers.json');
-  if (fs.existsSync(pastPapersPath)) {
-    try {
-      const pp = JSON.parse(fs.readFileSync(pastPapersPath, 'utf8'));
-      console.log(`pastPapers.json found (${pp.papers?.length || 0} papers)`);
-    } catch (err) {
-      fail('pastPapers.json', `Invalid JSON: ${err.message}`);
-    }
-  } else {
-    console.log('pastPapers.json not yet created (pending full pack completion).');
-  }
-
-  const labsPath = path.join(physicsDir, 'labs.json');
-  if (fs.existsSync(labsPath)) {
-    try {
-      const labs = JSON.parse(fs.readFileSync(labsPath, 'utf8'));
-      console.log(`labs.json found (${labs.labs?.length || 0} labs)`);
-    } catch (err) {
-      fail('labs.json', `Invalid JSON: ${err.message}`);
-    }
-  } else {
-    console.log('labs.json not yet created (pending full pack completion).');
-  }
+  validatePastPapers(path.join(physicsDir, 'pastPapers.json'), fileTopicIds);
+  validateLabs(path.join(physicsDir, 'labs.json'), fileTopicIds);
 
   console.log(`\nValidation finished: ${errors} error(s), ${warnings} warning(s).`);
   if (errors > 0) {
