@@ -1,0 +1,83 @@
+{
+  "subject": "Engineering Physics",
+  "courseCodes": ["SH 402", "SH 102", "ENSH 102"],
+  "university": "Tribhuvan University — Institute of Engineering (TU IOE)",
+  "level": "BE 1st Year 1st Part",
+  "totalHours": 60,
+  "fullMarks": 80,
+  "passMarks": 32,
+  "examDurationHours": 3,
+  "units": [
+    {
+      "unit": 1,
+      "slug": "oscillation",
+      "title": "Oscillation",
+      "hours": 6,
+      "examWeightage": "10-15 marks (Q1 + Q2)",
+      "topics": [
+        "osc-physical-pendulum",
+        "osc-torsional-pendulum",
+        "osc-shm-energy",
+        "osc-lc-oscillation",
+        "osc-damped-oscillation",
+        "osc-forced-oscillation-resonance"
+      ]
+    },
+    {
+      "unit": 2,
+      "slug": "acoustics",
+      "title": "Acoustics",
+      "hours": 3,
+      "examWeightage": "5-10 marks",
+      "topics": []
+    },
+    {
+      "unit": 3,
+      "slug": "heat-and-thermodynamics",
+      "title": "Heat and Thermodynamics",
+      "hours": 8,
+      "examWeightage": "Low frequency in past papers",
+      "topics": []
+    },
+    {
+      "unit": 4,
+      "slug": "optics",
+      "title": "Optics",
+      "hours": 17,
+      "examWeightage": "20-25 marks",
+      "topics": []
+    },
+    {
+      "unit": 5,
+      "slug": "electrostatics",
+      "title": "Electrostatics",
+      "hours": 8,
+      "examWeightage": "10-15 marks",
+      "topics": []
+    },
+    {
+      "unit": 6,
+      "slug": "electromagnetism",
+      "title": "Electromagnetism",
+      "hours": 6,
+      "examWeightage": "10-15 marks",
+      "topics": []
+    },
+    {
+      "unit": 7,
+      "slug": "em-waves",
+      "title": "Electromagnetic Waves",
+      "hours": 6,
+      "examWeightage": "5-10 marks",
+      "topics": []
+    },
+    {
+      "unit": 8,
+      "slug": "quantum",
+      "title": "Photon and Matter Waves (Quantum Physics)",
+      "hours": 6,
+      "examWeightage": "5-10 marks",
+      "topics": []
+    }
+  ]
+}

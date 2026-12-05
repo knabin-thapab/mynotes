@@ -1,0 +1,123 @@
+{
+  "id": "osc-torsional-pendulum",
+  "unit": 1,
+  "unitTitle": "Oscillation",
+  "title": "Torsional Pendulum & Modulus of Rigidity",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 9 times in 2067–2083 papers",
+  "definition": "A torsional pendulum consists of a rigid body (such as a disc or sphere) suspended from a fixed rigid support by a thin, uniform elastic wire along its axis of symmetry, executing angular simple harmonic oscillations when twisted about the wire's axis and released.",
+  "diagramSpec": "Draw a rigid horizontal ceiling/support at the top with a vertical thin metallic wire of length L and radius r clamped at the center. At the bottom end of the wire, attach a horizontal circular disc (or sphere) of mass M and radius R. Show an equilibrium radial reference line OA on the disc and a displaced radial line OB at twist angle θ. Indicate the restoring couple τ = -Cθ acting opposite to the twist θ.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Restoring torque in the twisted wire",
+      "latex": "\\tau = -C \\theta",
+      "explain": "Wire lai θ angle le twist garda elastic restoring couple τ = -Cθ paida huncha, jaha C torsional constant (restoring torque per unit twist) ho."
+    },
+    {
+      "step": 2,
+      "title": "Torsional constant C in terms of wire geometry and rigidity",
+      "latex": "C = \\frac{\\pi \\eta r^4}{2 L}",
+      "explain": "Length L, radius r ra modulus of rigidity η bhayeko wire ko lagi torsional rigidity C = πηr⁴ / (2L) huncha."
+    },
+    {
+      "step": 3,
+      "title": "Equation of rotational motion",
+      "latex": "I \\frac{d^2\\theta}{dt^2} = -C\\theta \\implies \\frac{d^2\\theta}{dt^2} + \\left(\\frac{C}{I}\\right)\\theta = 0",
+      "explain": "Newton's second law τ = Iα lagayera angular acceleration d²θ/dt² directly proportional to -θ dekhincha."
+    },
+    {
+      "step": 4,
+      "title": "Proof of angular SHM and angular frequency",
+      "latex": "\\frac{d^2\\theta}{dt^2} + \\omega^2\\theta = 0, \\qquad \\omega = \\sqrt{\\frac{C}{I}}",
+      "explain": "Yo standard angular SHM equation ho, jasle motion angular simple harmonic cha bhanera prove garcha."
+    },
+    {
+      "step": 5,
+      "title": "Time period of torsional pendulum",
+      "latex": "T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{I}{C}}",
+      "explain": "T = 2π/ω ma ω ko value rakhda time period T = 2π√(I/C) aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Substitute C to get modulus of rigidity η",
+      "latex": "T = 2\\pi\\sqrt{\\frac{2 I L}{\\pi \\eta r^4}} \\implies T^2 = \\frac{8\\pi I L}{\\eta r^4}",
+      "explain": "C = πηr⁴/(2L) rakhda ra dubai side square garda η nikalna sajilo relation aaucha."
+    },
+    {
+      "step": 7,
+      "title": "Expression for modulus of rigidity of the wire",
+      "latex": "\\eta = \\frac{8\\pi I L}{T^2 r^4}",
+      "explain": "Yo formula bata wire ko modulus of rigidity η nikalna sakincha."
+    },
+    {
+      "step": 8,
+      "title": "Moment of inertia of an irregular rigid body using auxiliary disc",
+      "latex": "\\frac{I_1}{I_0} = \\frac{T_1^2}{T_0^2} \\; \\text{and} \\; \\frac{I_0 + I_2}{I_0} = \\frac{T_2^2}{T_0^2} \\implies I_2 = I_1 \\frac{T_2^2 - T_0^2}{T_1^2 - T_0^2}",
+      "explain": "Crampton/auxiliary body method: known inertia disc I1 ra unknown body I2 ko time period T0 (empty cradle), T1, T2 measure garera I2 nikalincha."
+    },
+    {
+      "step": 9,
+      "title": "Why T is independent of amplitude",
+      "latex": "\\tau = -C\\theta \\; (\\text{exact within elastic limit}) \\implies T = 2\\pi\\sqrt{\\frac{I}{C}} \\; (\\text{no } \\theta_0 \\text{ term})",
+      "explain": "Simple pendulum ma sinθ ≈ θ approximation thiyo, tara torsion ma Hooke's law le τ = -Cθ exact huncha (elastic limit bhitra), tesaile large amplitude ma pani T constant rahancha."
+    }
+  ],
+  "finalFormula": "T = 2\\pi\\sqrt{\\frac{I}{C}}, \\qquad \\eta = \\frac{8\\pi I L}{T^2 r^4}",
+  "keyPoints": [
+    "Restoring torque τ = -Cθ is strictly proportional to angular displacement θ within the elastic limit (no small-angle sinθ ≈ θ approximation needed).",
+    "Time period T = 2π√(I/C) is completely independent of angular amplitude, even for large amplitudes, provided the wire stays within its elastic limit.",
+    "Torsional constant of a cylindrical wire of radius r, length L, and rigidity η is C = πηr⁴ / (2L).",
+    "Unlike a bar pendulum (driven by gravity g), a torsional pendulum is driven by elastic restoring torque, so it works even in a weightless (zero-g) environment.",
+    "For a uniform disc of mass M and radius R: I = (1/2)MR²; for a solid sphere of mass M and radius R: I = (2/5)MR²."
+  ],
+  "commonMistakes": [
+    "Using diameter d instead of radius r in η = 8πIL / (T²r⁴) — remember r = d/2, and r⁴ is very sensitive to a factor of 2 error (2⁴ = 16!).",
+    "Using I = MR² instead of I = (1/2)MR² for a flat disc or (2/5)MR² for a solid sphere.",
+    "Forgetting to convert wire radius from mm to meters (1 mm = 10⁻³ m) and length from cm to meters."
+  ],
+  "relatedQuestions": [
+    "Show that the motion of torsional pendulum is angular simple harmonic in nature and find the time period of torsional pendulum. (2081 Bhadra, 2081 Baishakh, 2068 Chaitra)",
+    "What is torsional pendulum? Derive an expression for modulus of rigidity of a wire by using torsional pendulum. (2080 Baishakh, 2072 Kartik)",
+    "Define torsional pendulum. Derive an expression for its time period. Explain why the time period of the torsional pendulum remains unaffected even if the amplitude is large. (2075 Chaitra)",
+    "Derive a relation to find the moment of inertia of a rigid body about an axis passing through its center of gravity using the torsional pendulum. (2071 Shawan)",
+    "Differentiate between bar pendulum and torsional pendulum. (2072 Chaitra, 2072 Kartik, 2069 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A metallic disc of mass 0.5 kg and radius 0.1 m is suspended by a wire of length 40 cm and radius 1 mm. The torsion oscillations of the disc are found to have a period of 2.5 sec. Find the modulus of rigidity of the wire. (2082 Baishakh)",
+      "given": {
+        "m": "0.5 kg",
+        "R": "0.1 m",
+        "L": "40 cm = 0.40 m",
+        "r": "1 mm = 1e-3 m",
+        "T": "2.5 s"
+      },
+      "formula": "I = \\frac{1}{2}mR^2, \\qquad \\eta = \\frac{8\\pi I L}{T^2 r^4}",
+      "solution": [
+        "Moment of inertia of the disc: I = (1/2) × 0.5 × (0.1)² = 2.5 × 10⁻³ kg·m².",
+        "Substitute into rigidity formula: η = (8π × 2.5 × 10⁻³ × 0.40) / ((2.5)² × (10⁻³)⁴).",
+        "Numerator = 8π × 10⁻³ = 2.5133 × 10⁻².",
+        "Denominator = 6.25 × 10⁻¹².",
+        "η = 2.5133 × 10⁻² / (6.25 × 10⁻¹²) = 4.0212 × 10⁹ N/m²."
+      ],
+      "answer": "4.02 × 10⁹ N/m² (Pa)"
+    },
+    {
+      "problem": "A solid sphere of mass 3 kg and diameter 0.20 m is suspended on a wire. Find the period of angular oscillation for small displacements if the torsional constant of the wire is 6 × 10⁻³ Nm/rad. (2078 Kartik)",
+      "given": {
+        "m": "3 kg",
+        "d": "0.20 m (so R = 0.10 m)",
+        "C": "6e-3 Nm/rad"
+      },
+      "formula": "I = \\frac{2}{5}mR^2, \\qquad T = 2\\pi\\sqrt{\\frac{I}{C}}",
+      "solution": [
+        "Radius of the solid sphere: R = d/2 = 0.20 / 2 = 0.10 m.",
+        "Moment of inertia of solid sphere: I = (2/5) × 3 × (0.10)² = 0.012 kg·m².",
+        "Time period: T = 2π√(0.012 / 6 × 10⁻³) = 2π√2 = 8.8858 s."
+      ],
+      "answer": "8.89 s"
+    }
+  ]
+}

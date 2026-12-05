@@ -1,0 +1,112 @@
+{
+  "id": "osc-shm-energy",
+  "unit": 1,
+  "unitTitle": "Oscillation",
+  "title": "Energy in Simple Harmonic Motion (SHM)",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 8 times in 2067–2083 papers",
+  "definition": "In Simple Harmonic Motion, a particle oscillates under a linear restoring force F = -kx, continuously exchanging kinetic energy (KE) and potential energy (PE) while the total mechanical energy E = KE + PE remains constant (invariant) in time.",
+  "diagramSpec": "Draw a parabolic energy vs displacement (x) graph from x = -A to x = +A. Plot PE = (1/2)kx² as an upward parabola with 0 at x=0 and E at x=±A; plot KE = (1/2)k(A² - x²) as an inverted parabola with E at x=0 and 0 at x=±A; draw a horizontal straight line at height E = (1/2)kA² for Total Energy. Mark the intersection points at x = ±A/√2 where KE = PE = E/2. Also draw an energy vs time (t) plot showing sin²(ωt) and cos²(ωt) curves oscillating at 2ω with average line at E/2.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Displacement and velocity in SHM",
+      "latex": "x = A\\sin(\\omega t + \\phi), \\qquad v = \\frac{dx}{dt} = A\\omega\\cos(\\omega t + \\phi) = \\omega\\sqrt{A^2 - x^2}",
+      "explain": "SHM ma displacement x ra velocity v ko standard expression lekheko."
+    },
+    {
+      "step": 2,
+      "title": "Instantaneous Potential Energy (PE)",
+      "latex": "U(t) = \\frac{1}{2}k x^2 = \\frac{1}{2}m\\omega^2 A^2 \\sin^2(\\omega t + \\phi)",
+      "explain": "Restoring force F = -kx ko against work done store huda PE = (1/2)kx² huncha, jaha k = mω²."
+    },
+    {
+      "step": 3,
+      "title": "Instantaneous Kinetic Energy (KE)",
+      "latex": "K(t) = \\frac{1}{2}m v^2 = \\frac{1}{2}m\\omega^2 (A^2 - x^2) = \\frac{1}{2}m\\omega^2 A^2 \\cos^2(\\omega t + \\phi)",
+      "explain": "Mass m ra velocity v rakhda KE cos²(ωt + φ) sanga vary garcha."
+    },
+    {
+      "step": 4,
+      "title": "Invariance of Total Energy",
+      "latex": "E = K(t) + U(t) = \\frac{1}{2}m\\omega^2 A^2 \\left[\\cos^2(\\omega t + \\phi) + \\sin^2(\\omega t + \\phi)\\right] = \\frac{1}{2}m\\omega^2 A^2 = \\frac{1}{2}kA^2",
+      "explain": "cos²θ + sin²θ = 1 bhayekole total energy E time t ma depend gardaina (invariant)."
+    },
+    {
+      "step": 5,
+      "title": "Average Potential Energy over one complete cycle",
+      "latex": "\\langle U \\rangle = \\frac{1}{T}\\int_0^T \\frac{1}{2}m\\omega^2 A^2 \\sin^2(\\omega t + \\phi)\\,dt = \\frac{1}{2}m\\omega^2 A^2 \\left(\\frac{1}{2}\\right) = \\frac{1}{4}m\\omega^2 A^2 = \\frac{E}{2}",
+      "explain": "One full time period T ma sin²(ωt + φ) ko average value 1/2 huncha."
+    },
+    {
+      "step": 6,
+      "title": "Average Kinetic Energy over one complete cycle",
+      "latex": "\\langle K \\rangle = \\frac{1}{T}\\int_0^T \\frac{1}{2}m\\omega^2 A^2 \\cos^2(\\omega t + \\phi)\\,dt = \\frac{1}{2}m\\omega^2 A^2 \\left(\\frac{1}{2}\\right) = \\frac{1}{4}m\\omega^2 A^2 = \\frac{E}{2}",
+      "explain": "Full cycle ma cos²(ωt + φ) ko average pani 1/2 nai huncha, tesaile ⟨K⟩ = ⟨U⟩ = E/2."
+    },
+    {
+      "step": 7,
+      "title": "Energy fractions at displacement x = A/2",
+      "latex": "\\frac{U}{E} = \\frac{x^2}{A^2} = \\frac{1}{4} \\; (25\\%), \\qquad \\frac{K}{E} = 1 - \\frac{x^2}{A^2} = \\frac{3}{4} \\; (75\\%)",
+      "explain": "x = A/2 ma total energy ko 1/4 part PE ra 3/4 part KE huncha."
+    },
+    {
+      "step": 8,
+      "title": "Amplitude proof from two (v, x) pairs",
+      "latex": "v_1^2 = \\omega^2(A^2 - x_1^2), \\quad v_2^2 = \\omega^2(A^2 - x_2^2) \\implies \\frac{v_1^2}{v_2^2} = \\frac{A^2 - x_1^2}{A^2 - x_2^2} \\implies A = \\sqrt{\\frac{v_2^2 x_1^2 - v_1^2 x_2^2}{v_2^2 - v_1^2}}",
+      "explain": "v² = ω²(A² - x²) ma dui points (x1, v1) ra (x2, v2) divide garera ω eliminate garda amplitude A aaucha."
+    }
+  ],
+  "finalFormula": "E = K + U = \\frac{1}{2}m\\omega^2 A^2, \\qquad \\langle K \\rangle = \\langle U \\rangle = \\frac{E}{2} = \\frac{1}{4}m\\omega^2 A^2",
+  "keyPoints": [
+    "Both KE and PE oscillate with frequency 2f (twice the SHM frequency), while total energy E = ½mω²A² remains constant.",
+    "Time-averaged kinetic energy equals time-averaged potential energy: ⟨KE⟩ = ⟨PE⟩ = ½E.",
+    "At x = A/2, PE is 1/4 of total energy and KE is 3/4 of total energy.",
+    "KE equals PE (= E/2) when displacement x = ±A/√2.",
+    "Loaded bus vs empty bus: T = 2π√(m/k), so larger mass m gives larger time period T (lower frequency, slower and smoother oscillations), making a loaded bus more comfortable."
+  ],
+  "commonMistakes": [
+    "Saying KE and PE are equal at x = A/2 — actually they are equal at x = A/√2 ≈ 0.707A.",
+    "Forgetting the factor 1/2 when integrating sin²(ωt) over one period (writing ⟨K⟩ = E instead of E/2).",
+    "In spring-mass numericals, using static extension x₀ as amplitude A when the mass is pulled further down — amplitude is the extra displacement from equilibrium."
+  ],
+  "relatedQuestions": [
+    "Prove that average kinetic and average potential energies of a particle executing simple harmonic motion are equal. (2082 Shrawan, 2070 Chaitra)",
+    "Define SHM. Derive the expression for energy of SHM. Show that the KE and PE of simple harmonically oscillating object changes with time however the total energy is invariant. (2074 Ashwin)",
+    "In simple harmonic motion, when the displacement is one-half the amplitude, what fraction of the total energy is KE and what fraction is PE? At what displacement is the energy half KE and half PE? (2072 Chaitra)",
+    "A particle is moving with simple harmonic motion in a straight line. If it has a speed v1 when the displacement is x1 and speed v2 when the displacement is x2 then show that the amplitude of the motion is a = [(v2²x1² - v1²x2²)/(v2² - v1²)]^(1/2). (2069 Ashad)",
+    "Deduce the time period of a simple harmonic vibration. Explain why a loaded bus is more comfortable than an empty bus. (2075 Ashwin)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A spring is stretched by 5 cm when a load of 1 kg is suspended to the lower end (upper end of spring is fixed). What will be the maximum velocity of object if it is pulled down further by 5 cm from equilibrium position and then released? (2083 Baishakh, 2076 Ashwin)",
+      "given": {
+        "m": "1 kg",
+        "x0": "5 cm = 0.05 m",
+        "A": "5 cm = 0.05 m",
+        "g": "9.8 m/s^2"
+      },
+      "formula": "k = \\frac{mg}{x_0}, \\qquad \\omega = \\sqrt{\\frac{k}{m}}, \\qquad v_{\\max} = \\omega A",
+      "solution": [
+        "Spring constant from static equilibrium: k = mg / x₀ = (1 × 9.8) / 0.05 = 196 N/m.",
+        "Angular frequency: ω = √(k / m) = √(196 / 1) = 14 rad/s.",
+        "Maximum velocity at equilibrium: v_max = ωA = 14 × 0.05 = 0.70 m/s."
+      ],
+      "answer": "0.70 m/s"
+    },
+    {
+      "problem": "In simple harmonic motion, when the displacement is one-half the amplitude, what fraction of the total energy is KE and what fraction is PE? At what displacement is the energy half KE and half PE? (2072 Chaitra)",
+      "given": {
+        "x": "A / 2"
+      },
+      "formula": "\\frac{U}{E} = \\frac{x^2}{A^2}, \\qquad \\frac{K}{E} = 1 - \\frac{x^2}{A^2}",
+      "solution": [
+        "At x = A/2: PE fraction = U/E = (A/2)² / A² = 1/4.",
+        "KE fraction = K/E = 1 - 1/4 = 3/4.",
+        "For KE = PE = E/2: U/E = x²/A² = 1/2 ⇒ x = ±A/√2 ≈ ±0.707 A."
+      ],
+      "answer": "At x = A/2: KE = 3/4 E, PE = 1/4 E; KE = PE at x = ±A/√2"
+    }
+  ]
+}

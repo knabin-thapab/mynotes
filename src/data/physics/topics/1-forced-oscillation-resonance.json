@@ -1,0 +1,117 @@
+{
+  "id": "osc-forced-oscillation-resonance",
+  "unit": 1,
+  "unitTitle": "Oscillation",
+  "title": "Forced Oscillation, Resonance & Quality Factor",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 10 times in 2067–2083 papers",
+  "definition": "Forced oscillation occurs when an oscillatory system is driven by a periodic external force F(t) = F0 sin(ωt) (or AC emf V(t) = V0 sin(ωt) in an LCR circuit). Resonance is the condition where the driving frequency matches the system's natural/resonant frequency, producing maximum oscillation amplitude or current.",
+  "diagramSpec": "Draw two diagrams: (1) Series LCR circuit with AC source V = V0 sin(ωt), resistor R, inductor L, and capacitor C. (2) Resonance curves plotting steady-state amplitude A (or current I0) versus driving angular frequency ω for three damping values: small damping (sharp, tall peak near ω0), medium damping (broader, lower peak), and heavy damping (flat curve). Mark ω0, peak height, and half-power points at I0,max/√2 (or A_max/√2) with bandwidth Δω = ω2 - ω1.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Differential equation of forced mechanical & LCR oscillator",
+      "latex": "\\frac{d^2x}{dt^2} + 2\\gamma\\frac{dx}{dt} + \\omega_0^2 x = \\frac{F_0}{m}\\sin(\\omega t), \\qquad L\\frac{d^2q}{dt^2} + R\\frac{dq}{dt} + \\frac{q}{C} = V_0\\sin(\\omega t)",
+      "explain": "External driving force F0 sin(ωt) wa AC voltage V0 sin(ωt) rakhda forced oscillation equation bancha."
+    },
+    {
+      "step": 2,
+      "title": "Steady-state trial solution (mechanical)",
+      "latex": "x(t) = A\\sin(\\omega t - \\phi) \\implies \\dot{x} = A\\omega\\cos(\\omega t - \\phi), \\quad \\ddot{x} = -A\\omega^2\\sin(\\omega t - \\phi)",
+      "explain": "Transient decay bhayepachi system driving frequency ω ma oscillate garcha tara phase φ le lag garcha."
+    },
+    {
+      "step": 3,
+      "title": "Substitute into equation and expand sin(ωt)",
+      "latex": "A(\\omega_0^2 - \\omega^2)\\sin(\\omega t - \\phi) + 2\\gamma A\\omega\\cos(\\omega t - \\phi) = \\frac{F_0}{m}\\sin[(\\omega t - \\phi) + \\phi]",
+      "explain": "Right-hand side lai sin(α + φ) = sinα cosφ + cosα sinφ ma expand garera coefficients compare garne."
+    },
+    {
+      "step": 4,
+      "title": "Equate sin and cos coefficients",
+      "latex": "A(\\omega_0^2 - \\omega^2) = \\frac{F_0}{m}\\cos\\phi, \\qquad 2\\gamma A\\omega = \\frac{F_0}{m}\\sin\\phi",
+      "explain": "sin(ωt - φ) ra cos(ωt - φ) ko coefficients equate garda dui equations aaucha."
+    },
+    {
+      "step": 5,
+      "title": "Square and add to obtain steady-state amplitude A",
+      "latex": "A(\\omega) = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + 4\\gamma^2 \\omega^2}} = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + (b\\omega/m)^2}}",
+      "explain": "cos²φ + sin²φ = 1 use garda forced oscillation ko amplitude formula aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Resonant frequency for maximum amplitude",
+      "latex": "\\frac{d}{d\\omega}\\left[(\\omega_0^2 - \\omega^2)^2 + 4\\gamma^2\\omega^2\\right] = 0 \\implies \\omega_r = \\sqrt{\\omega_0^2 - 2\\gamma^2} = \\sqrt{\\frac{k}{m} - \\frac{b^2}{2m^2}}",
+      "explain": "Denominator minimum garda amplitude maximum huncha; light damping ma ωr ≈ ω0."
+    },
+    {
+      "step": 7,
+      "title": "Current amplitude & current resonance in series LCR circuit",
+      "latex": "I_0(\\omega) = \\frac{V_0}{\\sqrt{R^2 + \\left(\\omega L - \\frac{1}{\\omega C}\\right)^2}}, \\qquad \\omega_r = \\frac{1}{\\sqrt{LC}} \\; (\\text{when } \\omega L = \\frac{1}{\\omega C})",
+      "explain": "LCR ma inductive reactance ωL ra capacitive reactance 1/(ωC) equal huda impedance minimum Z = R ra current maximum I0,max = V0/R huncha."
+    },
+    {
+      "step": 8,
+      "title": "Bandwidth Δω and Quality Factor Q",
+      "latex": "Q = \\frac{\\omega_r}{\\Delta\\omega} = \\frac{\\omega_0}{2\\gamma} = \\frac{\\omega_0 L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}",
+      "explain": "Half-power frequencies ω1 ra ω2 (jaha P = P_max/2, I = I_max/√2) ko difference Δω = R/L = 2γ ho; Q jati dherai, resonance teti sharp."
+    }
+  ],
+  "finalFormula": "A = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + (b\\omega/m)^2}}, \\qquad I_0 = \\frac{V_0}{\\sqrt{R^2 + (\\omega L - \\frac{1}{\\omega C})^2}}, \\qquad Q = \\frac{\\omega_r}{\\Delta\\omega} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}",
+  "keyPoints": [
+    "In mechanical forced oscillation, amplitude resonance occurs at ω_r = √(ω₀² - 2γ²), whereas velocity resonance occurs exactly at ω = ω₀.",
+    "In series LCR circuit, current resonance always occurs exactly at ω_r = 1/√(LC) (f_r = 1/(2π√LC)) where X_L = X_C.",
+    "Sharpness of resonance measures how rapidly the amplitude/current drops when driving frequency deviates from ω_r; smaller damping (b or R) gives a sharper peak.",
+    "Quality factor Q = 2π × (Energy stored) / (Energy dissipated per cycle) = ω_r / Δω = ω₀L / R.",
+    "Free vibration oscillates at natural frequency ω₀ with constant energy (ideal), while forced vibration oscillates at the external driving frequency ω with energy continuously supplied by the driver."
+  ],
+  "commonMistakes": [
+    "Using ω_d = √(ω₀² - γ²) instead of ω_r = √(ω₀² - 2γ²) for mechanical amplitude resonance.",
+    "Forgetting to square (ω₀² - ω²) inside the square root of the amplitude denominator.",
+    "Confusing Q = ω₀L/R (series LCR) with R/(ω₀L)."
+  ],
+  "relatedQuestions": [
+    "Develop a differential equation of forced oscillations in LCR series circuit and find an expression for resonant frequency. (2078 Bhadra, 2076 Ashwin, 2071 Shawan, 2068 Chaitra)",
+    "Define the terms sharpness of resonance and quality factor. Derive the relation of quality factor in terms of band width. (2074 Chaitra)",
+    "Explain forced oscillation with its differential equation. Write the relation for the frequency dependent amplitude and hence give a rough sketch of the resonance curve. (2075 Ashwin, 2070 Chaitra)",
+    "Compare the damped and forced LCR oscillation. Derive the differential equation of forced em-oscillation and compare it with driven mechanical oscillation. (2072 Kartik)",
+    "Define sharpness of resonance. Derive the relation for current amplitude of forced e-m oscillation. (2073 Shrawan)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A mass of 1 kg is attached to a spring of spring constant 300 N/m, the damping constant 1.5 kg/sec. It is driven by a sinusoidal force of maximum value 8 N and angular frequency 9 rad/sec. Find the resonant frequency and amplitude of vibration at resonance. (2081 Baishakh)",
+      "given": {
+        "m": "1 kg",
+        "k": "300 N/m",
+        "b": "1.5 kg/s",
+        "F0": "8 N",
+        "omega": "9 rad/s"
+      },
+      "formula": "\\omega_r = \\sqrt{\\frac{k}{m} - \\frac{b^2}{2m^2}}, \\qquad A_{\\text{res}} = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega_r^2)^2 + (b\\omega_r/m)^2}}",
+      "solution": [
+        "Natural angular frequency squared: ω₀² = k / m = 300 / 1 = 300 rad²/s² (ω₀ = 17.3205 rad/s).",
+        "Resonant angular frequency: ω_r = √(ω₀² - b²/(2m²)) = √(300 - (1.5)²/(2 × 1²)) = √(300 - 1.125) = √298.875 = 17.2880 rad/s.",
+        "Resonant frequency in Hz: f_r = ω_r / (2π) = 17.2880 / (2π) = 2.7515 Hz.",
+        "Amplitude at resonance: A_res = (8 / 1) / √((300 - 298.875)² + (1.5 × 17.2880 / 1)²) = 8 / √(1.2656 + 672.46) = 8 / 25.956 = 0.3082 m."
+      ],
+      "answer": "Resonant frequency = 17.29 rad/s (2.75 Hz), Amplitude at resonance = 0.308 m"
+    },
+    {
+      "problem": "A circuit has L = 10 mH and C = 1 μF. How much resistance must be inserted in the circuit to reduce the (undamped) resonance frequency by 0.01%? (Model Question)",
+      "given": {
+        "L": "10 mH = 10e-3 H",
+        "C": "1 μF = 1e-6 F",
+        "omega_d": "0.9999 omega_0"
+      },
+      "formula": "\\omega_0 = \\frac{1}{\\sqrt{LC}}, \\qquad \\omega_d = \\sqrt{\\omega_0^2 - \\frac{R^2}{4L^2}}",
+      "solution": [
+        "Undamped resonance angular frequency: ω₀ = 1 / √(10 × 10⁻³ × 1 × 10⁻⁶) = 10⁴ rad/s.",
+        "Reduced frequency: ω_d = (1 - 0.0001) ω₀ = 0.9999 ω₀.",
+        "Squaring: ω_d² = ω₀² - R²/(4L²) ⇒ R²/(4L²) = ω₀²(1 - 0.9999²) = 10⁸ × 1.9999 × 10⁻⁴ = 1.9999 × 10⁴.",
+        "R = 2L √(1.9999 × 10⁴) = 2 × 10 × 10⁻³ × 141.418 = 2.8284 Ω."
+      ],
+      "answer": "2.83 Ω"
+    }
+  ]
+}

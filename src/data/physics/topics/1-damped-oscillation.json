@@ -1,0 +1,132 @@
+{
+  "id": "osc-damped-oscillation",
+  "unit": 1,
+  "unitTitle": "Oscillation",
+  "title": "Damped Harmonic Oscillation (Mechanical & LCR)",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 14 times in 2067–2083 papers",
+  "definition": "Damped harmonic oscillation is an oscillatory motion in which the amplitude and mechanical/electromagnetic energy gradually decrease with time due to dissipative forces (viscous drag F = -bv in mechanical systems or electrical resistance R in LCR circuits).",
+  "diagramSpec": "Draw two figures: (1) Mechanical damped oscillator: mass m attached to spring k with a dashpot/vane submerged in viscous fluid (damping force -bv). (2) Three-case displacement/charge vs time sketch on the same or adjacent axes: Underdamped (ω0 > γ, oscillatory with exponential envelope ±A0 e^(-γt)), Critically damped (ω0 = γ, fastest non-oscillatory return to zero), and Overdamped (ω0 < γ, slow non-oscillatory exponential decay). For LCR damped circuit: series loop with L, C, and R.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Forces on damped mechanical oscillator & differential equation",
+      "latex": "m\\frac{d^2x}{dt^2} = -kx - b\\frac{dx}{dt} \\implies \\frac{d^2x}{dt^2} + 2\\gamma\\frac{dx}{dt} + \\omega_0^2 x = 0",
+      "explain": "Yaha 2γ = b/m (damping factor γ = b/2m) ra ω0² = k/m ho. LCR ma L(d²q/dt²) + R(dq/dt) + q/C = 0 bata 2γ = R/L ra ω0² = 1/LC huncha."
+    },
+    {
+      "step": 2,
+      "title": "Trial solution and characteristic equation",
+      "latex": "x(t) = C e^{mt} \\implies m^2 + 2\\gamma m + \\omega_0^2 = 0",
+      "explain": "Exponential trial solution rakhda quadratic auxiliary equation bancha."
+    },
+    {
+      "step": 3,
+      "title": "Roots of the characteristic equation",
+      "latex": "m = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}",
+      "explain": "Quadratic formula bata m ko dui roots nikalincha; √(γ² - ω0²) ko sign le motion ko nature decide garcha."
+    },
+    {
+      "step": 4,
+      "title": "Case I: Overdamped (γ > ω0)",
+      "latex": "x(t) = e^{-\\gamma t}\\left(C_1 e^{\\sqrt{\\gamma^2 - \\omega_0^2}\\,t} + C_2 e^{-\\sqrt{\\gamma^2 - \\omega_0^2}\\,t}\\right)",
+      "explain": "Heavy damping ma roots real ra negative huncha; body bina oscillation bistarai equilibrium ma farkincha."
+    },
+    {
+      "step": 5,
+      "title": "Case II: Critically damped (γ = ω0)",
+      "latex": "x(t) = (C_1 + C_2 t)e^{-\\gamma t}",
+      "explain": "Equal roots huda bina oscillation sabai bhanda chhito equilibrium ma aaucha (e.g., dead-beat galvanometer, shock absorbers)."
+    },
+    {
+      "step": 6,
+      "title": "Case III: Underdamped (γ < ω0) — oscillatory solution",
+      "latex": "x(t) = A_0 e^{-\\gamma t} \\cos(\\omega_d t + \\phi), \\qquad \\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}",
+      "explain": "Light damping ma imaginary roots aaucha; amplitude A(t) = A0 e^(-γt) exponentially ghatdai jancha ra damped angular frequency ωd < ω0 huncha."
+    },
+    {
+      "step": 7,
+      "title": "Damped angular frequency in mechanical and LCR circuits",
+      "latex": "\\omega_d = \\sqrt{\\frac{k}{m} - \\frac{b^2}{4m^2}} \\; (\\text{mech}), \\qquad \\omega_d = \\sqrt{\\frac{1}{LC} - \\frac{R^2}{4L^2}} \\; (\\text{LCR})",
+      "explain": "Damping b (wa R) badhda damped frequency ωd ghatdai jancha ra time period T_d = 2π/ωd badhcha."
+    },
+    {
+      "step": 8,
+      "title": "Energy decay and relaxation time",
+      "latex": "E(t) \\approx \\frac{1}{2}k A(t)^2 = E_0 e^{-2\\gamma t} = E_0 e^{-t/\\tau_E}, \\qquad \\tau_{\\text{amp}} = \\frac{1}{\\gamma} = \\frac{2m}{b}, \\quad \\tau_E = \\frac{1}{2\\gamma} = \\frac{m}{b}",
+      "explain": "Amplitude 1/e drop hune time relaxation time τ = 1/γ ho, ani energy amplitude ko square bhayekole E(t) = E0 e^(-2γt) le decay huncha."
+    }
+  ],
+  "finalFormula": "\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2} \\;\\;\\left(\\gamma = \\frac{b}{2m} \\text{ or } \\frac{R}{2L}\\right), \\qquad A(t) = A_0 e^{-\\gamma t}, \\qquad E(t) = E_0 e^{-2\\gamma t}",
+  "keyPoints": [
+    "In an LCR circuit, resistance R causes Joule heating (I²R) which damps the electromagnetic oscillation; critical resistance is R_c = 2√(L/C).",
+    "Remedy to make damped EM oscillation smooth/undamped: supply energy continuously from an external DC source using a feedback amplifier/transistor oscillator (e.g. tank circuit with positive feedback) to compensate I²R losses.",
+    "Damped frequency ω_d = √(ω₀² - γ²) is always less than natural undamped frequency ω₀.",
+    "Amplitude decays as A(t) = A₀ e^(-γt) with amplitude relaxation time τ = 1/γ = 2m/b (or 2L/R).",
+    "Total energy decays twice as fast as amplitude: E(t) = E₀ e^(-2γt) = E₀ e^(-t/τ_E) where τ_E = m/b."
+  ],
+  "commonMistakes": [
+    "Confusing b (damping constant, Ns/m) with γ = b/(2m) (damping coefficient/factor, s⁻¹) — always check whether the formula uses b/2m or γ.",
+    "Forgetting the factor of 2 in R/(2L) for LCR circuits when computing ω_d = √(1/LC - R²/(4L²)).",
+    "Using energy decay rate (2γ) when the question asks for amplitude dropping to 1/2 or 1/e (which uses γ)."
+  ],
+  "relatedQuestions": [
+    "Derive a differential equation for damped harmonic oscillation. Write its solution and angular frequency. Hence discuss all three cases of damped angular frequency and corresponding motion. (2083 Baishakh, 2080 Baishakh, 2073 Shrawan)",
+    "What is damped oscillation? Develop a relation for damped frequency in LCR oscillation. Hence discuss the underdamped, overdamped and critically damped oscillations. (2076 Chaitra, 2067 Ashadh, 2079 Bhadra)",
+    "What is a damped EM oscillations? Which factor in the circuit is responsible to produce such a motion? Derive a differential equation for this motion and write its solution. What will be the remedy of such motion to make it smooth? (2075 Chaitra)",
+    "Show that the total energy of the damped oscillation decreases with increasing time. (2067 Ashwin)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A 750 g block oscillates on the end of a spring whose force constant is 56 N/m. The mass moves in a fluid of damping constant 0.162 Ns/m. Find the period of oscillation. (2079 Bhadra, 2068 Chaitra)",
+      "given": {
+        "m": "750 g = 0.75 kg",
+        "k": "56 N/m",
+        "b": "0.162 Ns/m"
+      },
+      "formula": "\\omega_d = \\sqrt{\\frac{k}{m} - \\frac{b^2}{4m^2}}, \\qquad T_d = \\frac{2\\pi}{\\omega_d}",
+      "solution": [
+        "ω₀² = k / m = 56 / 0.75 = 74.6667 rad²/s².",
+        "γ = b / (2m) = 0.162 / (2 × 0.75) = 0.108 s⁻¹, so γ² = 0.011664 s⁻².",
+        "ω_d = √(74.6667 - 0.011664) = √(74.6550) = 8.6403 rad/s.",
+        "T_d = 2π / 8.6403 = 0.7272 s."
+      ],
+      "answer": "0.727 s"
+    },
+    {
+      "problem": "A circuit has L = 12 mH, C = 1.6 μF and R = 1.5 Ω. (i) After what time t, will the amplitude of the charge oscillations drop to one half of its initial value? (ii) To how many periods of oscillation does this correspond? (2082 Shrawan)",
+      "given": {
+        "L": "12 mH = 12e-3 H",
+        "C": "1.6 μF = 1.6e-6 F",
+        "R": "1.5 Ω"
+      },
+      "formula": "q_{\\max}(t) = Q_0 e^{-(R/2L)t}, \\qquad T_d = \\frac{2\\pi}{\\sqrt{\\frac{1}{LC} - \\frac{R^2}{4L^2}}}",
+      "solution": [
+        "(i) γ = R / (2L) = 1.5 / (2 × 12 × 10⁻³) = 62.5 s⁻¹.",
+        "For Q₀/2 = Q₀ e^(-γt) ⇒ e^(γt) = 2 ⇒ t = ln(2) / 62.5 = 0.69315 / 62.5 = 0.01109 s = 11.09 ms.",
+        "(ii) ω₀² = 1 / (LC) = 1 / (12 × 10⁻³ × 1.6 × 10⁻⁶) = 5.2083 × 10⁷ rad²/s².",
+        "ω_d = √(5.2083 × 10⁷ - 62.5²) = 7216.6 rad/s ⇒ T_d = 2π / 7216.6 = 8.7066 × 10⁻⁴ s.",
+        "Number of periods N = t / T_d = 0.01109 / (8.7066 × 10⁻⁴) = 12.74 ≈ 13 oscillations."
+      ],
+      "answer": "(i) t = 11.09 ms (0.0111 s), (ii) N = 12.74 periods"
+    },
+    {
+      "problem": "A 0.5 kg block is attached to a spring of spring constant 12.5 N/m. The damped frequency is 0.2% lower than the natural frequency. Calculate the damping constant. (2080 Bhadra)",
+      "given": {
+        "m": "0.5 kg",
+        "k": "12.5 N/m",
+        "omega_d": "0.998 omega_0"
+      },
+      "formula": "\\omega_d = \\sqrt{\\omega_0^2 - \\left(\\frac{b}{2m}\\right)^2}",
+      "solution": [
+        "Natural angular frequency: ω₀ = √(k / m) = √(12.5 / 0.5) = √25 = 5 rad/s.",
+        "Given ω_d = (1 - 0.002) ω₀ = 0.998 ω₀.",
+        "Squaring ω_d² = ω₀² - (b/2m)² ⇒ (b/2m)² = ω₀² (1 - 0.998²) = 25 × 0.003996 = 0.0999.",
+        "b / (2m) = √0.0999 = 0.3161 s⁻¹.",
+        "b = 2 × 0.5 × 0.3161 = 0.3161 Ns/m."
+      ],
+      "answer": "0.316 Ns/m (kg/s)"
+    }
+  ]
+}

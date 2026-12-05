@@ -1,0 +1,106 @@
+{
+  "id": "osc-lc-oscillation",
+  "unit": 1,
+  "unitTitle": "Oscillation",
+  "title": "LC Oscillation & Electromagnetic–Mechanical Analogy",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 11 times in 2067–2083 papers",
+  "definition": "Electromagnetic (LC) oscillation is the periodic exchange of energy between the electric field of a charged capacitor (C) and the magnetic field of an ideal inductor (L) connected in a closed loop with zero resistance.",
+  "diagramSpec": "Draw a closed loop circuit with an initially charged capacitor C (top plate +q, bottom plate -q) connected via a switch S to an inductor L. Show four stage diagrams for qualitative explanation: (1) t=0: q=Q0, I=0, full electric energy UE; (2) t=T/4: q=0, I=I0, full magnetic energy UB; (3) t=T/2: capacitor reversed (-Q0), I=0, full UE; (4) t=3T/4: q=0, I=-I0, full UB. Also draw q(t) = Q0 cos(ωt) and I(t) = -I0 sin(ωt) graphs.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Total energy in the LC circuit",
+      "latex": "U = U_E + U_B = \\frac{q^2}{2C} + \\frac{1}{2}L I^2",
+      "explain": "Ideal LC circuit ma resistance R = 0 bhayekole total electromagnetic energy conserved huncha."
+    },
+    {
+      "step": 2,
+      "title": "Apply Kirchhoff's voltage law (or energy conservation dU/dt = 0)",
+      "latex": "\\frac{dU}{dt} = \\frac{q}{C}\\frac{dq}{dt} + L I \\frac{dI}{dt} = 0",
+      "explain": "Energy constant bhayekole time derivative dU/dt = 0 huncha; KVL bata pani L(dI/dt) + q/C = 0 aaucha."
+    },
+    {
+      "step": 3,
+      "title": "Substitute I = dq/dt to form the differential equation",
+      "latex": "L\\frac{d^2 q}{dt^2} + \\frac{q}{C} = 0 \\implies \\frac{d^2 q}{dt^2} + \\left(\\frac{1}{LC}\\right)q = 0",
+      "explain": "I = dq/dt ra dI/dt = d²q/dt² rakhda standard SHM differential equation bancha."
+    },
+    {
+      "step": 4,
+      "title": "Compare with spring-mass SHM differential equation",
+      "latex": "\\frac{d^2 x}{dt^2} + \\left(\\frac{k}{m}\\right)x = 0 \\quad \\Longleftrightarrow \\quad \\frac{d^2 q}{dt^2} + \\left(\\frac{1}{LC}\\right)q = 0",
+      "explain": "Analogy: displacement x ↔ charge q, velocity v ↔ current I, mass m ↔ inductance L, spring constant k ↔ 1/C."
+    },
+    {
+      "step": 5,
+      "title": "Angular frequency and natural frequency of LC oscillation",
+      "latex": "\\omega_0 = \\frac{1}{\\sqrt{LC}}, \\qquad f_0 = \\frac{\\omega_0}{2\\pi} = \\frac{1}{2\\pi\\sqrt{LC}}",
+      "explain": "Mechanical ω = √(k/m) jastai yaha ω0 = 1/√(LC) ra frequency f0 = 1/(2π√LC) aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Solution for charge q(t) and current I(t)",
+      "latex": "q(t) = Q_0 \\cos(\\omega_0 t), \\qquad I(t) = \\frac{dq}{dt} = -\\omega_0 Q_0 \\sin(\\omega_0 t) = -I_0 \\sin(\\omega_0 t)",
+      "explain": "Initial condition t=0 ma q = Q0 ra I = 0 rakhda cos ra sin solutions aaucha, jaha I0 = ω0 Q0."
+    },
+    {
+      "step": 7,
+      "title": "Prove maximum electric energy equals maximum magnetic energy",
+      "latex": "U_{E,\\max} = \\frac{Q_0^2}{2C}, \\qquad U_{B,\\max} = \\frac{1}{2}L I_0^2 = \\frac{1}{2}L (\\omega_0 Q_0)^2 = \\frac{1}{2}L \\left(\\frac{1}{LC}\\right) Q_0^2 = \\frac{Q_0^2}{2C} = U_{E,\\max}",
+      "explain": "I0 = ω0 Q0 ra ω0² = 1/(LC) rakhda U_B,max = U_E,max prove huncha."
+    }
+  ],
+  "finalFormula": "\\frac{d^2 q}{dt^2} + \\frac{1}{LC}q = 0, \\qquad f_0 = \\frac{1}{2\\pi\\sqrt{LC}}, \\qquad U_{E,\\max} = \\frac{Q_0^2}{2C} = \\frac{1}{2}L I_0^2 = U_{B,\\max}",
+  "keyPoints": [
+    "Mechanical–Electrical Analogy: x ↔ q, v ↔ I, m ↔ L, k ↔ 1/C, b ↔ R, PE (½kx²) ↔ Electric Energy (q²/2C), KE (½mv²) ↔ Magnetic Energy (½LI²).",
+    "Maximum current is related to maximum charge by I₀ = ω₀Q₀ = Q₀ / √(LC).",
+    "Maximum electric energy stored in capacitor equals maximum magnetic energy stored in inductor: Q₀²/(2C) = ½LI₀².",
+    "At t = T/8, energy is equally shared between capacitor and inductor (U_E = U_B = U/2).",
+    "Difference between mechanical & EM oscillation: mechanical oscillation involves physical motion of mass (macroscopic, lower frequency, mechanical friction), while EM oscillation involves oscillation of charge/fields (microscopic, high radio frequencies, Joule heating R & radiation loss)."
+  ],
+  "commonMistakes": [
+    "Reversing the analogy: writing C ↔ k instead of 1/C ↔ k (elastance 1/C corresponds to spring stiffness k).",
+    "Forgetting the negative sign in I(t) = dq/dt = -ω₀Q₀ sin(ω₀t) when q(t) = Q₀ cos(ω₀t) (though magnitude I₀ = ω₀Q₀).",
+    "Using Q₀ = CV₀ without converting μF to F (10⁻⁶) and mH to H (10⁻³)."
+  ],
+  "relatedQuestions": [
+    "What is electromagnetic oscillation? Prove that LC circuit is an analogy of spring-mass system and hence find its frequency. (2082 Baishakh, 2081 Baishakh, 2074 Ashwin, 2072 Chaitra)",
+    "Derive the differential equation of LC oscillation and find its frequency. (2081 Bhadra, 2080 Bhadra)",
+    "Derive a differential equation for LC oscillation. Show that the maximum values of electric and magnetic energies stored in LC circuit are equal. (2078 Kartik, 2069 Chaitra, 2067 Ashwin)",
+    "Describe LC oscillation qualitatively by using necessary circuits and graph. (2074 Chaitra)",
+    "Write the differences between mechanical oscillation and e.m. oscillation. (2079 Bhadra, 2073 Shrawan)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "An oscillating LC circuit consists of a 75 mH inductor and a 3.6 μF capacitor. If the maximum charge on the capacitor is 2.9 μC, what are the total energy of the circuit and the maximum current? (2080 Baishakh)",
+      "given": {
+        "L": "75 mH = 0.075 H",
+        "C": "3.6 μF = 3.6e-6 F",
+        "Q0": "2.9 μC = 2.9e-6 C"
+      },
+      "formula": "E = \\frac{Q_0^2}{2C}, \\qquad I_0 = \\omega_0 Q_0 = \\frac{Q_0}{\\sqrt{LC}}",
+      "solution": [
+        "Total energy (equal to maximum electric energy): E = Q₀² / (2C) = (2.9 × 10⁻⁶)² / (2 × 3.6 × 10⁻⁶) = 8.41 × 10⁻¹² / (7.2 × 10⁻⁶) = 1.1681 × 10⁻⁶ J.",
+        "Angular frequency: ω₀ = 1 / √(LC) = 1 / √(0.075 × 3.6 × 10⁻⁶) = 1 / √(2.7 × 10⁻⁷) = 1924.50 rad/s.",
+        "Maximum current: I₀ = ω₀ Q₀ = 1924.50 × 2.9 × 10⁻⁶ = 5.5811 × 10⁻³ A = 5.58 mA."
+      ],
+      "answer": "Total energy = 1.17 × 10⁻⁶ J (1.17 μJ), Maximum current = 5.58 mA"
+    },
+    {
+      "problem": "A 2 μF capacitor is charged up to 50 V. The battery is disconnected and 50 mH coil is connected across the capacitor so that LC oscillation occurs. Calculate the maximum value of the current in the circuit. (2070 Chaitra)",
+      "given": {
+        "C": "2 μF = 2e-6 F",
+        "V0": "50 V",
+        "L": "50 mH = 50e-3 H"
+      },
+      "formula": "\\frac{1}{2}L I_0^2 = \\frac{1}{2}C V_0^2 \\implies I_0 = V_0\\sqrt{\\frac{C}{L}}",
+      "solution": [
+        "By energy conservation, U_B,max = U_E,max: (1/2)L I₀² = (1/2)C V₀².",
+        "I₀ = V₀ √(C / L) = 50 × √(2 × 10⁻⁶ / 50 × 10⁻³) = 50 × √(4 × 10⁻⁵) = 50 × 6.3246 × 10⁻³ = 0.3162 A."
+      ],
+      "answer": "0.316 A"
+    }
+  ]
+}
