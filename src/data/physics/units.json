@@ -29,7 +29,11 @@
       "title": "Acoustics",
       "hours": 3,
       "examWeightage": "5-10 marks",
-      "topics": []
+      "topics": [
+        "acoustics-progressive-wave",
+        "acoustics-reverberation-sabine",
+        "acoustics-ultrasound-piezoelectric"
+      ]
     },
     {
       "unit": 3,

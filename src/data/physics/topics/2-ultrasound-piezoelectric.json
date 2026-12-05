@@ -1,0 +1,67 @@
+{
+  "id": "acoustics-ultrasound-piezoelectric",
+  "unit": 2,
+  "unitTitle": "Acoustics",
+  "title": "Ultrasound, Piezoelectric Oscillator & Applications",
+  "type": "theory",
+  "marksWeight": 5,
+  "frequency": "appeared 2 times in 2067–2083 papers (2074 Ashwin, syllabus 2.2)",
+  "definition": "Ultrasonic waves are longitudinal mechanical waves with frequencies above the upper audible limit of human hearing (> 20 kHz). They are commonly generated using the inverse piezoelectric effect in a quartz crystal oscillator.",
+  "diagramSpec": "Draw a Piezoelectric Oscillator circuit: a quartz crystal Q placed between two metal plates A and B connected in parallel to a tuning capacitor C1 and primary coil L1 of a Hartley/tuned-plate RF oscillator. Show an inductive coupling to coil L2 and a DC supply with NPN transistor (or triode) feeding back AC voltage at the crystal's natural frequency. Also show a small inset of a quartz crystal slab of thickness t with opposite faces metallized.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Direct and inverse piezoelectric effect",
+      "latex": "\\text{Mechanical Stress } (\\sigma) \\leftrightarrow \\text{Electric Polarization } (P)",
+      "explain": "Quartz wa Rochelle salt jasta asymmetric crystals ma pressure lagayema voltage paida huncha (direct), ra AC voltage lagayema crystal vibrate huncha (inverse)."
+    },
+    {
+      "step": 2,
+      "title": "Natural fundamental frequency of a quartz crystal plate",
+      "latex": "t = \\frac{\\lambda}{2} \\implies f_n = \\frac{n v}{2 t} = \\frac{n}{2t}\\sqrt{\\frac{Y}{\\rho}} \\quad (n = 1, 2, 3, \\dots)",
+      "explain": "Thickness t ko crystal ma standing wave banchha; fundamental mode (n=1) ma f = (1/2t)√(Y/ρ) huncha, jaha Y Young's modulus ra ρ density ho."
+    },
+    {
+      "step": 3,
+      "title": "Electrical resonance condition in the tank circuit",
+      "latex": "f_{\\text{tank}} = \\frac{1}{2\\pi\\sqrt{L_1 C_1}} = f_{\\text{crystal}} = \\frac{1}{2t}\\sqrt{\\frac{Y}{\\rho}}",
+      "explain": "Variable capacitor C1 adjust garera tank circuit ko frequency crystal ko natural frequency sanga match garda resonance ma high-amplitude ultrasonic waves niklincha."
+    },
+    {
+      "step": 4,
+      "title": "Non-destructive testing (NDT) pulse-echo principle",
+      "latex": "d = \\frac{v \\cdot \\Delta t}{2}",
+      "explain": "Material bhitra crack wa flaw bata reflect bhayeko echo ko time Δt measure garera flaw ko depth d = vΔt/2 nikalincha."
+    }
+  ],
+  "finalFormula": "f = \\frac{1}{2t}\\sqrt{\\frac{Y}{\\rho}} = \\frac{1}{2\\pi\\sqrt{L_1 C_1}}",
+  "keyPoints": [
+    "Piezoelectric effect is observed in non-centrosymmetric crystals such as quartz, tourmaline, and Rochelle salt.",
+    "Resonance occurs when the frequency of the electronic tank circuit (1/(2π√(L1C1))) equals the natural mechanical frequency of the quartz plate (1/(2t)√(Y/ρ)).",
+    "Engineering/NDT uses: flaw detection in metal castings/welds, thickness gauging, ultrasonic drilling/cleaning, and SONAR.",
+    "Medical uses: ultrasonography (fetal & organ imaging), echocardiography (heart valves), lithotripsy (breaking kidney stones), Doppler blood-flow measurement, and physiotherapy."
+  ],
+  "commonMistakes": [
+    "Forgetting the factor of 2 in f = 1/(2t)√(Y/ρ) — a free-free crystal plate has antinodes at both faces, so thickness t = λ/2.",
+    "Confusing magnetostriction oscillator (ferromagnetic rod, up to ~100 kHz) with piezoelectric oscillator (quartz crystal, up to MHz)."
+  ],
+  "relatedQuestions": [
+    "What is piezoelectric effect? Describe the construction of a piezoelectric oscillator for the production of ultrasonic waves. (2074 Ashwin)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Calculate the fundamental frequency of a quartz crystal of thickness 1.5 mm if Young's modulus Y = 7.9 × 10¹⁰ N/m² and density ρ = 2650 kg/m³.",
+      "given": {
+        "t": "1.5 mm = 1.5e-3 m",
+        "Y": "7.9e10 N/m^2",
+        "rho": "2650 kg/m^3"
+      },
+      "formula": "f = \\frac{1}{2t}\\sqrt{\\frac{Y}{\\rho}}",
+      "solution": [
+        "Wave speed in quartz: v = √(Y / ρ) = √(7.9 × 10¹⁰ / 2650) = √(2.9811 × 10⁷) = 5460.0 m/s.",
+        "Fundamental frequency: f = 5460.0 / (2 × 1.5 × 10⁻³) = 1.82 × 10⁶ Hz = 1.82 MHz."
+      ],
+      "answer": "1.82 MHz"
+    }
+  ]
+}

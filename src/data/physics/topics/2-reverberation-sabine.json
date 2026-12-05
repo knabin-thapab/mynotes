@@ -1,0 +1,133 @@
+{
+  "id": "acoustics-reverberation-sabine",
+  "unit": 2,
+  "unitTitle": "Acoustics",
+  "title": "Reverberation, Sabine's Formula & Hall Acoustics",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 16 times in 2067–2083 papers",
+  "definition": "Reverberation is the persistence of sound in an enclosed hall due to multiple reflections from walls, ceiling, and floor after the sound source is turned off. Reverberation time (T) is the time taken for the sound energy density (or intensity) to fall to one-millionth (10⁻⁶) of its steady-state value (a drop of 60 dB).",
+  "diagramSpec": "Draw two diagrams: (1) Sound energy density E(t) vs time t showing exponential growth E(t) = E_max(1 - e^(-βt)) up to steady state E_max = 4P/(cA) when source is ON, and exponential decay E(t) = E_max e^(-βt) dropping to E_max × 10⁻⁶ at t = T (reverberation time) after source is switched OFF. (2) A rectangular hall of volume V and surface area S showing a sound ray undergoing multiple reflections with mean free path λ = 4V/S.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Absorption coefficient α and total absorption A",
+      "latex": "\\alpha = \\frac{\\text{Sound energy absorbed by surface}}{\\text{Total sound energy incident on surface}}, \\qquad A = \\sum_{i} \\alpha_i S_i = \\bar{\\alpha} S",
+      "explain": "Open window ko absorption coefficient α = 1 manincha; total absorption A = Σ(αi Si) Sabin (m²-Sabin) ma napincha."
+    },
+    {
+      "step": 2,
+      "title": "Rate of sound energy incident on wall area dS",
+      "latex": "\\text{Energy incident per sec on } S = \\frac{1}{4} E c S",
+      "explain": "Diffuse sound field ma energy density E ra speed c huda wall ko unit area ma ¼Ec energy per second hit garcha."
+    },
+    {
+      "step": 3,
+      "title": "Rate of energy absorption by all surfaces",
+      "latex": "\\text{Rate of absorption} = \\frac{1}{4} E c \\sum \\alpha_i S_i = \\frac{1}{4} E c A",
+      "explain": "Total absorption A = ΣαiSi le multiply garda hall bhitra absorb hune rate aaucha."
+    },
+    {
+      "step": 4,
+      "title": "Energy balance equation (growth of sound)",
+      "latex": "V\\frac{dE}{dt} = P - \\frac{1}{4} E c A \\implies \\frac{dE}{dt} + \\beta E = \\frac{P}{V}, \\quad \\beta = \\frac{c A}{4 V}",
+      "explain": "Source power P le energy badhaucha ra wall absorption le ghatayeko rate sanga balance huncha."
+    },
+    {
+      "step": 5,
+      "title": "Solution for growth of sound energy density",
+      "latex": "E(t) = E_{\\max}\\left(1 - e^{-\\beta t}\\right), \\qquad E_{\\max} = \\frac{4 P}{c A}",
+      "explain": "Source ON garda E(t) exponentially badhdai steady state E_max = 4P/(cA) ma pugcha."
+    },
+    {
+      "step": 6,
+      "title": "Decay of sound after source is switched OFF (P = 0)",
+      "latex": "\\frac{dE}{dt} = -\\beta E \\implies E(t) = E_{\\max} e^{-\\beta t}",
+      "explain": "Source banda garda P = 0 huncha ra energy density exponentially decay huncha."
+    },
+    {
+      "step": 7,
+      "title": "Apply Sabine's definition of reverberation time T",
+      "latex": "\\frac{E(T)}{E_{\\max}} = 10^{-6} = e^{-\\beta T} \\implies \\beta T = \\ln(10^6) = 6\\ln(10) \\approx 13.816",
+      "explain": "Intensity 10⁻⁶ times (60 dB) ghatna lagne time T nikalna natural log line."
+    },
+    {
+      "step": 8,
+      "title": "Substitute β = cA/(4V) with c ≈ 343 m/s in air",
+      "latex": "T = \\frac{4 V \\ln(10^6)}{c A} = \\frac{4 \\times 13.816}{343} \\frac{V}{A} \\approx \\frac{0.161 V}{\\sum \\alpha_i S_i} = \\frac{0.161 V}{\\bar{\\alpha} S}",
+      "explain": "Yo famous Sabine's formula ho; V in m³, S in m², ra T in seconds aaucha."
+    }
+  ],
+  "finalFormula": "T = \\frac{0.161 V}{\\sum \\alpha_i S_i} = \\frac{0.161 V}{\\bar{\\alpha} S}, \\qquad \\lambda_{\\text{mfp}} = \\frac{4V}{S}",
+  "keyPoints": [
+    "Threshold of hearing I₀ = 10⁻¹² W/m² (0 dB); loudness L (in dB) = 10 log₁₀(I/I₀) (Weber-Fechner law).",
+    "Mean free path of sound in a room of volume V and surface area S is λ = 4V/S, and reflections per second = v / λ = vS / (4V).",
+    "Conditions for good acoustics: optimal reverberation time (~0.8–1.2 s for speech, ~1.5–2.0 s for music), adequate loudness, uniform sound distribution, no echoes/focusing, no resonance/echelon effect, and soundproofing from external noise.",
+    "Bad acoustic properties & remedies: (1) Excessive reverberation → acoustic tiles, heavy curtains, upholstered seats; (2) Echoes → avoid large flat/concave walls, add diffusers; (3) Focusing → avoid curved/dome ceilings; (4) Echelon effect (from regular steps) → irregular spacing or carpet; (5) Exterior noise → double-glazed windows, cavity walls."
+  ],
+  "commonMistakes": [
+    "Using 0.165 instead of 0.161 (though both give very close values, 0.161 is standard in IOE for SI units).",
+    "Forgetting that a rectangular hall has TWO walls of each pair of dimensions: S = 2(lb + bh + hl), unless wall/ceiling/floor areas are given separately.",
+    "In audience problems, forgetting to use 1/T₂ - 1/T₁ = (N₁ α_person) / (0.161 V) to eliminate 0.161 V and empty-hall absorption."
+  ],
+  "relatedQuestions": [
+    "Define reverberation. Derive the Sabine's relation of reverberation time. (2081 Baishakh, 2078 Bhadra, 2075 Chaitra, 2072 Kartik)",
+    "Give an account of bad acoustic properties of a hall and discuss the method to improve these defects. (2082 Shrawan, 2075 Ashwin, 2067 Ashwin)",
+    "Mention the conditions for good acoustics of a hall and derive an expression for reverberation time. (2075 Chaitra, 2073 Shrawan)",
+    "Define absorption coefficient of sound. Derive a relation between reverberation time and absorption coefficient for acoustically good hall. (2067 Ashadh)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A room has dimensions of 6 × 4 × 5 m. Find (a) the mean free path of the sound wave in the room (b) no. of reflections made per second by sound waves with the walls of the room. Given velocity of sound in air 350 m/s. (2082 Baishakh, 2080 Bhadra, 2079 Bhadra, 2068 Chaitra)",
+      "given": {
+        "l": "6 m",
+        "b": "4 m",
+        "h": "5 m",
+        "v": "350 m/s"
+      },
+      "formula": "\\lambda = \\frac{4V}{S}, \\qquad n = \\frac{v}{\\lambda} = \\frac{v S}{4V}",
+      "solution": [
+        "Volume: V = 6 × 4 × 5 = 120 m³.",
+        "Total surface area: S = 2(6×4 + 4×5 + 5×6) = 2(24 + 20 + 30) = 148 m².",
+        "(a) Mean free path: λ = 4V / S = (4 × 120) / 148 = 480 / 148 = 3.2432 m.",
+        "(b) Number of reflections per second: n = v / λ = 350 / 3.2432 = 107.92 ≈ 108 reflections/s."
+      ],
+      "answer": "(a) 3.24 m, (b) 107.9 (≈ 108) reflections/s"
+    },
+    {
+      "problem": "The volume of a room is 980 m³. The wall area of the room is 140 m², ceiling area is 85 m², and floor area is 85 m². The average sound absorption coefficient (i) for wall is 0.03, (ii) for ceiling is 0.80 and (iii) for the floor is 0.06. Calculate the average sound absorption coefficient and reverberation time. (2081 Bhadra)",
+      "given": {
+        "V": "980 m^3",
+        "S_wall": "140 m^2, alpha_wall = 0.03",
+        "S_ceil": "85 m^2, alpha_ceil = 0.80",
+        "S_floor": "85 m^2, alpha_floor = 0.06"
+      },
+      "formula": "\\bar{\\alpha} = \\frac{\\sum \\alpha_i S_i}{\\sum S_i}, \\qquad T = \\frac{0.161 V}{\\sum \\alpha_i S_i}",
+      "solution": [
+        "Total surface area: S = 140 + 85 + 85 = 310 m².",
+        "Total absorption: A = ΣαiSi = (140 × 0.03) + (85 × 0.80) + (85 × 0.06) = 4.2 + 68.0 + 5.1 = 77.30 Sabin (m²).",
+        "Average absorption coefficient: α_avg = A / S = 77.30 / 310 = 0.2494.",
+        "Reverberation time: T = 0.161 × 980 / 77.30 = 157.78 / 77.30 = 2.0411 s."
+      ],
+      "answer": "Average absorption coefficient = 0.249, Reverberation time = 2.04 s"
+    },
+    {
+      "problem": "The reverberation time for an empty hall is 1.5 sec. With 500 audiences in the hall, the reverberation time falls to 1.4 sec. Find the number of persons present in the hall if the reverberation time falls down to 1.312 sec. (2080 Baishakh, 2076 Chaitra, 2069 Chaitra)",
+      "given": {
+        "T1": "1.5 s",
+        "N1": "500",
+        "T2": "1.4 s",
+        "T3": "1.312 s"
+      },
+      "formula": "\\frac{1}{T_2} - \\frac{1}{T_1} = \\frac{N_1 a_p}{0.161 V}, \\qquad \\frac{1}{T_3} - \\frac{1}{T_1} = \\frac{N_2 a_p}{0.161 V}",
+      "solution": [
+        "Dividing the two relations eliminates a_p / (0.161 V):",
+        "N₂ / N₁ = (1/T₃ - 1/T₁) / (1/T₂ - 1/T₁).",
+        "1/T₂ - 1/T₁ = 1/1.4 - 1/1.5 = 0.714286 - 0.666667 = 0.047619 s⁻¹.",
+        "1/T₃ - 1/T₁ = 1/1.312 - 1/1.5 = 0.762195 - 0.666667 = 0.095528 s⁻¹.",
+        "N₂ = 500 × (0.095528 / 0.047619) = 1003.05 ≈ 1003 persons."
+      ],
+      "answer": "1003 persons"
+    }
+  ]
+}

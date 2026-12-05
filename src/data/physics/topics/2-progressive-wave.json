@@ -1,0 +1,131 @@
+{
+  "id": "acoustics-progressive-wave",
+  "unit": 2,
+  "unitTitle": "Acoustics",
+  "title": "Progressive Wave, Transverse Wave on String & Wave Power",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 10 times in 2067–2083 papers",
+  "definition": "A progressive (travelling) wave is a disturbance that propagates continuously through an elastic medium with constant wave velocity, transferring energy and momentum from particle to particle without any net transport of matter.",
+  "diagramSpec": "Draw a stretched string along the x-axis under uniform tension T. Show a small curved element AB of length dx (≈ ds) at distance x from the origin, with displacement y(x,t). At point A (left end), draw tension T making angle θ1 below the horizontal; at point B (right end), draw tension T making angle θ2 above the horizontal. Indicate the vertical net restoring force F_y = T(sinθ2 - sinθ1) ≈ T(∂²y/∂x²)dx.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Equation of a plane simple harmonic progressive wave",
+      "latex": "y(x,t) = A \\sin(\\omega t - k x), \\qquad k = \\frac{2\\pi}{\\lambda}, \\quad \\omega = 2\\pi f = v k",
+      "explain": "Positive x-direction ma travel garne progressive wave ko displacement y(x,t) ho, jaha A amplitude ra v = ω/k wave velocity ho."
+    },
+    {
+      "step": 2,
+      "title": "Relation between particle velocity and wave velocity",
+      "latex": "v_p = \\frac{\\partial y}{\\partial t} = A\\omega\\cos(\\omega t - kx), \\qquad \\frac{\\partial y}{\\partial x} = -A k \\cos(\\omega t - kx) \\implies v_p = -v \\frac{\\partial y}{\\partial x}",
+      "explain": "Particle velocity v_p ra wave velocity v bich ko relation: v_p = -v × (slope of wave)."
+    },
+    {
+      "step": 3,
+      "title": "Net vertical force on a string element dx",
+      "latex": "F_y = T\\sin\\theta_2 - T\\sin\\theta_1 \\approx T(\\tan\\theta_2 - \\tan\\theta_1) = T\\left[\\left(\\frac{\\partial y}{\\partial x}\\right)_{x+dx} - \\left(\\frac{\\partial y}{\\partial x}\\right)_x\\right] = T \\frac{\\partial^2 y}{\\partial x^2} dx",
+      "explain": "Small transverse displacements ko lagi sinθ ≈ tanθ = ∂y/∂x huncha."
+    },
+    {
+      "step": 4,
+      "title": "Apply Newton's second law to element dm = μ dx",
+      "latex": "(\\mu\\,dx)\\frac{\\partial^2 y}{\\partial t^2} = T \\frac{\\partial^2 y}{\\partial x^2} dx \\implies \\frac{\\partial^2 y}{\\partial t^2} = \\left(\\frac{T}{\\mu}\\right)\\frac{\\partial^2 y}{\\partial x^2}",
+      "explain": "Yaha μ = linear mass density (mass per unit length) ho; yo 1D classical wave equation ho."
+    },
+    {
+      "step": 5,
+      "title": "Speed of transverse wave on stretched string",
+      "latex": "\\frac{\\partial^2 y}{\\partial t^2} = v^2 \\frac{\\partial^2 y}{\\partial x^2} \\implies v = \\sqrt{\\frac{T}{\\mu}}",
+      "explain": "Standard wave equation sanga compare garda transverse wave velocity v = √(T/μ) aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Kinetic and potential energy of a string element dx",
+      "latex": "dK = \\frac{1}{2}(\\mu\\,dx)\\left(\\frac{\\partial y}{\\partial t}\\right)^2 = \\frac{1}{2}\\mu\\omega^2 A^2 \\cos^2(\\omega t - kx)\\,dx, \\qquad dU = \\frac{1}{2}T\\left(\\frac{\\partial y}{\\partial x}\\right)^2 dx = \\frac{1}{2}\\mu\\omega^2 A^2 \\cos^2(\\omega t - kx)\\,dx",
+      "explain": "Progressive wave ma har element ko dK ra dU instantaneously equal huncha (dK = dU)."
+    },
+    {
+      "step": 7,
+      "title": "Average energy per unit length and average power transported",
+      "latex": "dE = dK + dU = \\mu\\omega^2 A^2 \\cos^2(\\omega t - kx)\\,dx \\implies \\langle u \\rangle = \\frac{1}{2}\\mu\\omega^2 A^2, \\qquad P_{\\text{avg}} = \\langle u \\rangle v = \\frac{1}{2}\\mu\\omega^2 A^2 v",
+      "explain": "cos² ko time average 1/2 huncha; power = energy density × wave speed = ½μω²A²v."
+    },
+    {
+      "step": 8,
+      "title": "Intensity of sound wave in a 3D medium",
+      "latex": "I = \\frac{1}{2}\\rho v \\omega^2 A^2 = 2\\pi^2 \\rho v f^2 A^2 = \\frac{(\\Delta P_0)^2}{2\\rho v}",
+      "explain": "Sound wave ko lagi μ/area = ρ (volume density) rakhda intensity I aaucha, jaha ΔP0 = ρvωA pressure amplitude ho."
+    }
+  ],
+  "finalFormula": "v = \\sqrt{\\frac{T}{\\mu}}, \\qquad v_p = -v\\frac{\\partial y}{\\partial x}, \\qquad P_{\\text{avg}} = \\frac{1}{2}\\mu\\omega^2 A^2 v, \\qquad I = \\frac{1}{2}\\rho v \\omega^2 A^2",
+  "keyPoints": [
+    "Particle velocity v_p varies with position and time (SHM), whereas wave velocity v = λf depends only on medium properties (√(T/μ) for a string).",
+    "Magnitude of particle speed at any point equals (wave speed) × |slope of string|: |v_p| = v |∂y/∂x|.",
+    "In a progressive wave, KE and PE of each element change with time in phase (both proportional to cos²(ωt - kx)), while average energy per unit volume remains constant.",
+    "Average power transported by a transverse wave on a string is P = ½μω²A²v = 2π²μf²A²v.",
+    "Maximum wave speed on a wire without exceeding elastic limit σ_max is v_max = √(σ_max / ρ)."
+  ],
+  "commonMistakes": [
+    "Using linear density μ in g/m without converting to kg/m (divide g/m by 1000).",
+    "Confusing intensity I (W/m²) with energy per cm² per second (multiply I by 10⁻⁴ to get J/(cm²·s)).",
+    "Using frequency f instead of angular frequency ω = 2πf in P = ½μω²A²v."
+  ],
+  "relatedQuestions": [
+    "What are particle velocity and wave velocity? Find the relation between them. (2083 Baishakh)",
+    "Define transverse wave. Develop a differential equation of the wave in a stretched string and then find the velocity of transverse wave. (2074 Chaitra)",
+    "Write down the characteristics of simple harmonic progressive wave. Derive an expression of energy of a progressive wave. (2076 Ashwin)",
+    "Prove that if a transverse wave is travelling along a string, then the slope at any point of the string is numerically equal to the ratio of the particle speed to the wave speed at that point. (2069 Chaitra)",
+    "In the progressive wave, show that the potential energy and kinetic energy of every particle will change with time but the average K.E. per unit volume and P.E. per unit volume remains constant. (2069 Ashad)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A string has linear density 525 gm/m and tension 45 N. When a sinusoidal wave of frequency 120 Hz and amplitude 8.5 mm is sent along the string, at what average rate does the wave transport energy? (2078 Bhadra)",
+      "given": {
+        "mu": "525 g/m = 0.525 kg/m",
+        "T": "45 N",
+        "f": "120 Hz",
+        "A": "8.5 mm = 8.5e-3 m"
+      },
+      "formula": "v = \\sqrt{\\frac{T}{\\mu}}, \\qquad P_{\\text{avg}} = \\frac{1}{2}\\mu\\omega^2 A^2 v",
+      "solution": [
+        "Wave speed: v = √(T / μ) = √(45 / 0.525) = √85.714 = 9.2582 m/s.",
+        "Angular frequency: ω = 2πf = 2π × 120 = 753.98 rad/s.",
+        "Average power: P_avg = 0.5 × 0.525 × (753.98)² × (8.5 × 10⁻³)² × 9.2582 = 99.82 W."
+      ],
+      "answer": "99.8 W (J/s)"
+    },
+    {
+      "problem": "A source of sound has a frequency of 256 Hz and amplitude of 0.50 cm, calculate the energy flow across a square cm per sec. The velocity of sound in air is 330 m/s and density of air is 1.29 kg/m³. (2072 Chaitra)",
+      "given": {
+        "f": "256 Hz",
+        "A": "0.50 cm = 0.005 m",
+        "v": "330 m/s",
+        "rho": "1.29 kg/m^3",
+        "area": "1 cm^2 = 1e-4 m^2"
+      },
+      "formula": "I = \\frac{1}{2}\\rho v \\omega^2 A^2 = 2\\pi^2 \\rho v f^2 A^2",
+      "solution": [
+        "Angular frequency: ω = 2π × 256 = 1608.50 rad/s.",
+        "Intensity: I = 0.5 × 1.29 × 330 × (1608.50)² × (0.005)² = 13767.44 W/m².",
+        "Energy flow across 1 cm² (= 10⁻⁴ m²) per second: P = I × Area = 13767.44 × 10⁻⁴ = 1.3767 J/s."
+      ],
+      "answer": "1.38 J/s (or 1.38 W/cm²)"
+    },
+    {
+      "problem": "The maximum pressure variation that the ear can tolerate in loud sound is about 20 N/m². If normal atmospheric pressure is about 10⁵ Pascal, what is the corresponding maximum displacement for sound wave in air of frequency 1000 Hz? (density of air 1.3 kg/m³ and velocity of sound in air is 343 m/s). (Model Question)",
+      "given": {
+        "Delta_P0": "20 N/m^2",
+        "f": "1000 Hz",
+        "rho": "1.3 kg/m^3",
+        "v": "343 m/s"
+      },
+      "formula": "\\Delta P_0 = \\rho v \\omega A \\implies A = \\frac{\\Delta P_0}{2\\pi f \\rho v}",
+      "solution": [
+        "Angular frequency: ω = 2π × 1000 = 6283.19 rad/s.",
+        "Displacement amplitude: A = 20 / (1.3 × 343 × 6283.19) = 20 / (2.8017 × 10⁶) = 7.1386 × 10⁻⁶ m = 7.14 μm."
+      ],
+      "answer": "7.14 × 10⁻⁶ m (7.14 μm)"
+    }
+  ]
+}
