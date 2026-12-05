@@ -1,0 +1,87 @@
+{
+  "id": "electro-dielectrics",
+  "unit": 5,
+  "unitTitle": "Electrostatics",
+  "title": "Dielectrics, Electric Vectors (E, P, D), Gauss's Law in Dielectrics & High-Field Uses",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 9 times in 2067–2083 papers",
+  "definition": "A dielectric is an insulating material that polarizes when placed in an external electric field, producing bound surface charges (-q_b, +q_b) that oppose and reduce the net electric field inside. The three electric vectors are Electric Field E, Polarization P (dipole moment per unit volume), and Electric Displacement D = ε0 E + P.",
+  "diagramSpec": "Draw a parallel-plate capacitor with free surface charges +q_f (left plate) and -q_f (right plate) filled with a dielectric slab of constant κ. Show induced bound charges -q_i near the left plate and +q_i near the right plate, and a rectangular Gaussian pillbox enclosing part of the left plate (+q_f) and the adjacent dielectric face (-q_i).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Gauss's law in vacuum vs with dielectric slab",
+      "latex": "\\varepsilon_0 \\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{free}} - q_{\\text{induced}}",
+      "explain": "Dielectric bhitra Gaussian pillbox le free charge q_free ra opposite induced charge -q_induced dubai enclose garcha."
+    },
+    {
+      "step": 2,
+      "title": "Relate induced charge q_i to polarization vector P",
+      "latex": "P = \\frac{\\text{Dipole moment}}{\\text{Volume}} = \\frac{q_i d}{A d} = \\frac{q_i}{A} = \\sigma_i \\implies q_i = \\oint \\vec{P}\\cdot d\\vec{A}",
+      "explain": "Polarization P ko magnitude induced surface charge density σ_i = q_i/A barabar huncha."
+    },
+    {
+      "step": 3,
+      "title": "Substitute q_i into Gauss's law to define Displacement Vector D",
+      "latex": "\\oint \\left(\\varepsilon_0 \\vec{E} + \\vec{P}\\right)\\cdot d\\vec{A} = q_{\\text{free}} \\implies \\vec{D} = \\varepsilon_0\\vec{E} + \\vec{P}, \\qquad \\oint \\vec{D}\\cdot d\\vec{A} = q_{\\text{free}}",
+      "explain": "Yo Gauss's law in dielectrics ho: D ko flux free charge matra ma depend garcha."
+    },
+    {
+      "step": 4,
+      "title": "Express D, P, and q_i in terms of dielectric constant κ",
+      "latex": "E = \\frac{E_0}{\\kappa}, \\qquad D = \\varepsilon_0 \\kappa E = \\kappa\\varepsilon_0 E, \\qquad P = \\varepsilon_0(\\kappa - 1)E, \\qquad q_i = q_f\\left(1 - \\frac{1}{\\kappa}\\right)",
+      "explain": "Linear isotropic dielectric ma D = κ ε0 E ra P = ε0(κ - 1)E huncha."
+    }
+  ],
+  "finalFormula": "\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P} = \\kappa\\varepsilon_0\\vec{E}, \\qquad \\oint \\vec{D}\\cdot d\\vec{A} = q_{\\text{free}}, \\qquad q_i = q_f\\left(1 - \\frac{1}{\\kappa}\\right)",
+  "keyPoints": [
+    "D depends only on free charges (D = q_free / A in parallel plate), P depends on bound/induced charges (P = q_induced / A), and E = (D - P)/ε₀ depends on both.",
+    "High-intensity electrostatic field uses (syllabus 5.3.4): Xerography (photocopier/laser printer), electrostatic precipitator (smoke/dust removal in chimneys), inkjet printing, electrostatic spray painting.",
+    "High-intensity hazards: dielectric breakdown/sparking, lightning strikes, and static discharge ignition in fuel/dust environments."
+  ],
+  "commonMistakes": [
+    "Confusing free charge q_f = CV with induced charge q_i = q_f(1 - 1/κ).",
+    "Forgetting ε₀ when computing P = ε₀(κ - 1)E or D = κε₀E."
+  ],
+  "relatedQuestions": [
+    "Discuss the modification of Gauss law due to the presence of the dielectrics and derive a relation among displacement vector, polarization vector and the electric field. (2075 Chaitra, 2074 Chaitra, 2072 Kartik)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A parallel plate capacitor has a capacitance of 110 pF, with a plate area of 90 cm² is filled with a substance of dielectric constant κ = 5.5. A potential difference of 50 V is maintained between plates. Determine (i) The electric field strength in the dielectric, (ii) The magnitude of free charge on the plate, (iii) The magnitude of induced surface charge, and (iv) The magnitude of polarization vector. (2083 Baishakh)",
+      "given": {
+        "C": "110 pF = 110e-12 F",
+        "A": "90 cm^2 = 90e-4 m^2",
+        "kappa": "5.5",
+        "V": "50 V",
+        "eps0": "8.854e-12 F/m"
+      },
+      "formula": "C = \\frac{\\kappa\\varepsilon_0 A}{d}, \\quad E = \\frac{V}{d}, \\quad q_f = CV, \\quad q_i = q_f\\left(1 - \\frac{1}{\\kappa}\\right), \\quad P = \\varepsilon_0(\\kappa - 1)E",
+      "solution": [
+        "Plate separation: d = κε₀A / C = (5.5 × 8.854 × 10⁻¹² × 90 × 10⁻⁴) / (110 × 10⁻¹²) = 3.9843 × 10⁻³ m.",
+        "(i) Electric field: E = V / d = 50 / (3.9843 × 10⁻³) = 1.2549 × 10⁴ V/m.",
+        "(ii) Free charge: q_f = C V = 110 × 10⁻¹² × 50 = 5.50 × 10⁻⁹ C = 5.50 nC.",
+        "(iii) Induced surface charge: q_i = q_f (1 - 1/κ) = 5.50 × 10⁻⁹ (1 - 1/5.5) = 4.50 × 10⁻⁹ C = 4.50 nC.",
+        "(iv) Polarization vector: P = q_i / A = (4.50 × 10⁻⁹) / (90 × 10⁻⁴) = 5.00 × 10⁻⁷ C/m²."
+      ],
+      "answer": "(i) 1.25 × 10⁴ V/m, (ii) 5.50 nC, (iii) 4.50 nC, (iv) 5.00 × 10⁻⁷ C/m²"
+    },
+    {
+      "problem": "The space between two concentric conducting spherical shells of radii b = 1.70 cm and a = 1.20 cm is filled with a substance of dielectric constant κ = 23.5. A potential difference V = 73 V is applied across the inner and outer shells. Determine (a) the capacitance of the device (b) the free charge q on the inner shell. (2073 Shrawan)",
+      "given": {
+        "a": "1.20 cm = 0.012 m",
+        "b": "1.70 cm = 0.017 m",
+        "kappa": "23.5",
+        "V": "73 V",
+        "eps0": "8.854e-12 F/m"
+      },
+      "formula": "C = \\frac{4\\pi\\kappa\\varepsilon_0 a b}{b - a}, \\qquad q = C V",
+      "solution": [
+        "(a) Capacitance: C = (4π × 23.5 × 8.854 × 10⁻¹² × 0.012 × 0.017) / (0.017 - 0.012) = 1.0668 × 10⁻¹⁰ F = 106.7 pF.",
+        "(b) Free charge on inner shell: q = C V = 1.0668 × 10⁻¹⁰ × 73 = 7.788 × 10⁻⁹ C = 7.79 nC."
+      ],
+      "answer": "(a) 106.7 pF, (b) 7.79 nC"
+    }
+  ]
+}

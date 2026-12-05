@@ -68,7 +68,13 @@
       "title": "Electrostatics",
       "hours": 8,
       "examWeightage": "10-15 marks",
-      "topics": []
+      "topics": [
+        "electro-dipole-quadrupole",
+        "electro-ring-disc",
+        "electro-gauss-law",
+        "electro-capacitors-rc",
+        "electro-dielectrics"
+      ]
     },
     {
       "unit": 6,

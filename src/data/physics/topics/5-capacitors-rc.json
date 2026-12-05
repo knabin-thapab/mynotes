@@ -1,0 +1,108 @@
+{
+  "id": "electro-capacitors-rc",
+  "unit": 5,
+  "unitTitle": "Electrostatics",
+  "title": "Capacitors (Cylindrical, Spherical), Energy Density & RC Circuits",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "Capacitance C = q/V is the ability of a conductor system to store electric charge per unit potential difference. In an RC series circuit, charging and discharging of a capacitor follow exponential laws governed by the capacitive time constant τ = RC.",
+  "diagramSpec": "Draw three figures: (1) Coaxial cylindrical capacitor of length L, inner cylinder radius a (+q) and outer cylindrical shell radius b (-q), with Gaussian cylinder of radius r (a < r < b). (2) Series RC circuit with battery ε, resistor R, capacitor C, and two-way switch S (position 1 for charging, position 2 for discharging). (3) Charging and discharging q(t) and i(t) vs time graphs marking τ = RC at 0.632 Q0 (charging) and 0.368 Q0 (discharging).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "General method to calculate capacitance",
+      "latex": "(1)\\; \\text{Assume } +q, -q \\quad (2)\\; \\text{Find } \\vec{E} \\text{ via Gauss's law} \\quad (3)\\; V = -\\int_-^+ \\vec{E}\\cdot d\\vec{r} \\quad (4)\\; C = \\frac{q}{V}",
+      "explain": "Kunai pani geometry ko capacitance nikalna yo 4 standard steps follow garincha."
+    },
+    {
+      "step": 2,
+      "title": "Cylindrical capacitor capacitance",
+      "latex": "E(r) = \\frac{q}{2\\pi\\varepsilon_0 L r} \\implies V = \\int_a^b \\frac{q}{2\\pi\\varepsilon_0 L r}\\,dr = \\frac{q}{2\\pi\\varepsilon_0 L}\\ln\\left(\\frac{b}{a}\\right) \\implies C = \\frac{2\\pi\\varepsilon_0 L}{\\ln(b/a)}",
+      "explain": "Inner radius a dekhi outer radius b samma integrate garda C inversely proportional to ln(b/a) aaucha."
+    },
+    {
+      "step": 3,
+      "title": "Spherical capacitor & half-energy radius in cylindrical capacitor",
+      "latex": "C_{\\text{sph}} = \\frac{4\\pi\\varepsilon_0 a b}{b - a}; \\qquad \\int_a^r \\frac{1}{r'}\\,dr' = \\frac{1}{2}\\int_a^b \\frac{1}{r'}\\,dr' \\implies \\ln\\frac{r}{a} = \\frac{1}{2}\\ln\\frac{b}{a} \\implies r = \\sqrt{ab}",
+      "explain": "Cylindrical capacitor ma energy density u_e ∝ E² ∝ 1/r² bhayekole half energy r = √(ab) bhitra store huncha."
+    },
+    {
+      "step": 4,
+      "title": "Energy stored & electrostatic energy density",
+      "latex": "U = \\int_0^Q \\frac{q}{C}\\,dq = \\frac{Q^2}{2C} = \\frac{1}{2}C V^2, \\qquad u_e = \\frac{U}{A d} = \\frac{\\frac{1}{2}(\\varepsilon_0 A/d)(E d)^2}{A d} = \\frac{1}{2}\\varepsilon_0 E^2",
+      "explain": "Parallel plate capacitor ko volume Ad le divide garda energy density u_e = ½ε0 E² (∝ E²) prove huncha."
+    },
+    {
+      "step": 5,
+      "title": "Charging of capacitor in RC series circuit",
+      "latex": "\\varepsilon = i R + \\frac{q}{C} = R\\frac{dq}{dt} + \\frac{q}{C} \\implies \\int_0^q \\frac{dq'}{C\\varepsilon - q'} = \\int_0^t \\frac{dt'}{RC} \\implies q(t) = C\\varepsilon\\left(1 - e^{-t/RC}\\right)",
+      "explain": "Variables separate garera integrate garda q(t) = Q0(1 - e^(-t/RC)) ra current i(t) = (ε/R)e^(-t/RC) aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Discharging of capacitor & capacitive time constant τ = RC",
+      "latex": "R\\frac{dq}{dt} + \\frac{q}{C} = 0 \\implies q(t) = Q_0 e^{-t/RC}, \\qquad i(t) = -\\frac{Q_0}{RC}e^{-t/RC}, \\qquad \\tau = RC",
+      "explain": "Time t = τ = RC ma charge charging huda 63.2% ma pugcha ra discharging huda 36.8% (1/e) ma jharcha."
+    }
+  ],
+  "finalFormula": "C_{\\text{cyl}} = \\frac{2\\pi\\varepsilon_0 L}{\\ln(b/a)}, \\qquad u_e = \\frac{1}{2}\\varepsilon_0 E^2, \\qquad q_{\\text{chg}}(t) = Q_0\\left(1 - e^{-t/RC}\\right), \\qquad q_{\\text{dis}}(t) = Q_0 e^{-t/RC}",
+  "keyPoints": [
+    "In a cylindrical capacitor, half of the stored electrostatic energy lies within the cylinder of radius r = √(ab).",
+    "Inserting a conducting copper slab of thickness b inside a parallel plate capacitor of separation d reduces effective air gap to (d - b), increasing capacitance by ΔC = ε₀Ab / [(d - b)d].",
+    "During discharging, stored energy U(t) = U₀ e^(-2t/RC) decays twice as fast as charge q(t)."
+  ],
+  "commonMistakes": [
+    "Writing U(t) = U₀ e^(-t/RC) instead of U₀ e^(-2t/RC) when solving 'after how many time constants is stored energy 1/4 or 1/8 of initial value'!",
+    "Using log₁₀ instead of natural log (ln) in C = 2πε₀L / ln(b/a)."
+  ],
+  "relatedQuestions": [
+    "Mention the steps to calculate the capacitance of a capacitor. Show that the capacitance of a cylindrical capacitor is inversely proportional to logarithmic of the ratio between outer radius to inner radius. (2082 Baishakh, 2081 Baishakh, 2080 Bhadra, 2076 Ashwin)",
+    "Derive the expression for the charge in a capacitor when the capacitor (C) is charged through a resistor (R) and define capacitive time constant for charging of capacitor. (2082 Shrawan, 2080 Baishakh, 2073 Shrawan)",
+    "Derive the expression for energy stored in a capacitor and hence show that the electrical energy density is proportional to square of electric field. (2081 Bhadra, 2075 Ashwin)",
+    "A cylindrical capacitor has radii 'a' and 'b'. Show that half the stored energy lies within the cylinder whose radius is r = √(ab). (2074 Chaitra, 2071 Shawan, 2069 Ashad)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A capacitor of capacitance C is discharged through a resistor of resistance R. After how many time constants is the stored energy 1/4 of its initial value? (2078 Kartik, 2068 Chaitra)",
+      "given": {
+        "U(t)": "U0 / 4"
+      },
+      "formula": "U(t) = \\frac{q(t)^2}{2C} = U_0 e^{-2t/\\tau} \\quad (\\tau = RC)",
+      "solution": [
+        "Since U(t) = U₀ e^(-2t/τ) = U₀ / 4 ⇒ e^(2t/τ) = 4.",
+        "Take natural log: 2t / τ = ln(4) = 2 ln(2).",
+        "t / τ = ln(2) ≈ 0.693 time constants."
+      ],
+      "answer": "0.693 time constants (ln 2)"
+    },
+    {
+      "problem": "Two capacitors having capacitance 25 μF and 5 μF are connected in parallel and charged with a 100 V power supply. Calculate the total energy stored in the two capacitors. (2074 Ashwin)",
+      "given": {
+        "C1": "25 μF = 25e-6 F",
+        "C2": "5 μF = 5e-6 F",
+        "V": "100 V"
+      },
+      "formula": "C_{\\text{eq}} = C_1 + C_2, \\qquad U = \\frac{1}{2} C_{\\text{eq}} V^2",
+      "solution": [
+        "Equivalent capacitance in parallel: C_eq = 25 + 5 = 30 μF = 30 × 10⁻⁶ F.",
+        "Total energy stored: U = 0.5 × 30 × 10⁻⁶ × (100)² = 0.15 J."
+      ],
+      "answer": "0.15 J"
+    },
+    {
+      "problem": "A long cylindrical conductor has length 1 m and is surrounded by a coaxial cylindrical conducting shell with inner radius double that of long cylindrical conductor. Calculate the capacitance for this capacitor assuming that is vacuum in space between cylinders. (2079 Bhadra)",
+      "given": {
+        "L": "1 m",
+        "b": "2a",
+        "eps0": "8.854e-12 F/m"
+      },
+      "formula": "C = \\frac{2\\pi\\varepsilon_0 L}{\\ln(b/a)}",
+      "solution": [
+        "Substitute b/a = 2 and L = 1 m:",
+        "C = (2π × 8.854 × 10⁻¹² × 1) / ln(2) = 5.563 × 10⁻¹¹ / 0.69315 = 8.026 × 10⁻¹¹ F = 80.3 pF."
+      ],
+      "answer": "80.3 pF (8.03 × 10⁻¹¹ F)"
+    }
+  ]
+}

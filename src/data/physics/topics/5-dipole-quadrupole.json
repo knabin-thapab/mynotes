@@ -1,0 +1,102 @@
+{
+  "id": "electro-dipole-quadrupole",
+  "unit": 5,
+  "unitTitle": "Electrostatics",
+  "title": "Electric Dipole & Linear Electric Quadrupole",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "An electric dipole consists of two equal and opposite point charges (+q and -q) separated by a small distance 2a (or d), with dipole moment p = q(2a) directed from -q to +q. A linear electric quadrupole consists of two equal and opposite dipoles placed colinearly (e.g., +q at -d, -2q at 0, +q at +d) having zero net charge and zero net dipole moment, characterized by quadrupole moment Q = 2qd².",
+  "diagramSpec": "Draw three diagrams: (1) Electric dipole (-q at A, +q at B, separation 2a, center O) with point P at distance r along axial line, equatorial perpendicular bisector, and general angle θ. (2) Dipole in uniform electric field E making angle θ, showing forces +qE and -qE forming couple τ = pE sinθ. (3) Linear quadrupole along x-axis: +q at -d, -2q at origin O, +q at +d, and field point P on axial line at distance r >> d.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Electric field on axial line of a short dipole (r >> a)",
+      "latex": "E_{\\text{axial}} = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{(r-a)^2} - \\frac{1}{(r+a)^2}\\right] = \\frac{q}{4\\pi\\varepsilon_0}\\frac{4ar}{(r^2-a^2)^2} \\xrightarrow{r \\gg a} \\frac{1}{4\\pi\\varepsilon_0}\\frac{2p}{r^3}",
+      "explain": "P point +q najik bhayekole E+ > E- huncha; p = 2qa rakhda ra r >> a lagda E_axial = 2p/(4πε0 r³) aaucha."
+    },
+    {
+      "step": 2,
+      "title": "Electric field on equatorial line (r >> a) — half of axial",
+      "latex": "E_{\\text{eq}} = 2 E_+ \\cos\\theta = 2\\frac{q}{4\\pi\\varepsilon_0(r^2+a^2)}\\frac{a}{\\sqrt{r^2+a^2}} \\xrightarrow{r \\gg a} \\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^3} = \\frac{1}{2} E_{\\text{axial}}",
+      "explain": "Equatorial line ma vertical components cancel huncha ra horizontal components add huda E_axial = 2 E_eq prove huncha."
+    },
+    {
+      "step": 3,
+      "title": "Electric potential due to a dipole at any point (r, θ)",
+      "latex": "V(r,\\theta) = \\frac{q}{4\\pi\\varepsilon_0}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right) \\approx \\frac{q}{4\\pi\\varepsilon_0}\\frac{2a\\cos\\theta}{r^2} = \\frac{p\\cos\\theta}{4\\pi\\varepsilon_0 r^2}",
+      "explain": "r1 ≈ r - a cosθ ra r2 ≈ r + a cosθ rakhda general potential V = p cosθ/(4πε0 r²) aaucha; axial (θ=0) ma V = p/(4πε0 r²), equatorial (θ=90°) ma V = 0 (no work done)."
+    },
+    {
+      "step": 4,
+      "title": "Torque and potential energy of dipole in external field E",
+      "latex": "\\vec{\\tau} = \\vec{p} \\times \\vec{E} \\; (\\tau = p E \\sin\\theta), \\qquad U(\\theta) = -\\vec{p}\\cdot\\vec{E} = -p E \\cos\\theta",
+      "explain": "Maximum torque θ = 90° ma (τ_max = pE) ra maximum potential energy θ = 180° (anti-parallel, U_max = +pE) ma huncha."
+    },
+    {
+      "step": 5,
+      "title": "Electric potential on axial line of a linear quadrupole",
+      "latex": "V(r) = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{r-d} - \\frac{2}{r} + \\frac{1}{r+d}\\right] = \\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{2d^2}{r(r^2 - d^2)}\\right]",
+      "explain": "+q (at ±d) ra -2q (at 0) ko potentials add garera common denominator line."
+    },
+    {
+      "step": 6,
+      "title": "Large distance limit for quadrupole potential (V ∝ 1/r³)",
+      "latex": "V(r) \\xrightarrow{r \\gg d} \\frac{2 q d^2}{4\\pi\\varepsilon_0 r^3} = \\frac{Q}{4\\pi\\varepsilon_0 r^3}, \\qquad Q = 2 q d^2",
+      "explain": "r >> d ma r² - d² ≈ r² rakhda quadrupole potential V ∝ 1/r³ aaucha, jaha Q = 2qd² quadrupole moment ho."
+    },
+    {
+      "step": 7,
+      "title": "Electric field on axial line of linear quadrupole (E ∝ 1/r⁴)",
+      "latex": "E(r) = -\\frac{dV}{dr} = \\frac{3 Q}{4\\pi\\varepsilon_0 r^4} = \\frac{6 q d^2}{4\\pi\\varepsilon_0 r^4}",
+      "explain": "V(r) differentiate garda axial electric field E ∝ 1/r⁴ aaucha (point charge 1/r², dipole 1/r³, quadrupole 1/r⁴)."
+    }
+  ],
+  "finalFormula": "E_{\\text{axial}} = \\frac{2p}{4\\pi\\varepsilon_0 r^3} = 2E_{\\text{eq}}, \\quad V_{\\text{dip}} = \\frac{p\\cos\\theta}{4\\pi\\varepsilon_0 r^2}, \\quad V_{\\text{quad}} = \\frac{Q}{4\\pi\\varepsilon_0 r^3}, \\quad E_{\\text{quad}} = \\frac{3Q}{4\\pi\\varepsilon_0 r^4}",
+  "keyPoints": [
+    "Along the equatorial line (θ = 90°), V = 0 everywhere, so work done W = qΔV = 0 in bringing a charge from infinity to the dipole along the perpendicular bisector.",
+    "Dependence on distance r: Monopole (V ∝ 1/r, E ∝ 1/r²), Dipole (V ∝ 1/r², E ∝ 1/r³), Quadrupole (V ∝ 1/r³, E ∝ 1/r⁴).",
+    "For a dipole in uniform electric field: max torque τ_max = pE at θ = 90°; stable equilibrium at θ = 0° (U = -pE); maximum potential energy (unstable) at θ = 180° (U = +pE)."
+  ],
+  "commonMistakes": [
+    "Using total dipole length 2a as 'a' in p = 2qa — if separation is given as d = 1 mm, then p = qd (do not multiply by 2 again!).",
+    "Forgetting the negative sign in V = -2q/(4πε0 r) for the middle charge of the quadrupole."
+  ],
+  "relatedQuestions": [
+    "Determine the electric potential at any point due to electric quadrupole and extend your result on axial line. (2083 Baishakh, 2082 Shrawan, 2082 Baishakh, 2080 Bhadra)",
+    "What is quadrupole moment? Prove that the Electric field intensity on its axial line due to quadrupole varies inversely with the fourth power of distance. (2080 Baishakh, 2076 Chaitra, 2067 Ashadh)",
+    "Prove that the electric field due to a short dipole at a point on axial line is twice that on the equatorial line. (2078 Kartik, 2070 Chaitra, 2069 Ashad)",
+    "Define an electric dipole. Discuss the behavior of dipole in electric field. Mention the condition for maximum torque and maximum potential energy in the electric field. (2080 Baishakh)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "An electric dipole consists of charges 10 μC and -10 μC separated by a distance of 1 mm. What is the maximum torque experienced by the dipole if placed in the uniform electric field of intensity 400 V/cm? (2083 Baishakh, 2076 Ashwin)",
+      "given": {
+        "q": "10 μC = 10e-6 C",
+        "d": "1 mm = 1e-3 m",
+        "E": "400 V/cm = 40000 V/m"
+      },
+      "formula": "p = q d, \\qquad \\tau_{\\max} = p E",
+      "solution": [
+        "Dipole moment: p = q d = 10 × 10⁻⁶ × 10⁻³ = 10⁻⁸ C·m.",
+        "Convert E to V/m: E = 400 V / (10⁻² m) = 4 × 10⁴ V/m.",
+        "Maximum torque (at θ = 90°): τ_max = p E = 10⁻⁸ × 4 × 10⁴ = 4 × 10⁻⁴ N·m."
+      ],
+      "answer": "4 × 10⁻⁴ N·m"
+    },
+    {
+      "problem": "Two point charges +6 μC and -24 μC are 18 cm apart in air. Locate the positions of zero potential on the line joining the charges. (2074 Ashwin)",
+      "given": {
+        "q1": "6 μC",
+        "q2": "-24 μC",
+        "d": "18 cm"
+      },
+      "formula": "V = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1}{r_1} + \\frac{q_2}{r_2}\\right) = 0",
+      "solution": [
+        "Case 1 (between the charges, at distance x from +6 μC): 6/x - 24/(18 - x) = 0 ⇒ 4x = 18 - x ⇒ 5x = 18 ⇒ x = 3.6 cm from +6 μC.",
+        "Case 2 (outside, closer to smaller charge +6 μC, at distance y from +6 μC): 6/y - 24/(18 + y) = 0 ⇒ 4y = 18 + y ⇒ 3y = 18 ⇒ y = 6.0 cm from +6 μC (away from -24 μC)."
+      ],
+      "answer": "3.6 cm between the charges from +6 μC, and 6.0 cm outside on the side of +6 μC"
+    }
+  ]
+}

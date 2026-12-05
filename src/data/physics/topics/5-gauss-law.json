@@ -1,0 +1,75 @@
+{
+  "id": "electro-gauss-law",
+  "unit": 5,
+  "unitTitle": "Electrostatics",
+  "title": "Gauss's Law & Applications (Sphere, Cylinder, Line Charge)",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 8 times in 2067–2083 papers",
+  "definition": "Gauss's law states that the total electric flux Φ_E passing through any closed imaginary surface (Gaussian surface) in vacuum is equal to 1/ε0 times the net electric charge q_enc enclosed within that surface: ∮ E · dA = q_enc / ε0.",
+  "diagramSpec": "Draw two figures: (1) A non-conducting solid sphere of radius R with uniform volume charge density ρ. Show a concentric spherical Gaussian surface of radius r < R (inside) and another of radius r > R (outside), with radial E and dA vectors parallel. Also plot E vs r: linear rise E ∝ r from 0 to R, peak at r = R, and inverse-square decay E ∝ 1/r² for r > R. (2) An infinitely long non-conducting cylinder of radius R with uniform volume charge density ρ, surrounded by a coaxial cylindrical Gaussian surface of radius r and length L.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Statement and proof of Gauss's Law for a point charge",
+      "latex": "\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\oint \\frac{q}{4\\pi\\varepsilon_0 r^2} dA\\cos 0^\\circ = \\frac{q}{4\\pi\\varepsilon_0 r^2}(4\\pi r^2) = \\frac{q_{\\text{enc}}}{\\varepsilon_0}",
+      "explain": "Spherical Gaussian surface ma E radial ra constant bhayekole integral E(4πr²) = q/ε0 aaucha."
+    },
+    {
+      "step": 2,
+      "title": "Non-conducting solid sphere: Outside (r > R)",
+      "latex": "E (4\\pi r^2) = \\frac{Q}{\\varepsilon_0} \\implies E_{\\text{out}} = \\frac{Q}{4\\pi\\varepsilon_0 r^2} = \\frac{\\rho R^3}{3\\varepsilon_0 r^2}",
+      "explain": "Bahira point ko lagi purai charge Q = ρ(4/3 πR³) enclosed huncha, so sphere point charge jasto behave garcha."
+    },
+    {
+      "step": 3,
+      "title": "Non-conducting solid sphere: Inside (r < R)",
+      "latex": "q_{\\text{enc}} = \\rho\\left(\\frac{4}{3}\\pi r^3\\right) = Q\\frac{r^3}{R^3} \\implies E_{\\text{in}}(4\\pi r^2) = \\frac{\\rho (4\\pi r^3/3)}{\\varepsilon_0} \\implies E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0} = \\frac{Q r}{4\\pi\\varepsilon_0 R^3}",
+      "explain": "Bhitra radius r ko sphere ma matra enclosed charge lagcha; E_in ∝ r linear huncha ra surface (r=R) ma maximum huncha."
+    },
+    {
+      "step": 4,
+      "title": "Infinitely long non-conducting cylinder: Inside (r < R)",
+      "latex": "q_{\\text{enc}} = \\rho (\\pi r^2 L), \\qquad E(2\\pi r L) = \\frac{\\rho \\pi r^2 L}{\\varepsilon_0} \\implies E_{\\text{in}} = \\frac{\\rho r}{2\\varepsilon_0}",
+      "explain": "Coaxial cylindrical Gaussian surface ko curved surface bata matra flux niklincha (end caps ma E ⊥ dA)."
+    },
+    {
+      "step": 5,
+      "title": "Infinitely long cylinder: Surface (r = R) & Outside (r > R)",
+      "latex": "E_{\\text{surface}} = \\frac{\\rho R}{2\\varepsilon_0} \\; (\\text{maximum}), \\qquad E_{\\text{out}} = \\frac{\\rho R^2}{2\\varepsilon_0 r} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}",
+      "explain": "Surface r = R ma E maximum huncha ra r > R ma 1/r le ghatdai jancha."
+    }
+  ],
+  "finalFormula": "\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}, \\qquad E_{\\text{sphere, in}} = \\frac{\\rho r}{3\\varepsilon_0}, \\qquad E_{\\text{cyl, in}} = \\frac{\\rho r}{2\\varepsilon_0}",
+  "keyPoints": [
+    "Significance of Gaussian surface: An imaginary closed surface chosen to exploit the symmetry (spherical, cylindrical, or planar) of the charge distribution so E is constant and either parallel or perpendicular to dA.",
+    "Inside a uniformly charged non-conducting sphere, E ∝ r; inside a conducting sphere, E = 0.",
+    "For both non-conducting sphere and cylinder, electric field is maximum at the surface r = R."
+  ],
+  "commonMistakes": [
+    "Confusing E_in for a sphere (ρr / 3ε0) with E_in for a cylinder (ρr / 2ε0).",
+    "Including flux through the flat end caps of a cylindrical Gaussian surface when E is strictly radial."
+  ],
+  "relatedQuestions": [
+    "Derive an expression for electric field intensity due to the non-conducting spherically symmetric charge distribution of radius R at point (i) inside sphere (ii) outside sphere by using Gauss law. Also write down the significance of Gaussian surface. (2078 Bhadra, 2078 Kartik, 2076 Chaitra)",
+    "State Gauss Law of electrostatics. Show that electric field intensity at the surface of infinitely long non-conducting cylindrical symmetric uniform charge distribution is maximum. (2079 Bhadra, 2071 Shawan)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Charge of uniform volume density ρ = 3.2 μC/m³ fills a non-conducting solid sphere of radius 5.0 cm. What is the magnitude of the electric field (a) at 3.5 cm and (b) at 8.0 cm from the sphere's center? (2075 Ashwin)",
+      "given": {
+        "rho": "3.2 μC/m^3 = 3.2e-6 C/m^3",
+        "R": "5.0 cm = 0.05 m",
+        "r1": "3.5 cm = 0.035 m",
+        "r2": "8.0 cm = 0.080 m",
+        "eps0": "8.854e-12 C^2/(N m^2)"
+      },
+      "formula": "E_{\\text{in}} = \\frac{\\rho r}{3\\varepsilon_0}, \\qquad E_{\\text{out}} = \\frac{\\rho R^3}{3\\varepsilon_0 r^2}",
+      "solution": [
+        "(a) At r = 3.5 cm < R (inside): E = (3.2 × 10⁻⁶ × 0.035) / (3 × 8.854 × 10⁻¹²) = 4216.55 N/C.",
+        "(b) At r = 8.0 cm > R (outside): E = (3.2 × 10⁻⁶ × 0.05³) / (3 × 8.854 × 10⁻¹² × 0.08²) = 2352.99 N/C."
+      ],
+      "answer": "(a) 4217 N/C, (b) 2353 N/C"
+    }
+  ]
+}
