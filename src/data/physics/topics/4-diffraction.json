@@ -1,0 +1,122 @@
+{
+  "id": "optics-diffraction",
+  "unit": 4,
+  "unitTitle": "Optics",
+  "title": "Fraunhofer Single-Slit Diffraction, Grating & X-Ray Diffraction",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "Diffraction is the bending and spreading of light waves around obstacles or apertures of size comparable to the wavelength. In Fraunhofer diffraction, both the source and screen are effectively at infinite distance (plane wavefronts using convex lenses).",
+  "diagramSpec": "Draw a vertical single slit AB of width a illuminated by a plane wavefront. Show rays diffracted at angle θ focused by a convex lens onto point P on screen, with path difference BN = a sinθ between extreme rays. Below or beside, plot the intensity curve I/I0 vs α = (πa sinθ)/λ showing central maximum I0 (width 2λ/a) between minima at ±π, ±2π, ±3π and secondary maxima near ±3π/2 (4.5%) and ±5π/2 (1.6%).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Path and phase difference across single slit of width a",
+      "latex": "\\Delta = a\\sin\\theta, \\qquad \\phi = \\frac{2\\pi}{\\lambda} a\\sin\\theta = 2\\alpha \\quad \\left(\\alpha = \\frac{\\pi a\\sin\\theta}{\\lambda}\\right)",
+      "explain": "Slit ko top ra bottom extreme rays bich total phase difference 2α huncha."
+    },
+    {
+      "step": 2,
+      "title": "Resultant amplitude and intensity by phasor/integral method",
+      "latex": "A(\\theta) = A_0 \\frac{\\sin\\alpha}{\\alpha} \\implies I(\\theta) = I_0 \\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2",
+      "explain": "N equal elements ma divide garera phasor sum garda single-slit intensity distribution I = I0 (sinα/α)² aaucha."
+    },
+    {
+      "step": 3,
+      "title": "Positions of minima and secondary maxima",
+      "latex": "\\text{Minima: } a\\sin\\theta = \\pm n\\lambda \\; (\\alpha = \\pm n\\pi, \\; n=1,2,\\dots); \\qquad \\text{Maxima: } \\tan\\alpha = \\alpha",
+      "explain": "dI/dα = 0 garda sinα = 0 (minima) ra tanα = α (secondary maxima at α ≈ ±3π/2, ±5π/2, ...) aaucha."
+    },
+    {
+      "step": 4,
+      "title": "Relative intensities of first and second secondary maxima",
+      "latex": "\\frac{I_1}{I_0} \\approx \\left(\\frac{1}{3\\pi/2}\\right)^2 = \\frac{4}{9\\pi^2} \\approx 4.50\\%, \\qquad \\frac{I_2}{I_0} \\approx \\left(\\frac{1}{5\\pi/2}\\right)^2 = \\frac{4}{25\\pi^2} \\approx 1.62\\%",
+      "explain": "α1 ≈ 3π/2 ma sinα1 ≈ -1 rakhda 4/(9π²) ≈ 4.5% ra α2 ≈ 5π/2 ma (2/5π)² ≈ 1.62% aaucha; ratio 1 : 4/9π² : 4/25π²."
+    },
+    {
+      "step": 5,
+      "title": "Diffraction grating equation and dispersive power D",
+      "latex": "d\\sin\\theta = m\\lambda \\implies D = \\frac{d\\theta}{d\\lambda} = \\frac{m}{d\\cos\\theta} = \\frac{m}{\\sqrt{d^2 - m^2\\lambda^2}}",
+      "explain": "Grating element d = 1/N_lines ma d sinθ = mλ differentiate garda dispersive power dθ/dλ aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Resolving power (RP) of a grating and relation with D",
+      "latex": "RP = \\frac{\\lambda}{\\Delta\\lambda} = m N = (N d)\\cos\\theta \\cdot \\frac{d\\theta}{d\\lambda} = W \\cos\\theta \\cdot D",
+      "explain": "Rayleigh criterion anusaar m-th order ma N total lines bhaye RP = mN huncha, jaha W = Nd grating width ho."
+    },
+    {
+      "step": 7,
+      "title": "Bragg's Law for X-ray diffraction in crystals",
+      "latex": "2 d \\sin\\theta = n\\lambda",
+      "explain": "Crystal lattice planes spacing d ra glancing angle θ (90° - angle of incidence) ma path difference 2d sinθ = nλ huncha."
+    }
+  ],
+  "finalFormula": "I = I_0\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2, \\qquad d\\sin\\theta = m\\lambda, \\qquad D = \\frac{m}{d\\cos\\theta}, \\qquad RP = \\frac{\\lambda}{\\Delta\\lambda} = mN",
+  "keyPoints": [
+    "In single-slit diffraction, the central maximum has twice the angular width of secondary maxima and contains most of the light energy; relative intensities are 1 : 4/(9π²) : 4/(25π²) ≈ 1 : 0.045 : 0.0162.",
+    "Both dispersive power D = m/(d cosθ) and resolving power RP = mN are directly proportional to order m.",
+    "For overlapping orders in a grating: m₁λ₁ = m₂λ₂ (if next order, m₂ = m₁ + 1).",
+    "In Bragg's law 2d sinθ = nλ, θ is the glancing angle (θ = 90° - angle of incidence i)."
+  ],
+  "commonMistakes": [
+    "Confusing N (total number of lines = width × lines/cm) with N₀ (lines per cm) when computing RP = mN.",
+    "Using angle of incidence i directly in Bragg's law 2d sinθ = nλ instead of glancing angle θ = 90° - i.",
+    "Using grating element d in cm while wavelength λ is in Å or nm — always convert both to meters."
+  ],
+  "relatedQuestions": [
+    "Show that the intensity of second order maxima of Fraunhoffer's single slit diffraction is (2/5π)² (or 1.62%) times the intensity of central maxima. (2082 Shrawan, 2082 Baishakh, 2080 Bhadra, 2080 Baishakh, 2067 Ashadh)",
+    "Show the intensity in the first and second order in a single slit diffraction reduced approximately to 4.5% and 1.6% of its central maxima. (2076 Chaitra, 2079 Bhadra, 2073 Shrawan, 2069 Chaitra, 2070 Chaitra)",
+    "Explain the dispersive and resolving power of a diffraction grating. Derive expressions and develop a relation between them. (2081 Bhadra, 2075 Chaitra, 2074 Chaitra, 2074 Ashwin, 2068 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A plane transmission grating of width 6 cm has 5000 lines/cm. Find the resolving power of grating for second order spectrum and the smallest wavelength difference that can be resolved for light of wavelength 5000 Å. (2083 Baishakh, 2076 Ashwin)",
+      "given": {
+        "W": "6 cm",
+        "lines_per_cm": "5000 /cm",
+        "m": "2",
+        "lambda": "5000 Å"
+      },
+      "formula": "N = W \\times (\\text{lines/cm}), \\qquad RP = m N = \\frac{\\lambda}{\\Delta\\lambda}",
+      "solution": [
+        "Total number of rulings on the grating: N = 6 cm × 5000 lines/cm = 30,000.",
+        "Resolving power in 2nd order (m = 2): RP = m N = 2 × 30,000 = 60,000.",
+        "Smallest resolvable wavelength difference: Δλ = λ / RP = 5000 Å / 60,000 = 0.0833 Å."
+      ],
+      "answer": "RP = 60,000; Δλ = 0.0833 Å"
+    },
+    {
+      "problem": "A plane transmission grating having 5000 lines/cm is used to obtain a spectrum of light from a sodium lamp in the second order. Calculate the angular separation between the two sodium lines whose wavelengths are 589 nm and 589.6 nm. (2082 Shrawan, 2075 Chaitra)",
+      "given": {
+        "lines_per_cm": "5000 /cm",
+        "m": "2",
+        "lambda1": "589 nm = 589e-9 m",
+        "lambda2": "589.6 nm = 589.6e-9 m"
+      },
+      "formula": "d\\sin\\theta = m\\lambda",
+      "solution": [
+        "Grating element: d = 1 cm / 5000 = 10⁻² / 5000 = 2 × 10⁻⁶ m.",
+        "For λ1: sin θ1 = (2 × 589 × 10⁻⁹) / (2 × 10⁻⁶) = 0.5890 ⇒ θ1 = 36.0861°.",
+        "For λ2: sin θ2 = (2 × 589.6 × 10⁻⁹) / (2 × 10⁻⁶) = 0.5896 ⇒ θ2 = 36.1286°.",
+        "Angular separation: Δθ = θ2 - θ1 = 36.1286° - 36.0861° = 0.0425° (≈ 2.55 arcmin)."
+      ],
+      "answer": "0.0425° (2.55 arcmin)"
+    },
+    {
+      "problem": "Light of wavelength 600 nm is incident normally on a slit of width 0.1 mm. What is the intensity at θ = 0.3° in terms of the intensity of central maximum? (2081 Bhadra, 2069 Ashad)",
+      "given": {
+        "lambda": "600 nm = 600e-9 m",
+        "a": "0.1 mm = 1e-4 m",
+        "theta": "0.3 deg"
+      },
+      "formula": "\\alpha = \\frac{\\pi a \\sin\\theta}{\\lambda}, \\qquad \\frac{I}{I_0} = \\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2",
+      "solution": [
+        "α = (π × 10⁻⁴ × sin(0.3°)) / (600 × 10⁻⁹) = (π × 10⁻⁴ × 0.005236) / (6 × 10⁻⁷) = 2.7415 rad.",
+        "sin(2.7415 rad) = 0.38926.",
+        "I / I0 = (0.38926 / 2.7415)² = (0.14199)² = 0.02016 ≈ 2.02% of I0."
+      ],
+      "answer": "I = 0.0202 I₀ (2.02% of central maximum)"
+    }
+  ]
+}

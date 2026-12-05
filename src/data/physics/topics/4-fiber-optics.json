@@ -1,0 +1,89 @@
+{
+  "id": "optics-fiber-optics",
+  "unit": 4,
+  "unitTitle": "Optics",
+  "title": "Optical Fiber: Acceptance Angle, Numerical Aperture & Types",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 12 times in 2067–2083 papers",
+  "definition": "An optical fiber is a thin, flexible dielectric waveguide (usually silica glass or plastic) consisting of a high-refractive-index core (μ1) surrounded by a lower-refractive-index cladding (μ2 < μ1) that guides light over long distances via Total Internal Reflection (TIR).",
+  "diagramSpec": "Draw a longitudinal cross-section of a step-index optical fiber: central core (refractive index μ1), surrounding cladding (μ2 < μ1), and outer medium (μ0, air = 1). Show a light ray entering the core face at acceptance angle θ_a to the fiber axis, refracting at angle θ_r, and striking the core-cladding interface at the critical angle θ_c (90° - θ_r) so it grazes along the interface. Also draw two small ray diagrams comparing Step-Index (zig-zag straight paths) and Graded-Index (curved sinusoidal self-focusing paths).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Principle of guidance: Total Internal Reflection (TIR)",
+      "latex": "\\sin\\theta_c = \\frac{\\mu_2}{\\mu_1}, \\qquad \\mu_1 > \\mu_2",
+      "explain": "Core index μ1 > cladding index μ2 huda critical angle θc bhanda thulo angle ma ray total internal reflection huncha."
+    },
+    {
+      "step": 2,
+      "title": "Snell's law at the air-core entry face",
+      "latex": "\\mu_0 \\sin\\theta_a = \\mu_1 \\sin\\theta_r",
+      "explain": "Bahira medium μ0 (air ma 1) bata maximum acceptance angle θa ma aayeko ray core bhitra θr angle ma refract huncha."
+    },
+    {
+      "step": 3,
+      "title": "Relate refracted angle θ_r to critical angle θ_c",
+      "latex": "\\theta_r = 90^\\circ - \\theta_c \\implies \\sin\\theta_r = \\cos\\theta_c = \\sqrt{1 - \\sin^2\\theta_c} = \\sqrt{1 - \\frac{\\mu_2^2}{\\mu_1^2}}",
+      "explain": "Right-angled triangle bata θr + θc = 90° huncha, tesaile sinθr = cosθc rakhincha."
+    },
+    {
+      "step": 4,
+      "title": "Derive acceptance angle θ_a and Numerical Aperture (NA)",
+      "latex": "\\mu_0 \\sin\\theta_a = \\mu_1\\sqrt{1 - \\frac{\\mu_2^2}{\\mu_1^2}} = \\sqrt{\\mu_1^2 - \\mu_2^2} \\implies \\text{NA} = \\mu_0 \\sin\\theta_a = \\sqrt{\\mu_1^2 - \\mu_2^2}",
+      "explain": "In air (μ0 = 1), NA = sinθa = √(μ1² - μ2²) le fiber ko light-gathering capacity dekhaucha."
+    },
+    {
+      "step": 5,
+      "title": "Express NA in terms of fractional refractive index change Δ",
+      "latex": "\\Delta = \\frac{\\mu_1 - \\mu_2}{\\mu_1}, \\qquad \\mu_1^2 - \\mu_2^2 = (\\mu_1 + \\mu_2)(\\mu_1 - \\mu_2) \\approx (2\\mu_1)(\\mu_1\\Delta) \\implies \\text{NA} = \\mu_1\\sqrt{2\\Delta}",
+      "explain": "μ1 ≈ μ2 bhayekole μ1 + μ2 ≈ 2μ1 rakhda standard formula NA = μ1√(2Δ) aaucha."
+    }
+  ],
+  "finalFormula": "\\text{NA} = \\mu_0 \\sin\\theta_a = \\sqrt{\\mu_1^2 - \\mu_2^2} \\approx \\mu_1\\sqrt{2\\Delta}, \\qquad \\Delta = \\frac{\\mu_1 - \\mu_2}{\\mu_1}",
+  "keyPoints": [
+    "Acceptance angle θ_a is the maximum angle to the fiber axis at which entering light is still guided by TIR inside the core; 2θ_a is the acceptance cone.",
+    "Step-index vs Graded-index: Step-index has uniform core index μ1 (zig-zag ray path, higher modal dispersion); Graded-index has parabolic core index decreasing radially (curved sinusoidal paths, self-focusing, minimal dispersion).",
+    "Single-mode vs Multimode: Single-mode has tiny core (~5–10 μm), zero modal dispersion, lowest attenuation, high bandwidth (long-haul telecom, higher laser/connector cost); Multimode has larger core (~50–62.5 μm), easier coupling, lower cost, higher attenuation/dispersion (short-haul LAN).",
+    "Importance of self-focusing in graded-index fiber: outer rays travel faster in lower-index regions and curve smoothly back toward the axis, equalizing transit times of different modes and reducing pulse broadening (modal dispersion)."
+  ],
+  "commonMistakes": [
+    "Forgetting to divide by μ₀ (liquid index) when finding acceptance angle in water/liquid: sin θ_a = NA / μ₀.",
+    "Confusing critical angle θ_c = sin⁻¹(μ₂/μ₁) with acceptance angle θ_a = sin⁻¹(NA / μ₀)."
+  ],
+  "relatedQuestions": [
+    "Define acceptance angle of an optical fiber. Derive the expressions for acceptance angle and numerical aperture. Also show N.A. = μ1√(2Δ), where the symbols have their usual meanings. (2083 Baishakh, 2082 Baishakh, 2081 Bhadra, 2080 Bhadra, 2075 Chaitra)",
+    "Trace the ray diagram that shows the propagation of light through the step and graded index optical fiber. Write the importance of self-focusing in an optical fiber. (2082 Shrawan, 2075 Ashwin)",
+    "What is optical fiber? Explain numerical aperture and acceptance angle. Also compare the attenuation property, efficiency and cost of single mode and multimode optical fibers. (2074 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "An optical fiber has numerical aperture 0.22 and refractive index change 0.012. What are the values of refractive index of core and cladding? (2078 Bhadra)",
+      "given": {
+        "NA": "0.22",
+        "Delta": "0.012"
+      },
+      "formula": "\\text{NA} = \\mu_1\\sqrt{2\\Delta}, \\qquad \\Delta = \\frac{\\mu_1 - \\mu_2}{\\mu_1}",
+      "solution": [
+        "Core refractive index: μ1 = NA / √(2Δ) = 0.22 / √(2 × 0.012) = 0.22 / √0.024 = 0.22 / 0.15492 = 1.4201.",
+        "Cladding refractive index: μ2 = μ1(1 - Δ) = 1.4201 × (1 - 0.012) = 1.4201 × 0.988 = 1.4031."
+      ],
+      "answer": "Core index μ₁ = 1.420, Cladding index μ₂ = 1.403"
+    },
+    {
+      "problem": "A glass-clad fiber is made with a core glass of refractive index 1.55 and the cladding is doped to give a fractional index difference of 5.5 × 10⁻⁴. Determine (i) Cladding index (ii) the critical internal reflection angle (iii) the external critical acceptance angle and (iv) numerical aperture (NA). (2071 Shawan)",
+      "given": {
+        "mu1": "1.55",
+        "Delta": "5.5e-4"
+      },
+      "formula": "\\mu_2 = \\mu_1(1 - \\Delta), \\quad \\sin\\theta_c = \\frac{\\mu_2}{\\mu_1}, \\quad \\text{NA} = \\sqrt{\\mu_1^2 - \\mu_2^2} = \\sin\\theta_a",
+      "solution": [
+        "(i) Cladding index: μ2 = 1.55 × (1 - 5.5 × 10⁻⁴) = 1.54915.",
+        "(ii) Critical internal reflection angle: θ_c = sin⁻¹(μ2 / μ1) = sin⁻¹(1 - 5.5 × 10⁻⁴) = sin⁻¹(0.99945) = 88.10°.",
+        "(iv) Numerical aperture: NA = √(1.55² - 1.54915²) = 0.0514.",
+        "(iii) External critical acceptance angle (in air, μ0 = 1): θ_a = sin⁻¹(0.0514) = 2.95°."
+      ],
+      "answer": "(i) 1.54915, (ii) 88.10°, (iii) 2.95°, (iv) 0.0514"
+    }
+  ]
+}

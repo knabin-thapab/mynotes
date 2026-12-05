@@ -1,0 +1,105 @@
+{
+  "id": "optics-polarization",
+  "unit": 4,
+  "unitTitle": "Optics",
+  "title": "Polarization, Double Refraction, Nicol Prism, Wave Plates & Optical Activity",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 20 times in 2067–2083 papers",
+  "definition": "Polarization is the phenomenon of restricting the electric field vibrations of a transverse light wave to a single plane or definite pattern. Double refraction (birefringence) occurs when unpolarized light enters an anisotropic crystal (e.g., calcite or quartz) and splits into an ordinary ray (O-ray, obeys Snell's law) and an extraordinary ray (E-ray).",
+  "diagramSpec": "Draw three diagrams: (1) Nicol Prism: a calcite crystal ABCD (length ≈ 3× width) with end faces ground to 68° (instead of 71°), cut diagonally along AC and cemented with Canada balsam (μ_CB = 1.55). Show unpolarized ray splitting into O-ray (μ_o = 1.658, totally internally reflected at Canada balsam layer) and E-ray (μ_e = 1.486, transmitted as plane-polarized light). (2) Positive crystal (quartz, v_o > v_e, spherical O-wavefront outside ellipsoidal E-wavefront) vs Negative crystal (calcite, v_e > v_o, ellipsoidal E-wavefront outside spherical O-wavefront). (3) Wave plate of thickness t with optic axis parallel to face, resolving incident amplitude A at 45° into E and O components.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Superposition of orthogonal O-ray and E-ray components",
+      "latex": "x = a\\cos(\\omega t + \\delta), \\qquad y = b\\cos(\\omega t), \\qquad a = A\\cos\\theta, \\; b = A\\sin\\theta",
+      "explain": "Crystal bhitra E-ray ra O-ray different speeds le travel garda phase difference δ = (2π/λ)|μe - μo|t create huncha."
+    },
+    {
+      "step": 2,
+      "title": "Eliminate time t to obtain the general ellipse equation",
+      "latex": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{2xy}{ab}\\cos\\delta = \\sin^2\\delta",
+      "explain": "x/a = cos(ωt)cosδ - sin(ωt)sinδ ra y/b = cos(ωt) bata ωt eliminate garda general equation of ellipse aaucha."
+    },
+    {
+      "step": 3,
+      "title": "Special Case 1: Plane (Linearly) Polarized Light (δ = 0, π, 2π, ...)",
+      "latex": "\\delta = n\\pi \\implies \\left(\\frac{x}{a} \\mp \\frac{y}{b}\\right)^2 = 0 \\implies y = \\pm \\frac{b}{a} x",
+      "explain": "Phase difference 0 wa π (Half-Wave Plate, path diff λ/2) huda straight line equation aaucha (plane polarized)."
+    },
+    {
+      "step": 4,
+      "title": "Special Case 2: Elliptically Polarized Light (δ = π/2, a ≠ b)",
+      "latex": "\\delta = \\frac{\\pi}{2}, \\frac{3\\pi}{2}, \\dots \\implies \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1",
+      "explain": "Quarter-Wave Plate (δ = π/2, path diff λ/4) ma θ ≠ 45° (a ≠ b) bhaye elliptically polarized light banchha."
+    },
+    {
+      "step": 5,
+      "title": "Special Case 3: Circularly Polarized Light (δ = π/2 and a = b)",
+      "latex": "\\delta = \\frac{\\pi}{2}, \\; \\theta = 45^\\circ \\; (a = b) \\implies x^2 + y^2 = a^2",
+      "explain": "QWP ma θ = 45° (equal amplitudes a = b) huda circle equation x² + y² = a² aaucha (circularly polarized)."
+    },
+    {
+      "step": 6,
+      "title": "Thickness of Quarter-Wave Plate (QWP) and Half-Wave Plate (HWP)",
+      "latex": "t_{\\text{QWP}} = \\frac{\\lambda}{4|\\mu_e - \\mu_o|}, \\qquad t_{\\text{HWP}} = \\frac{\\lambda}{2|\\mu_e - \\mu_o|}",
+      "explain": "Optical path difference Δ = |μe - μo|t lai λ/4 (QWP) ra λ/2 (HWP) sanga equate garera thickness nikalincha."
+    },
+    {
+      "step": 7,
+      "title": "Optical Activity and Specific Rotation",
+      "latex": "S = \\frac{\\theta}{l \\cdot c}",
+      "explain": "Optically active solution (length l in dm, concentration c in g/cm³) le plane of polarization lai θ° le rotate garcha."
+    }
+  ],
+  "finalFormula": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{2xy}{ab}\\cos\\delta = \\sin^2\\delta, \\qquad t_{\\text{QWP}} = \\frac{\\lambda}{4|\\mu_e - \\mu_o|}, \\qquad t_{\\text{HWP}} = \\frac{\\lambda}{2|\\mu_e - \\mu_o|}, \\qquad S = \\frac{\\theta}{l \\cdot c}",
+  "keyPoints": [
+    "In a Nicol prism, Canada balsam (μ = 1.55) is denser than E-ray in calcite (μ_e = 1.486) so E-ray transmits, but rarer than O-ray (μ_o = 1.658) so O-ray undergoes Total Internal Reflection (critical angle ~69°).",
+    "Positive crystal (e.g., Quartz): μ_e > μ_o (v_o > v_e). Negative crystal (e.g., Calcite): μ_o > μ_e (v_e > v_o).",
+    "To distinguish plane, circular, and elliptical polarized light: rotate a Nicol prism — (1) two complete extinctions → plane; (2) uniform intensity → circular OR unpolarized (pass through QWP + Nicol: circular becomes plane and shows extinctions, unpolarized stays uniform); (3) varying non-zero intensity → elliptical OR mixture (pass through QWP + Nicol: elliptical becomes plane and shows extinctions).",
+    "Malus's Law: I = I₀ cos²θ; for unpolarized light passing through polarizer → I₀/2."
+  ],
+  "commonMistakes": [
+    "Forgetting to convert tube length l from mm or cm to decimeters (1 dm = 10 cm = 100 mm) in S = θ / (l · c).",
+    "Using concentration c in g/100 ml directly instead of g/cm³ (15 g in 100 ml = 0.15 g/cm³)."
+  ],
+  "relatedQuestions": [
+    "How can you produce linearly, circularly and elliptically polarized light and explain with mathematical expressions? (2083 Baishakh, 2079 Bhadra, 2076 Ashwin, 2072 Kartik, Model Question)",
+    "Explain the construction of a Nicol prism and explain how it can be used as a polarizer and as an analyzer. (2080 Bhadra, 2080 Baishakh, 2069 Chaitra, 2067 Ashwin)",
+    "Differentiate between quarter wave plate and half wave plate. Use the reference of double refraction to describe with diagram how you distinguish positive and negative crystal. (2081 Baishakh)",
+    "How can you distinguish the plane, circularly and elliptically polarized light by using Nicol prism and wave plate? (2074 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "The refractive indices for O-ray and E-ray are 1.65 and 1.55. Calculate the thickness of retardation plate such that (i) the emergent ray is plane polarized (ii) emergent ray is elliptically polarized. (Given wavelength of light is 6000 Å). (2082 Baishakh)",
+      "given": {
+        "mu_o": "1.65",
+        "mu_e": "1.55",
+        "lambda": "6000 Å = 6e-7 m"
+      },
+      "formula": "t_{\\text{HWP}} = \\frac{\\lambda}{2|\\mu_o - \\mu_e|}, \\qquad t_{\\text{QWP}} = \\frac{\\lambda}{4|\\mu_o - \\mu_e|}",
+      "solution": [
+        "|μ_o - μ_e| = 1.65 - 1.55 = 0.10.",
+        "(i) For plane polarized emergent ray (Half-Wave Plate): t = λ / (2|μ_o - μ_e|) = 6 × 10⁻⁷ / (2 × 0.10) = 3.0 × 10⁻⁶ m = 3.0 μm.",
+        "(ii) For elliptically polarized emergent ray (Quarter-Wave Plate): t = λ / (4|μ_o - μ_e|) = 6 × 10⁻⁷ / (4 × 0.10) = 1.5 × 10⁻⁶ m = 1.5 μm."
+      ],
+      "answer": "(i) 3.0 × 10⁻⁶ m (3.0 μm), (ii) 1.5 × 10⁻⁶ m (1.5 μm)"
+    },
+    {
+      "problem": "A 200 mm long glass tube is filled with a solution of sugar, containing 15 gram of sugar in 100 ml of water. The plane of polarized light, passing through this solution, is rotated through 20°. Find the specific rotation of sugar. (2081 Bhadra, 2078 Bhadra)",
+      "given": {
+        "l": "200 mm = 20 cm = 2 dm",
+        "m": "15 g",
+        "V": "100 ml = 100 cm^3",
+        "theta": "20 deg"
+      },
+      "formula": "S = \\frac{\\theta}{l \\cdot c}",
+      "solution": [
+        "Concentration: c = m / V = 15 g / 100 cm³ = 0.15 g/cm³.",
+        "Length in decimeters: l = 200 mm = 2 dm.",
+        "Specific rotation: S = 20° / (2 × 0.15) = 20 / 0.30 = 66.67° dm⁻¹ (g/cm³)⁻¹."
+      ],
+      "answer": "66.67° dm⁻¹ (g/cm³)⁻¹"
+    }
+  ]
+}

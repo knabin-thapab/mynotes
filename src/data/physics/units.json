@@ -53,7 +53,14 @@
       "title": "Optics",
       "hours": 17,
       "examWeightage": "20-25 marks",
-      "topics": []
+      "topics": [
+        "optics-geometrical",
+        "optics-interference",
+        "optics-diffraction",
+        "optics-polarization",
+        "optics-laser",
+        "optics-fiber-optics"
+      ]
     },
     {
       "unit": 5,

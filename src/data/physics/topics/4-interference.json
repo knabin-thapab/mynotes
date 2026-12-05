@@ -1,0 +1,119 @@
+{
+  "id": "optics-interference",
+  "unit": 4,
+  "unitTitle": "Optics",
+  "title": "Interference: Thin Films, Wedge Film & Newton's Rings",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "Interference is the redistribution of light energy resulting from the superposition of two coherent light waves having constant phase difference and same frequency, producing alternating bright (constructive) and dark (destructive) fringes.",
+  "diagramSpec": "Draw three standard diagrams: (1) Thin parallel film of thickness t and refractive index μ: incident ray at angle i reflecting at top surface (ray 1, π phase shift) and refracting at angle r, reflecting at bottom, emerging parallel (ray 2), with normal drop to find optical path difference Δ = 2μt cos r - λ/2. (2) Wedge-shaped film of small angle θ between two glass plates showing thickness t1, t2 and fringe width β. (3) Newton's rings setup: plano-convex lens of radius R on flat glass plate illuminated normally via a 45° glass plate, showing air film thickness t ≈ r²/(2R) and concentric alternating dark/bright rings.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Resultant intensity of two coherent waves",
+      "latex": "I = A_1^2 + A_2^2 + 2 A_1 A_2 \\cos\\delta, \\qquad \\delta = \\frac{2\\pi}{\\lambda}\\Delta",
+      "explain": "Constructive (I_max) ko lagi δ = 2nπ (Δ = nλ) ra destructive (I_min) ko lagi δ = (2n+1)π (Δ = (2n+1)λ/2) huncha."
+    },
+    {
+      "step": 2,
+      "title": "Optical path difference in a thin film (reflected system)",
+      "latex": "\\Delta_{\\text{geom}} = 2\\mu t \\cos r, \\qquad \\Delta_{\\text{eff, refl}} = 2\\mu t \\cos r \\pm \\frac{\\lambda}{2}",
+      "explain": "Denser medium bata reflect huda Stokes' theorem le λ/2 extra path (π phase) add huncha."
+    },
+    {
+      "step": 3,
+      "title": "Reflected vs transmitted conditions (complementary nature)",
+      "latex": "\\text{Reflected: } 2\\mu t\\cos r = \\begin{cases} (2n-1)\\frac{\\lambda}{2} & \\text{Bright} \\\\ n\\lambda & \\text{Dark} \\end{cases} \\qquad \\text{Transmitted: } 2\\mu t\\cos r = \\begin{cases} n\\lambda & \\text{Bright} \\\\ (2n-1)\\frac{\\lambda}{2} & \\text{Dark} \\end{cases}",
+      "explain": "Transmitted ray ma π phase shift nahune bhayekole reflected bright hune thau ma transmitted dark huncha (complementary)."
+    },
+    {
+      "step": 4,
+      "title": "Wedge-shaped thin film fringe width β",
+      "latex": "2\\mu t \\cos(r + \\theta) = n\\lambda \\xrightarrow{\\text{normal } r=0,\\text{ small } \\theta} 2\\mu x\\theta = n\\lambda \\implies \\beta = x_{n+1} - x_n = \\frac{\\lambda}{2\\mu\\theta}",
+      "explain": "Wedge angle θ ma t = x tanθ ≈ xθ rakhda consecutive dark/bright fringes bich ko separation β = λ/(2μθ) aaucha."
+    },
+    {
+      "step": 5,
+      "title": "Newton's rings: air film thickness t in terms of ring radius r",
+      "latex": "r^2 = t(2R - t) \\approx 2 R t \\implies t = \\frac{r^2}{2R} = \\frac{D^2}{8R}",
+      "explain": "Chord theorem r² = t(2R - t) ma t << R bhayekole t ≈ r²/(2R) aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Diameters of dark and bright rings (reflected system, μ = 1)",
+      "latex": "2t = n\\lambda \\implies D_n^2 = 4 n \\lambda R \\; (\\text{Dark}), \\qquad D_n^2 = 2(2n - 1)\\lambda R \\; (\\text{Bright})",
+      "explain": "Reflected system ma D_n(dark) ∝ √n (square root of natural numbers) ra D_n(bright) ∝ √(2n-1) (odd natural numbers) huncha."
+    },
+    {
+      "step": 7,
+      "title": "Wavelength λ and liquid refractive index μ from Newton's rings",
+      "latex": "\\lambda = \\frac{D_{n+p}^2 - D_n^2}{4 p R}, \\qquad \\mu = \\frac{(D_n^2)_{\\text{air}}}{(D_n^2)_{\\text{liquid}}}",
+      "explain": "Slope D² vs n le λ dincha; liquid rakhda 2μt = nλ bhayekole ring diameter √μ le ghatincha."
+    }
+  ],
+  "finalFormula": "\\Delta_{\\text{refl}} = 2\\mu t\\cos r - \\frac{\\lambda}{2}, \\qquad \\beta = \\frac{\\lambda}{2\\mu\\theta}, \\qquad D_n^2 = 4n\\lambda R \\; (\\text{Dark refl.}), \\qquad \\lambda = \\frac{D_{n+p}^2 - D_n^2}{4pR}",
+  "keyPoints": [
+    "Central spot in Newton's rings (reflected) is dark because t = 0 gives effective path difference λ/2 (π phase shift at glass-air-glass interface); it can be made bright by using transmitted light or choosing a liquid with μ_lens < μ_liquid < μ_plate (or vice versa).",
+    "Fringes get closer as order n increases because r_n ∝ √n, so Δr = √(n+1) - √n decreases with n.",
+    "Coherent sources must have constant phase difference and same frequency; produced in lab by division of wavefront (Young's double slit, Fresnel biprism) or division of amplitude (thin film, Newton's rings).",
+    "Energy is conserved in interference: missing energy at dark fringes appears at bright fringes."
+  ],
+  "commonMistakes": [
+    "Using r_n² instead of D_n² in D_n² = 4nλR — remember D = 2r, so D² = 4r².",
+    "Forgetting Snell's law (sin i = μ sin r) when light is incident at an angle i on a soap film.",
+    "Swapping reflected and transmitted conditions in Newton's rings (in transmitted, central spot is bright and D_n² = 4nλR is for bright rings)."
+  ],
+  "relatedQuestions": [
+    "In Newton's rings experiment, 'Central spot is dark in reflected system' and 'Fringes get closer as the number of orders increased' explain. Is it possible to make central spot bright in reflected system? If so, how? (2083 Baishakh, 2075 Ashwin)",
+    "Explain the formation of Newton's ring in reflected system of monochromatic light. Prove that in reflected light diameters of the dark rings are proportional to the square root of natural numbers. (2082 Shrawan, 2081 Bhadra, 2076 Ashwin)",
+    "What are Newton's rings? Give the necessary theory for the determination of the wavelength / refractive index of liquid using Newton's rings method. (2082 Baishakh, 2080 Bhadra, 2078 Kartik, 2076 Chaitra)",
+    "Prove that interference in thin film of reflected and transmitted light are complementary to each other. (2072 Chaitra, 2068 Chaitra, Model Question)",
+    "Explain how interference fringes are formed by thin wedge-shaped film, when examined by normally reflected light. Derive a relation for the fringe width. (2081 Baishakh, 2074 Ashwin, 2067 Ashadh)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A soap film 5 × 10⁻⁵ cm thick is viewed at an angle of 35° to the normal. Find the wavelength of the visible light which will be absent from the reflected light (take μ = 1.33). (2083 Baishakh, 2075 Ashwin)",
+      "given": {
+        "t": "5e-5 cm = 5e-7 m",
+        "i": "35 deg",
+        "mu": "1.33"
+      },
+      "formula": "2\\mu t \\cos r = n\\lambda \\quad (\\text{destructive in reflected light})",
+      "solution": [
+        "By Snell's law: sin r = sin(35°) / 1.33 = 0.57358 / 1.33 = 0.43126 ⇒ cos r = √(1 - 0.43126²) = 0.9022.",
+        "2μt cos r = 2 × 1.33 × 5 × 10⁻⁷ × 0.9022 = 1.200 × 10⁻⁶ m = 12000 Å.",
+        "Absent wavelengths: λ = 12000 / n Å. For n=1: 12000 Å (IR); n=2: 6000 Å (visible, orange-red); n=3: 4000 Å (visible, violet); n=4: 3000 Å (UV)."
+      ],
+      "answer": "6000 Å (and 4000 Å at the violet edge) in the visible region"
+    },
+    {
+      "problem": "Light of wavelength 6000 Å falls normally on a thin wedge-shaped film of refractive index 1.4 forming fringes that are 2 mm apart. Find the angle of wedge. (2082 Baishakh, 2080 Bhadra, 2070 Chaitra)",
+      "given": {
+        "lambda": "6000 Å = 6e-7 m",
+        "mu": "1.4",
+        "beta": "2 mm = 2e-3 m"
+      },
+      "formula": "\\theta = \\frac{\\lambda}{2\\mu\\beta}",
+      "solution": [
+        "θ = 6 × 10⁻⁷ / (2 × 1.4 × 2 × 10⁻³) = 6 × 10⁻⁷ / (5.6 × 10⁻³) = 1.0714 × 10⁻⁴ rad ≈ 0.00614° (22.1 arcsec)."
+      ],
+      "answer": "1.07 × 10⁻⁴ rad (0.00614°)"
+    },
+    {
+      "problem": "In a Newton's ring arrangement source emitting two wavelengths λ1 = 6000 Å and λ2 = 5900 Å is used. It is found that nth dark ring due to λ1 coincides with (n+1)th dark ring due to λ2. Find the diameter of nth dark ring if the radius of curvature of lens is 90 cm. (2080 Baishakh, 2073 Shrawan, 2067 Ashadh)",
+      "given": {
+        "lambda1": "6000 Å = 6e-5 cm",
+        "lambda2": "5900 Å = 5.9e-5 cm",
+        "R": "90 cm"
+      },
+      "formula": "n\\lambda_1 = (n+1)\\lambda_2, \\qquad D_n = \\sqrt{4 n \\lambda_1 R}",
+      "solution": [
+        "Since D_n²(λ1) = D_{n+1}²(λ2): 4nλ1 R = 4(n+1)λ2 R ⇒ n × 6000 = (n+1) × 5900.",
+        "100 n = 5900 ⇒ n = 59.",
+        "D_n = √(4 × 59 × 6 × 10⁻⁵ × 90) = √(1.2744) = 1.1289 cm."
+      ],
+      "answer": "1.13 cm"
+    }
+  ]
+}

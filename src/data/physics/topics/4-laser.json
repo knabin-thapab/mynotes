@@ -1,0 +1,72 @@
+{
+  "id": "optics-laser",
+  "unit": 4,
+  "unitTitle": "Optics",
+  "title": "Laser Principles, Population Inversion & He-Ne Laser",
+  "type": "theory",
+  "marksWeight": 5,
+  "frequency": "appeared 9 times in 2067–2083 papers",
+  "definition": "LASER (Light Amplification by Stimulated Emission of Radiation) is a device that produces an intense, monochromatic, highly directional, and spatially & temporally coherent beam of light via stimulated emission in an active medium with population inversion.",
+  "diagramSpec": "Draw two diagrams: (1) He-Ne Laser construction: glass discharge tube (~50 cm long, 1 cm diameter) filled with He:Ne (10:1 at ~1 torr) with DC/RF electrodes, Brewster-angle windows at ends, and an optical resonator formed by one 100% reflecting mirror M1 and one ~99% reflecting output mirror M2. (2) Four-level energy diagram of He-Ne: He ground state → excited metastable states F2 (19.81 eV) and F3 (20.61 eV) via electron impact; resonant energy transfer by collision to Ne 2s (18.70 eV) and 3s (20.66 eV) metastable states; stimulated laser transitions 3s → 2p (632.8 nm red, main visible), 3s → 3p (3.39 μm IR), 2s → 2p (1.15 μm IR); fast spontaneous decay 2p → 1s and wall de-excitation 1s → ground.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Three radiative processes: absorption, spontaneous & stimulated emission",
+      "latex": "h\\nu = E_2 - E_1, \\qquad \\frac{N_2}{N_1} = e^{-(E_2 - E_1)/(k_B T)}",
+      "explain": "Thermal equilibrium ma lower state N1 > N2 huncha (Boltzmann law), tesaile stimulated emission bhanda absorption dherai huncha."
+    },
+    {
+      "step": 2,
+      "title": "Condition for light amplification (Population Inversion)",
+      "latex": "N_2 > N_1 \\implies \\text{Rate of stimulated emission} > \\text{Rate of absorption}",
+      "explain": "Pumping ra metastable state (lifetime ~10⁻³ s) ko help le N2 > N1 banayepachi matra net amplification (laser) sambhav huncha."
+    },
+    {
+      "step": 3,
+      "title": "Pumping mechanisms",
+      "latex": "\\text{Optical (Ruby)}, \\quad \\text{Electrical discharge (He-Ne)}, \\quad \\text{Injection current (Semiconductor)}, \\quad \\text{Chemical}",
+      "explain": "Active medium ma population inversion create garna external energy dine process lai pumping bhanincha."
+    },
+    {
+      "step": 4,
+      "title": "He-Ne laser working & why light is produced from Ne, not He",
+      "latex": "\\text{He}^*(20.61\\text{ eV}) + \\text{Ne} \\to \\text{He} + \\text{Ne}^*(20.66\\text{ eV}), \\qquad \\text{Ne}(3s \\to 2p): \\lambda = 632.8\\text{ nm}",
+      "explain": "He le electron impact bata energy liyera collision dwara Ne ko matching metastable level ma transfer garcha; laser transition Ne atoms bhitra matra huncha."
+    }
+  ],
+  "finalFormula": "E_2 - E_1 = h\\nu = \\frac{hc}{\\lambda}, \\qquad N_2 > N_1 \\; (\\text{Population Inversion})",
+  "keyPoints": [
+    "Spontaneous emission is random (incoherent, any direction/phase), while stimulated emission produces a photon identical in frequency, phase, polarization, and direction to the triggering photon.",
+    "Why Ne and not He emits laser light: Helium has no closely spaced intermediate energy levels to form a 4-level scheme with visible transitions; He acts only as a pumping/energy-transfer agent because its metastable levels (19.81 eV, 20.61 eV) closely match Ne's 2s and 3s levels.",
+    "Laser vs white light: Laser is monochromatic, coherent, highly directional (low divergence), and extremely intense; white light is polychromatic, incoherent, and diverges rapidly.",
+    "Semiconductor (diode) laser: forward-biased heavily doped p-n junction (e.g., GaAs) where electron-hole recombination in the active region produces coherent light via cleaved-facet mirrors.",
+    "Uses: fiber-optic communication, barcode scanners, surgical/ophthalmology procedures, holography, precision surveying/LIDAR, and industrial cutting/welding."
+  ],
+  "commonMistakes": [
+    "Saying laser action is possible in a 2-level system — steady-state population inversion requires at least 3 or 4 energy levels.",
+    "Confusing He's role (pumping/collisional energy transfer) with Ne's role (actual lasing medium emitting 632.8 nm red light)."
+  ],
+  "relatedQuestions": [
+    "What is principle of laser? Describe how population inversion is carried out? With the help of energy level diagram, explain how He-Ne laser works? (2081 Baishakh, 2080 Baishakh, 2079 Bhadra, Model Question)",
+    "Differentiate between LASER and white light. Why the light in He-Ne laser is produced from Neon and not from Helium? (2076 Ashwin)",
+    "Differentiate between spontaneous and stimulated emission of radiation. Explain the construction and working of He-Ne laser with a suitable energy level diagram. (2068 Chaitra)",
+    "What is population inversion? Explain why laser action cannot occur without population inversion between atomic levels? (2069 Chaitra, 2067 Ashwin)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Calculate the energy difference (in eV) between the upper (3s) and lower (2p) lasing levels of a He-Ne laser emitting red light of wavelength 632.8 nm.",
+      "given": {
+        "lambda": "632.8 nm = 6.328e-7 m",
+        "h": "6.626e-34 J s",
+        "c": "3e8 m/s",
+        "e": "1.6e-19 J/eV"
+      },
+      "formula": "\\Delta E = \\frac{h c}{\\lambda}",
+      "solution": [
+        "ΔE in Joules = (6.626 × 10⁻³⁴ × 3 × 10⁸) / (6.328 × 10⁻⁷) = 3.141 × 10⁻¹⁹ J.",
+        "Convert to eV: ΔE = 3.141 × 10⁻¹⁹ / (1.6 × 10⁻¹⁹) = 1.96 eV."
+      ],
+      "answer": "1.96 eV"
+    }
+  ]
+}
