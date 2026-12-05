@@ -1,0 +1,67 @@
+{
+  "id": "quantum-debroglie-uncertainty",
+  "unit": 8,
+  "unitTitle": "Photon and Matter Waves (Quantum Physics)",
+  "title": "de Broglie Matter Waves, Uncertainty Principle & Wave Function Significance",
+  "type": "theory",
+  "marksWeight": 5,
+  "frequency": "appeared 10 times in 2067–2083 papers",
+  "definition": "According to de Broglie's hypothesis, every moving particle of momentum p exhibits wave-like properties with wavelength λ = h/p. The wave packet representing a particle moves at group velocity v_g = dω/dk = v_particle, while individual phase waves travel at phase velocity v_p = ω/k = c²/v. The wave function ψ(r, t) is a complex probability amplitude whose squared modulus |ψ|² gives the probability density of finding the particle.",
+  "diagramSpec": "Draw a localized matter-wave packet (envelope modulating a carrier wave) moving at group velocity v_g, illustrating spatial spread Δx and wavenumber spread Δk. Also show Born's probability density |ψ(x)|² vs x with shaded area ∫|ψ|² dx = 1.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "de Broglie wavelength for a particle of mass m and speed v (or KE K)",
+      "latex": "\\lambda = \\frac{h}{p} = \\frac{h}{m v} = \\frac{h}{\\sqrt{2 m K}} = \\frac{h}{\\sqrt{2 m q V}}",
+      "explain": "Non-relativistic particle ko momentum p = mv = √(2mK) rakhda de Broglie wavelength λ aaucha."
+    },
+    {
+      "step": 2,
+      "title": "Phase velocity vs Group velocity of matter waves",
+      "latex": "v_p = \\frac{\\omega}{k} = \\frac{E}{p} = \\frac{m c^2}{m v} = \\frac{c^2}{v} > c, \\qquad v_g = \\frac{d\\omega}{dk} = \\frac{dE}{dp} = \\frac{d(p^2/2m)}{dp} = \\frac{p}{m} = v",
+      "explain": "Phase velocity v_p > c bhaye pani energy ra particle group velocity v_g = v le travel garcha."
+    },
+    {
+      "step": 3,
+      "title": "Heisenberg's Uncertainty Principle",
+      "latex": "\\Delta x \\cdot \\Delta p_x \\ge \\frac{\\hbar}{2}, \\qquad \\Delta E \\cdot \\Delta t \\ge \\frac{\\hbar}{2}",
+      "explain": "Position x ra conjugate momentum p_x ekai saath exact precision ma measure garna sakidaina."
+    },
+    {
+      "step": 4,
+      "title": "Physical significance of wave function ψ (Born's interpretation)",
+      "latex": "P(x,t)\\,dx = |\\psi(x,t)|^2\\,dx = \\psi^*\\psi\\,dx, \\qquad \\int_{-\\infty}^{\\infty} |\\psi(x,t)|^2\\,dx = 1",
+      "explain": "ψ aafai observable hoina, tara |ψ|² le particle bhetine probability density dincha; total probability 1 (normalization) huncha."
+    }
+  ],
+  "finalFormula": "\\lambda = \\frac{h}{mv} = \\frac{h}{\\sqrt{2mK}}, \\qquad \\Delta x\\,\\Delta p \\ge \\frac{\\hbar}{2}, \\qquad \\int_{-\\infty}^{\\infty} |\\psi|^2\\,dx = 1",
+  "keyPoints": [
+    "Inadequacy of classical mechanics: failed to explain blackbody radiation (UV catastrophe), photoelectric effect, Compton scattering, atomic stability, and discrete line spectra.",
+    "Properties of a physically acceptable wave function ψ: must be finite, single-valued, continuous, and square-integrable (normalizable), with continuous first derivative ∂ψ/∂x (except at infinite potential walls).",
+    "Applications of uncertainty principle: explains non-existence of electrons inside the nucleus (would require KE > 20 MeV) and ground-state zero-point energy of a confined particle."
+  ],
+  "commonMistakes": [
+    "Confusing h (6.626 × 10⁻³⁴ J·s) with ħ = h/(2π) (1.055 × 10⁻³⁴ J·s).",
+    "Using v_p = ω/k as the particle velocity instead of group velocity v_g = dω/dk."
+  ],
+  "relatedQuestions": [
+    "What is the physical significance of wave function? (2082 Shrawan, 2082 Baishakh, 2081 Baishakh, 2075 Chaitra, 2074 Chaitra)",
+    "Discuss the significance of the wave function and deduce the time independent Schrodinger's wave equation. (2073 Shrawan, 2067 Ashwin)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A non-relativistic particle is moving three times as fast as an electron. The ratio of the de-Broglie wavelength of the particle to that of the electron is 1.813 × 10⁻⁴. Calculate the mass of the particle. (2074 Ashwin)",
+      "given": {
+        "v_p / v_e": "3",
+        "lambda_p / lambda_e": "1.813e-4",
+        "m_e": "9.1e-31 kg"
+      },
+      "formula": "\\frac{\\lambda_p}{\\lambda_e} = \\frac{h/(m_p v_p)}{h/(m_e v_e)} = \\frac{m_e v_e}{m_p v_p}",
+      "solution": [
+        "Substitute v_p = 3 v_e: λ_p / λ_e = m_e / (3 m_p) = 1.813 × 10⁻⁴.",
+        "m_p = m_e / (3 × 1.813 × 10⁻⁴) = (9.1 × 10⁻³¹) / (5.439 × 10⁻⁴) = 1.673 × 10⁻²⁷ kg (mass of a proton/neutron)."
+      ],
+      "answer": "1.67 × 10⁻²⁷ kg"
+    }
+  ]
+}

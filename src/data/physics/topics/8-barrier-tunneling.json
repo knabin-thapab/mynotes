@@ -1,0 +1,84 @@
+{
+  "id": "quantum-barrier-tunneling",
+  "unit": 8,
+  "unitTitle": "Photon and Matter Waves (Quantum Physics)",
+  "title": "Potential Barrier & Quantum Tunneling",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 10 times in 2067–2083 papers",
+  "definition": "Quantum tunneling is the quantum mechanical phenomenon in which a particle with total energy E less than the height V0 of a potential barrier (E < V0) has a non-zero probability of penetrating and emerging on the other side of the barrier of finite width L.",
+  "diagramSpec": "Draw a rectangular potential barrier of height V0 extending from x = 0 to x = L (Region I: x < 0, V = 0; Region II: 0 < x < L, V = V0; Region III: x > L, V = 0). Show an incident wave of energy E < V0 oscillating in Region I, decaying exponentially e^(-kx) inside Region II, and emerging as a transmitted oscillating wave of reduced amplitude in Region III.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Schrödinger equation in the three regions (E < V0)",
+      "latex": "\\text{Regions I, III: } \\frac{d^2\\psi}{dx^2} + k_1^2\\psi = 0 \\;\\;\\left(k_1 = \\frac{\\sqrt{2mE}}{\\hbar}\\right), \\qquad \\text{Region II: } \\frac{d^2\\psi}{dx^2} - k_2^2\\psi = 0 \\;\\;\\left(k_2 = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}\\right)",
+      "explain": "Barrier bahira oscillatory solutions e^(±ik1 x) ra barrier bhitra (E < V0) real exponential solutions e^(±k2 x) aaucha."
+    },
+    {
+      "step": 2,
+      "title": "Wave functions in Regions I, II, and III",
+      "latex": "\\psi_I = A e^{ik_1 x} + B e^{-ik_1 x}, \\quad \\psi_{II} = C e^{k_2 x} + D e^{-k_2 x}, \\quad \\psi_{III} = F e^{ik_1 x}",
+      "explain": "Region III ma reflected wave chaina; boundaries x = 0 ra x = L ma ψ ra dψ/dx continuous huncha."
+    },
+    {
+      "step": 3,
+      "title": "Transmission coefficient T (exact & thick-barrier WKB approximation)",
+      "latex": "T = \\left|\\frac{F}{A}\\right|^2 \\approx \\frac{16 E (V_0 - E)}{V_0^2} e^{-2 k_2 L} \\approx e^{-2 k_2 L}, \\qquad k_2 = \\frac{\\sqrt{2 m (V_0 - E)}}{\\hbar}",
+      "explain": "Exam numericals ma standard IOE formula T ≈ e^(-2k2 L) (wa prefactor sahit) use garincha; reflection probability R = 1 - T."
+    }
+  ],
+  "finalFormula": "T \\approx e^{-2 k L} \\;\\;\\left(\\text{or } \\frac{16 E(V_0 - E)}{V_0^2}e^{-2kL}\\right), \\qquad k = \\frac{\\sqrt{2 m (V_0 - E)}}{\\hbar}, \\qquad R = 1 - T",
+  "keyPoints": [
+    "In classical mechanics, a particle with E < V₀ is 100% reflected (T = 0); in quantum mechanics, T > 0 due to the non-zero wave amplitude inside the barrier.",
+    "Transmission probability T decreases exponentially with barrier width L and √(V₀ - E).",
+    "Applications: Alpha decay of nuclei, Scanning Tunneling Microscope (STM), tunnel diodes, and flash memory."
+  ],
+  "commonMistakes": [
+    "Forgetting to convert energies (V₀ - E) from eV to Joules (multiply by 1.6 × 10⁻¹⁹) before taking the square root in k = √(2m(V₀ - E))/ħ.",
+    "Using h instead of ħ = h/(2π) in k = √(2m(V₀ - E))/ħ.",
+    "Forgetting to multiply T by 100 when the question asks for 'percentage transmission'."
+  ],
+  "relatedQuestions": [
+    "Define tunneling effect and derive the expression for transmission coefficient for a barrier of width a and potential of height V0. (Model Question)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A beam of electrons having energy of each 3 eV is incident on a potential barrier of height 4 eV. If the width of the barrier is 20 nm (note: 20 Å = 2 nm in earlier papers), calculate the percentage transmission of the beam through the barrier. (2083 Baishakh, 2075 Ashwin, 2072 Chaitra, 2069 Chaitra)",
+      "given": {
+        "E": "3 eV",
+        "V0": "4 eV",
+        "L": "20 nm = 20e-9 m (and 20 Å = 2e-9 m note)",
+        "m_e": "9.1e-31 kg",
+        "hbar": "1.055e-34 J s"
+      },
+      "formula": "k = \\frac{\\sqrt{2 m_e (V_0 - E)}}{\\hbar}, \\qquad T \\approx e^{-2 k L}",
+      "solution": [
+        "V₀ - E = 4 - 3 = 1 eV = 1.6 × 10⁻¹⁹ J.",
+        "k = √(2 × 9.1 × 10⁻³¹ × 1.6 × 10⁻¹⁹) / (1.055 × 10⁻³⁴) = 5.396 × 10⁻²⁵ / (1.055 × 10⁻³⁴) = 5.117 × 10⁹ m⁻¹.",
+        "For L = 20 nm = 20 × 10⁻⁹ m: 2kL = 2 × 5.117 × 10⁹ × 20 × 10⁻⁹ = 204.68 ⇒ T = e^(-204.68) ≈ 1.27 × 10⁻⁸⁹ (≈ 1.27 × 10⁻⁸⁷ %, practically 0%).",
+        "Note (if L = 20 Å = 2 nm as in 2072 Chaitra / 2069 Chaitra): 2kL = 20.47 ⇒ T = e^(-20.47) = 1.29 × 10⁻⁹ (1.29 × 10⁻⁷ %)."
+      ],
+      "answer": "For L = 20 nm: T ≈ 1.27 × 10⁻⁸⁷ % (practically zero); for L = 20 Å (2 nm): T ≈ 1.29 × 10⁻⁷ %"
+    },
+    {
+      "problem": "An electron with kinetic energy 5 eV is incident on a barrier of height 10 eV and width 0.25 nm. Calculate the probability that an electron (a) will tunnel through the barrier and (b) will be reflected. (2080 Baishakh)",
+      "given": {
+        "E": "5 eV",
+        "V0": "10 eV",
+        "L": "0.25 nm = 0.25e-9 m",
+        "m_e": "9.1e-31 kg",
+        "hbar": "1.055e-34 J s"
+      },
+      "formula": "k = \\frac{\\sqrt{2 m_e (V_0 - E)}}{\\hbar}, \\qquad T \\approx e^{-2 k L}, \\qquad R = 1 - T",
+      "solution": [
+        "V₀ - E = 10 - 5 = 5 eV = 8.0 × 10⁻¹⁹ J.",
+        "k = √(2 × 9.1 × 10⁻³¹ × 8.0 × 10⁻¹⁹) / (1.055 × 10⁻³⁴) = 1.144 × 10¹⁰ m⁻¹.",
+        "2kL = 2 × 1.144 × 10¹⁰ × 0.25 × 10⁻⁹ = 5.721.",
+        "(a) Tunneling probability: T ≈ e^(-5.721) = 3.28 × 10⁻³ (0.328%). (With prefactor 16E(V₀-E)/V₀² = 4: T = 0.0131 = 1.31%).",
+        "(b) Reflection probability: R = 1 - T = 1 - 0.00328 = 0.9967 (99.67%)."
+      ],
+      "answer": "(a) T ≈ 3.28 × 10⁻³ (0.33%), (b) R ≈ 0.9967 (99.67%)"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "quantum-schrodinger-box",
+  "unit": 8,
+  "unitTitle": "Photon and Matter Waves (Quantum Physics)",
+  "title": "Schrödinger Wave Equations & Particle in 1D Infinite Potential Well",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "The Schrödinger wave equation is the fundamental differential equation of non-relativistic quantum mechanics governing the space-time evolution of the wave function Ψ(x, t). When a particle is confined to a 1D infinite potential well (0 < x < L), boundary conditions quantize its energy into discrete eigenvalues E_n = n²π²ħ² / (2mL²).",
+  "diagramSpec": "Draw a 1D infinite square potential well of width L (walls at x = 0 and x = L where V = ∞, and V = 0 inside 0 < x < L). Inside the well, sketch horizontal energy levels E1, E2 = 4E1, E3 = 9E1 and plot the standing-wave wave functions ψ1(x), ψ2(x), ψ3(x) (1, 2, and 3 half-wavelengths) and/or probability densities |ψ_n(x)|².",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Plane matter-wave function for a free particle",
+      "latex": "\\Psi(x,t) = A e^{i(kx - \\omega t)} = A e^{(i/\\hbar)(px - E t)}",
+      "explain": "p = ħk ra E = ħω rakhda plane wave Ψ(x,t) banchha."
+    },
+    {
+      "step": 2,
+      "title": "Differentiate Ψ with respect to t and twice with respect to x",
+      "latex": "\\frac{\\partial\\Psi}{\\partial t} = -\\frac{i E}{\\hbar}\\Psi \\implies i\\hbar\\frac{\\partial\\Psi}{\\partial t} = E\\Psi; \\qquad \\frac{\\partial^2\\Psi}{\\partial x^2} = -\\frac{p^2}{\\hbar^2}\\Psi \\implies -\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\Psi}{\\partial x^2} = \\frac{p^2}{2m}\\Psi",
+      "explain": "Time derivative le total energy E operator dincha ra double space derivative le kinetic energy p²/2m operator dincha."
+    },
+    {
+      "step": 3,
+      "title": "Time-Dependent Schrödinger Equation (for potential V(x,t))",
+      "latex": "E\\Psi = \\left(\\frac{p^2}{2m} + V\\right)\\Psi \\implies i\\hbar\\frac{\\partial\\Psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\Psi}{\\partial x^2} + V(x,t)\\Psi",
+      "explain": "Total energy E = K + V operator form ma rakhda Time-Dependent Schrödinger Equation aaucha."
+    },
+    {
+      "step": 4,
+      "title": "Separation of variables → Time-Independent Schrödinger Equation",
+      "latex": "\\Psi(x,t) = \\psi(x) e^{-iEt/\\hbar} \\implies -\\frac{\\hbar^2}{2m}\\frac{d^2\\psi}{dx^2} + V(x)\\psi = E\\psi \\implies \\frac{d^2\\psi}{dx^2} + \\frac{2m}{\\hbar^2}(E - V)\\psi = 0",
+      "explain": "Time-independent potential V(x) ma Ψ = ψ(x)e^(-iEt/ħ) rakhda stationary-state equation aaucha."
+    },
+    {
+      "step": 5,
+      "title": "Particle in 1D infinite box (V = 0 for 0 < x < L, V = ∞ outside)",
+      "latex": "\\frac{d^2\\psi}{dx^2} + k^2\\psi = 0 \\;\\;\\left(k = \\frac{\\sqrt{2mE}}{\\hbar}\\right) \\implies \\psi(x) = A\\sin(kx) + B\\cos(kx)",
+      "explain": "Box bhitra V = 0 bhayekole free-particle harmonic equation aaucha."
+    },
+    {
+      "step": 6,
+      "title": "Apply boundary conditions ψ(0) = 0 and ψ(L) = 0",
+      "latex": "\\psi(0) = 0 \\implies B = 0; \\qquad \\psi(L) = A\\sin(kL) = 0 \\implies kL = n\\pi \\; (n = 1, 2, 3, \\dots)",
+      "explain": "Walls ma V = ∞ bhayekole ψ = 0 huncha; A ≠ 0 ko lagi k = nπ/L quantized huncha."
+    },
+    {
+      "step": 7,
+      "title": "Energy quantization & normalized wave function",
+      "latex": "E_n = \\frac{\\hbar^2 k^2}{2m} = \\frac{n^2\\pi^2\\hbar^2}{2mL^2} = \\frac{n^2 h^2}{8 m L^2}, \\qquad \\psi_n(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{n\\pi x}{L}\\right)",
+      "explain": "Normalization ∫₀^L |ψ|² dx = 1 garda A = √(2/L) aaucha; energy n² sanga quantized huncha."
+    }
+  ],
+  "finalFormula": "i\\hbar\\frac{\\partial\\Psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\Psi}{\\partial x^2} + V\\Psi, \\qquad E_n = \\frac{n^2 h^2}{8 m L^2} = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}, \\qquad \\psi_n(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{n\\pi x}{L}\\right)",
+  "keyPoints": [
+    "Ground state (n = 1) energy E₁ = h²/(8mL²) ≠ 0 (zero-point energy, consistent with Heisenberg uncertainty principle).",
+    "nth excited state corresponds to quantum number (n + 1): e.g., 1st excited state is n = 2, 4th excited state is n = 5.",
+    "Number of nodes inside the well (excluding walls at 0 and L) for state n is (n - 1)."
+  ],
+  "commonMistakes": [
+    "Taking 'fourth excited state' as n = 4 instead of n = 5 (ground = 1, 1st excited = 2, ..., 4th excited = 5).",
+    "Mixing up h (6.626 × 10⁻³⁴) and ħ = h/2π (1.055 × 10⁻³⁴) in E_n = n²h²/(8mL²) vs n²π²ħ²/(2mL²)."
+  ],
+  "relatedQuestions": [
+    "What is the physical significance of wave function? Derive the relation of Schrodinger wave equation in time dependent form. (2082 Shrawan, 2082 Baishakh, 2081 Baishakh, 2075 Chaitra)",
+    "An electron is confined in one dimensional infinite potential well. Show that energy levels are quantized. Also derive the wave function. (2081 Bhadra, 2078 Bhadra, 2078 Kartik, 2067 Ashadh)",
+    "Derive Schrodinger time independent wave equation. A particle is moving in one dimensional potential well of infinite height and width 'a'. Find the expression for energy of the particle. (2071 Shawan, 2070 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "An electron is trapped in a one dimensional box of length 0.1 nm. Calculate the energy required to excite the electron from its ground state to the fourth excited state in term of eV unit. (ħ = 1.05 × 10⁻³⁴ J·s, m_e = 9.1 × 10⁻³¹ kg). (2080 Bhadra)",
+      "given": {
+        "L": "0.1 nm = 1e-10 m",
+        "hbar": "1.05e-34 J s",
+        "m_e": "9.1e-31 kg",
+        "n_initial": "1",
+        "n_final": "5 (fourth excited state)"
+      },
+      "formula": "E_n = \\frac{n^2 \\pi^2 \\hbar^2}{2 m_e L^2}, \\qquad \\Delta E = E_5 - E_1 = 24 E_1",
+      "solution": [
+        "Ground state energy (n = 1): E₁ = (π² × (1.05 × 10⁻³⁴)²) / (2 × 9.1 × 10⁻³¹ × (10⁻¹⁰)²) = 1.0881 × 10⁻⁶⁷ / (1.82 × 10⁻⁵⁰) = 5.979 × 10⁻¹⁸ J.",
+        "In eV: E₁ = 5.979 × 10⁻¹⁸ / (1.6 × 10⁻¹⁹) = 37.37 eV.",
+        "Fourth excited state corresponds to n = 5, so E₅ = 5² E₁ = 25 E₁.",
+        "Excitation energy: ΔE = E₅ - E₁ = 24 E₁ = 24 × 37.37 = 896.8 eV."
+      ],
+      "answer": "896.8 eV (≈ 897 eV)"
+    },
+    {
+      "problem": "An electron is confined to an infinite potential well of size 8.5 nm. Calculate the ground state energy of the electron and radian frequency. Given: Planck's constant = 6.62 × 10⁻³⁴ J·s, mass of electron = 9.1 × 10⁻³¹ kg. (2076 Ashwin)",
+      "given": {
+        "L": "8.5 nm = 8.5e-9 m",
+        "h": "6.62e-34 J s",
+        "m_e": "9.1e-31 kg"
+      },
+      "formula": "E_1 = \\frac{h^2}{8 m_e L^2}, \\qquad \\omega = \\frac{E_1}{\\hbar} = \\frac{2\\pi E_1}{h}",
+      "solution": [
+        "Ground state energy: E₁ = (6.62 × 10⁻³⁴)² / (8 × 9.1 × 10⁻³¹ × (8.5 × 10⁻⁹)²) = 4.3824 × 10⁻⁶⁷ / (5.2598 × 10⁻⁴⁶) = 8.332 × 10⁻²² J = 5.21 × 10⁻³ eV.",
+        "Radian frequency: ω = 2π E₁ / h = (2π × 8.332 × 10⁻²²) / (6.62 × 10⁻³⁴) = 7.908 × 10¹² rad/s."
+      ],
+      "answer": "E₁ = 8.33 × 10⁻²² J (5.21 meV), ω = 7.91 × 10¹² rad/s"
+    }
+  ]
+}

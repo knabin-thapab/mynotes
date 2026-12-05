@@ -108,7 +108,11 @@
       "title": "Photon and Matter Waves (Quantum Physics)",
       "hours": 6,
       "examWeightage": "5-10 marks",
-      "topics": []
+      "topics": [
+        "quantum-debroglie-uncertainty",
+        "quantum-schrodinger-box",
+        "quantum-barrier-tunneling"
+      ]
     }
   ]
 }
