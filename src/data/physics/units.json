@@ -41,7 +41,11 @@
       "title": "Heat and Thermodynamics",
       "hours": 8,
       "examWeightage": "Low frequency in past papers",
-      "topics": []
+      "topics": [
+        "heat-specific-heat-real-gas",
+        "heat-thermodynamics-maxwell",
+        "heat-transfer-radiation"
+      ]
     },
     {
       "unit": 4,

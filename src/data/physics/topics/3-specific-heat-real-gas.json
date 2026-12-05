@@ -1,0 +1,73 @@
+{
+  "id": "heat-specific-heat-real-gas",
+  "unit": 3,
+  "unitTitle": "Heat and Thermodynamics",
+  "title": "Specific Heat of Solids, Equipartition & Van der Waals Gas",
+  "type": "theory",
+  "marksWeight": 5,
+  "frequency": "low frequency (0–1 times in 2067–2083 SH 402 papers)",
+  "definition": "Concise exam notes covering classical (Dulong-Petit) and quantum (Einstein) specific heat of solids, Maxwell's equipartition of energy, and Van der Waals equation of state for real gases with critical constants.",
+  "diagramSpec": "Draw two sketches: (1) Molar specific heat C_v vs temperature T showing Dulong-Petit classical constant 3R and Einstein's curve dropping exponentially to 0 as T → 0 K; (2) P-V isotherms of a real gas showing critical isotherm at T = T_c with point of inflection at (V_c, P_c).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Dulong-Petit Law (classical specific heat of solids)",
+      "latex": "U = 3 N_A k_B T = 3 R T \\implies C_v = \\left(\\frac{\\partial U}{\\partial T}\\right)_V = 3R \\approx 24.94\\text{ J mol}^{-1}\\text{K}^{-1}",
+      "explain": "Solid ko har atom 3D harmonic oscillator jasto 6 degrees of freedom (3 KE + 3 PE) bhayekole C_v = 3R constant aaucha."
+    },
+    {
+      "step": 2,
+      "title": "Einstein's Quantum Theory of Specific Heat",
+      "latex": "C_v = 3R \\left(\\frac{\\Theta_E}{T}\\right)^2 \\frac{e^{\\Theta_E/T}}{\\left(e^{\\Theta_E/T} - 1\\right)^2}, \\qquad \\Theta_E = \\frac{h\\nu}{k_B}",
+      "explain": "Quantum oscillators le energy hν/(e^(hν/kT) - 1) lincha; high T ma 3R dincha ra T → 0 ma C_v → 0 explain garcha."
+    },
+    {
+      "step": 3,
+      "title": "Maxwell's Law of Equipartition & Atomicity of Gases",
+      "latex": "\\langle E \\rangle = \\frac{f}{2} k_B T, \\qquad C_v = \\frac{f}{2}R, \\qquad \\gamma = \\frac{C_p}{C_v} = 1 + \\frac{2}{f}",
+      "explain": "Har quadratic degree of freedom ma ½k_BT energy huncha; monoatomic (f=3, γ=1.67), diatomic (f=5, γ=1.40)."
+    },
+    {
+      "step": 4,
+      "title": "Van der Waals Equation of Real Gases (1 mole)",
+      "latex": "\\left(P + \\frac{a}{V^2}\\right)(V - b) = R T",
+      "explain": "Intermolecular attraction ko lagi pressure correction a/V² ra finite molecular volume ko lagi excluded volume b add garincha."
+    },
+    {
+      "step": 5,
+      "title": "Critical Constants (V_c, P_c, T_c) from Van der Waals Equation",
+      "latex": "V_c = 3b, \\qquad P_c = \\frac{a}{27 b^2}, \\qquad T_c = \\frac{8a}{27 R b}, \\qquad \\frac{R T_c}{P_c V_c} = \\frac{8}{3} = 2.67",
+      "explain": "Critical point ma (∂P/∂V)_T = 0 ra (∂²P/∂V²)_T = 0 lagayera V_c, P_c, T_c nikalincha."
+    }
+  ],
+  "finalFormula": "C_v = 3R \\; (\\text{Dulong-Petit}), \\qquad \\left(P + \\frac{a}{V^2}\\right)(V - b) = RT, \\qquad V_c = 3b, \\; P_c = \\frac{a}{27b^2}, \\; T_c = \\frac{8a}{27Rb}",
+  "keyPoints": [
+    "Low frequency in SH 402 past papers; mainly tested in short theory or internal viva.",
+    "Dulong-Petit law fails at low temperatures (e.g., diamond, Be, Si at room temp) where C_v drops below 3R.",
+    "Einstein's model assumes all atoms vibrate independently with a single frequency ν (Θ_E = hν/k_B).",
+    "Calorific value of fuels/foods is measured using a Bomb Calorimeter (constant volume combustion)."
+  ],
+  "commonMistakes": [
+    "Writing b = 4 × volume of 1 mole instead of 4 × actual volume of the gas molecules themselves.",
+    "Confusing critical compressibility factor P_c V_c / (R T_c) = 3/8 with 8/3."
+  ],
+  "relatedQuestions": [
+    "State Dulong-Petit law and explain Einstein's quantum modification for specific heat of solids. (Low frequency — syllabus 3.1.3)",
+    "Derive the critical constants Vc, Pc, and Tc in terms of Van der Waals constants a and b. (Low frequency — syllabus 3.2.4–3.2.5)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Calculate the critical temperature T_c of CO₂ given Van der Waals constants a = 0.364 N·m⁴/mol², b = 4.27 × 10⁻⁵ m³/mol, and R = 8.314 J/(mol·K).",
+      "given": {
+        "a": "0.364 N m^4/mol^2",
+        "b": "4.27e-5 m^3/mol",
+        "R": "8.314 J/(mol K)"
+      },
+      "formula": "T_c = \\frac{8a}{27 R b}",
+      "solution": [
+        "T_c = (8 × 0.364) / (27 × 8.314 × 4.27 × 10⁻⁵) = 2.912 / 9.585 × 10⁻³ = 303.8 K (≈ 30.6 °C)."
+      ],
+      "answer": "303.8 K (30.6 °C)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "heat-transfer-radiation",
+  "unit": 3,
+  "unitTitle": "Heat and Thermodynamics",
+  "title": "Heat Conduction, Thermal Resistance, Radiation & Pyrometry",
+  "type": "theory",
+  "marksWeight": 5,
+  "frequency": "low frequency (0–1 times in 2067–2083 SH 402 papers)",
+  "definition": "Concise exam notes on Fourier's law of heat conduction, thermal resistance in building walls, convection and Fick's law of diffusion, relation between Stefan-Boltzmann law and Newton's law of cooling, and solar/high-temperature measurement (pyrheliometer and pyrometer).",
+  "diagramSpec": "Draw a composite plane wall of two layers with thicknesses x1, x2 and thermal conductivities k1, k2 between temperatures T1 and T2, showing steady-state heat flux Q/t = (T1 - T2) / (R_th1 + R_th2).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Fourier's Law of Thermal Conductivity & Thermal Resistance",
+      "latex": "\\frac{dQ}{dt} = -k A \\frac{dT}{dx} = \\frac{\\Delta T}{R_{\\text{th}}}, \\qquad R_{\\text{th}} = \\frac{L}{k A}",
+      "explain": "Steady state ma heat flow rate temperature gradient sanga proportional huncha; composite wall ma series thermal resistance R_th = Σ(L_i / (k_i A)) jodincha."
+    },
+    {
+      "step": 2,
+      "title": "Fick's Law of Diffusion",
+      "latex": "J = -D \\frac{dC}{dx}",
+      "explain": "Particle flux J concentration gradient dC/dx sanga proportional huncha, jaha D diffusion coefficient ho."
+    },
+    {
+      "step": 3,
+      "title": "Stefan-Boltzmann Law to Newton's Law of Cooling",
+      "latex": "\\frac{dQ}{dt} = e \\sigma A (T^4 - T_0^4) \\approx e \\sigma A \\cdot 4 T_0^3 (T - T_0) \\implies -\\frac{dT}{dt} \\propto (T - T_0)",
+      "explain": "T = T0 + ΔT (small ΔT << T0) expand garda T⁴ - T0⁴ ≈ 4T0³ΔT aaucha, jasle Newton's law of cooling prove garcha."
+    },
+    {
+      "step": 4,
+      "title": "Pyrheliometer & Optical Pyrometer",
+      "latex": "S_{\\text{solar}} \\approx 1361\\text{ W/m}^2, \\qquad B(\\lambda, T) \\text{ matched via filament brightness}",
+      "explain": "Pyrheliometer le direct solar irradiance napcha; disappearing-filament optical pyrometer le Stefan/Wien law use garera furnace ko high temperature napcha."
+    }
+  ],
+  "finalFormula": "\\frac{dQ}{dt} = -k A \\frac{dT}{dx}, \\qquad R_{\\text{th}} = \\frac{L}{kA}, \\qquad \\frac{dQ}{dt} = e\\sigma A (T^4 - T_0^4) \\approx 4e\\sigma A T_0^3 (T - T_0)",
+  "keyPoints": [
+    "Low frequency in SH 402 past papers.",
+    "In building sciences, low-k materials (fiberglass, air cavities, wood) maximize thermal resistance R_th = L/(kA) for insulation.",
+    "Newton's law of cooling is a linear approximation of Stefan-Boltzmann radiation law valid only for small temperature differences (T - T₀ << T₀).",
+    "Optical pyrometer measures high temperatures non-contact by matching the brightness of a tungsten filament to the glowing object."
+  ],
+  "commonMistakes": [
+    "Applying Newton's law of cooling for very large temperature differences where T⁴ - T₀⁴ cannot be linearized."
+  ],
+  "relatedQuestions": [
+    "State Fourier's law of thermal conductivity and define thermal resistance. (Low frequency — syllabus 3.4.1–3.4.3)",
+    "Derive Newton's law of cooling from Stefan-Boltzmann law. (Low frequency — syllabus 3.4.6)"
+  ],
+  "numericalTemplates": []
+}

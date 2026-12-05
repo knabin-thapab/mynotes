@@ -1,0 +1,57 @@
+{
+  "id": "heat-thermodynamics-maxwell",
+  "unit": 3,
+  "unitTitle": "Heat and Thermodynamics",
+  "title": "Laws of Thermodynamics, Clapeyron, Entropy & Maxwell Relations",
+  "type": "theory",
+  "marksWeight": 5,
+  "frequency": "low frequency (0–1 times in 2067–2083 SH 402 papers)",
+  "definition": "Concise exam notes on the four laws of thermodynamics, entropy and Third Law, Clapeyron latent heat equation, Maxwell's four thermodynamic relations, and Gibbs free energy in phase transitions.",
+  "diagramSpec": "Draw a P-T phase diagram showing solid, liquid, and vapor regions meeting at the triple point, with the fusion curve slope dP/dT positive for normal substances and negative for water/ice.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Laws of Thermodynamics & Entropy",
+      "latex": "\\delta Q = dU + P\\,dV \\; (\\text{1st Law}), \\qquad dS = \\frac{\\delta Q_{\\text{rev}}}{T} \\ge 0 \\; (\\text{2nd Law}), \\qquad \\lim_{T \\to 0} S = 0 \\; (\\text{3rd Law})",
+      "explain": "1st law energy conservation, 2nd law entropy increase, ra 3rd law (Nernst heat theorem) le T → 0 ma entropy 0 huncha bhanne dekhaucha."
+    },
+    {
+      "step": 2,
+      "title": "Thermodynamic Potentials (U, H, F, G)",
+      "latex": "dU = T\\,dS - P\\,dV, \\quad dH = T\\,dS + V\\,dP, \\quad dF = -S\\,dT - P\\,dV, \\quad dG = -S\\,dT + V\\,dP",
+      "explain": "Internal energy U, Enthalpy H = U+PV, Helmholtz F = U-TS, ra Gibbs G = H-TS ka exact differentials."
+    },
+    {
+      "step": 3,
+      "title": "Maxwell's Four Thermodynamic Relations",
+      "latex": "\\left(\\frac{\\partial T}{\\partial V}\\right)_S = -\\left(\\frac{\\partial P}{\\partial S}\\right)_V, \\quad \\left(\\frac{\\partial T}{\\partial P}\\right)_S = \\left(\\frac{\\partial V}{\\partial S}\\right)_P, \\quad \\left(\\frac{\\partial S}{\\partial V}\\right)_T = \\left(\\frac{\\partial P}{\\partial T}\\right)_V, \\quad \\left(\\frac{\\partial S}{\\partial P}\\right)_T = -\\left(\\frac{\\partial V}{\\partial T}\\right)_P",
+      "explain": "U, H, F, G exact differential bhayekole mixed second partial derivatives equate garda Maxwell's 4 relations aaucha."
+    },
+    {
+      "step": 4,
+      "title": "Clapeyron Latent Heat Equation",
+      "latex": "\\left(\\frac{\\partial P}{\\partial T}\\right)_V = \\left(\\frac{\\partial S}{\\partial V}\\right)_T = \\frac{L}{T(V_2 - V_1)} \\implies \\frac{dP}{dT} = \\frac{L}{T(V_2 - V_1)}",
+      "explain": "Phase change ma T constant huda dS = L/T ra dV = V2 - V1 rakhda Clapeyron equation aaucha."
+    },
+    {
+      "step": 5,
+      "title": "Gibbs Free Energy and Phase Equilibrium",
+      "latex": "\\Delta G = \\Delta H - T\\Delta S, \\qquad G_1 = G_2 \\; (\\text{at phase equilibrium})",
+      "explain": "Constant T ra P ma phase transition ko equilibrium ma dubai phase ko molar Gibbs free energy barabar huncha."
+    }
+  ],
+  "finalFormula": "\\frac{dP}{dT} = \\frac{L}{T(V_2 - V_1)}, \\qquad dG = -S\\,dT + V\\,dP",
+  "keyPoints": [
+    "Low frequency in SH 402 past papers.",
+    "For ice melting into water, V₂ < V₁, so dP/dT < 0 — increasing pressure lowers the melting point of ice.",
+    "For boiling (liquid → vapor), V₂ > V₁, so dP/dT > 0 — increasing pressure raises the boiling point.",
+    "At constant T and P, a process is spontaneous if ΔG < 0 and in equilibrium if ΔG = 0."
+  ],
+  "commonMistakes": [
+    "Mixing up signs in Maxwell's relations — remember dU = TdS - PdV and dG = -SdT + VdP."
+  ],
+  "relatedQuestions": [
+    "Derive Clapeyron's latent heat equation using Maxwell's thermodynamic relations. (Low frequency — syllabus 3.3.2, 3.3.5)"
+  ],
+  "numericalTemplates": []
+}
