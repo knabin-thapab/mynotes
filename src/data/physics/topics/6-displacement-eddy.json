@@ -1,0 +1,66 @@
+{
+  "id": "em-displacement-eddy",
+  "unit": 6,
+  "unitTitle": "Electromagnetism",
+  "title": "Displacement Current, Modified Ampere's Law & Eddy Currents",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 8 times in 2067–2083 papers",
+  "definition": "Displacement current I_d = ε0 (dΦ_E/dt) is the effective current associated with a time-varying electric flux between capacitor plates or in space, introduced by Maxwell to make Ampere's circuital law consistent with charge conservation. Eddy currents are closed loops of induced current circulating within bulk conductors exposed to a changing magnetic flux.",
+  "diagramSpec": "Draw a charging parallel-plate capacitor with conduction current I_c entering the left plate. Show two surfaces sharing the same Amperian circular loop C around the wire: flat surface S1 pierced by conduction current I_c, and bulging cup-shaped surface S2 passing between the plates pierced only by changing electric flux Φ_E (no conduction current).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Inconsistency of original Ampere's law for a charging capacitor",
+      "latex": "\\oint_C \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_c \\; (\\text{for } S_1), \\qquad \\oint_C \\vec{B}\\cdot d\\vec{l} = 0 \\; (\\text{for } S_2)",
+      "explain": "Same loop C ma surface S1 (wire katne) ra S2 (plates bich bata jane) ko lagi different answers aaunu inconsistency ho."
+    },
+    {
+      "step": 2,
+      "title": "Electric flux between parallel plates and definition of I_d",
+      "latex": "\\Phi_E = E A = \\left(\\frac{q}{\\varepsilon_0 A}\\right) A = \\frac{q}{\\varepsilon_0} \\implies \\frac{d\\Phi_E}{dt} = \\frac{1}{\\varepsilon_0}\\frac{dq}{dt} = \\frac{I_c}{\\varepsilon_0}",
+      "explain": "Plates bich charge q badhda electric flux Φ_E = q/ε0 rate le badhcha."
+    },
+    {
+      "step": 3,
+      "title": "Displacement current equals conduction current",
+      "latex": "I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = \\varepsilon_0 A \\frac{dE}{dt} = I_c, \\qquad J_d = \\varepsilon_0 \\frac{dE}{dt}",
+      "explain": "Displacement current I_d = ε0(dΦ_E/dt) exactly conduction current I_c barabar huncha, jasle current continuity maintain garcha."
+    },
+    {
+      "step": 4,
+      "title": "Ampere-Maxwell Modified Circuital Law",
+      "latex": "\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + I_d\\right) = \\mu_0\\left(I_c + \\varepsilon_0 \\frac{d\\Phi_E}{dt}\\right)",
+      "explain": "Modified Ampere's law ma I_c + I_d rakhda dubai surface S1 ra S2 bata identical result aaucha."
+    }
+  ],
+  "finalFormula": "I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt} = \\varepsilon_0 A\\frac{dE}{dt}, \\qquad \\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)",
+  "keyPoints": [
+    "Displacement current does not involve actual flow of charges; it arises from a time-varying electric field and produces a magnetic field just like conduction current.",
+    "Eddy currents oppose the change in flux (Lenz's law) and cause Joule heating (I²R) in solid cores; minimized in transformers by laminating cores.",
+    "Applications of Eddy Currents (syllabus 6.2.2): Induction cooker (eddy currents heat ferromagnetic vessel), Metal detector (eddy currents in hidden metal alter coil impedance), Eddy-current braking (smooth magnetic braking in trains/meters), Electric guitar pickups / electromagnetic damping."
+  ],
+  "commonMistakes": [
+    "Forgetting to include ε₀ when calculating displacement current density J_d = ε₀ (dE/dt).",
+    "When finding B at radius r inside a circular capacitor, using total I_d instead of enclosed I_d(r/R)²."
+  ],
+  "relatedQuestions": [
+    "Write and explain Ampere's law in magnetism. How Maxwell modified it? Based on this modified equation, explain the term displacement current. Prove displacement current is equal to conduction current. (2070 Chaitra, 2076 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Calculate the displacement current between the capacitor plates of area 1.5 × 10⁻² m² and rate of electric field change is 1.5 × 10¹² V/(m·s). Also, calculate displacement current density. (2081 Baishakh)",
+      "given": {
+        "A": "1.5e-2 m^2",
+        "dE/dt": "1.5e12 V/(m s)",
+        "eps0": "8.854e-12 F/m"
+      },
+      "formula": "J_d = \\varepsilon_0 \\frac{dE}{dt}, \\qquad I_d = J_d A = \\varepsilon_0 A \\frac{dE}{dt}",
+      "solution": [
+        "Displacement current density: J_d = 8.854 × 10⁻¹² × 1.5 × 10¹² = 13.28 A/m².",
+        "Displacement current: I_d = J_d × A = 13.28 × 1.5 × 10⁻² = 0.1992 A ≈ 0.20 A."
+      ],
+      "answer": "I_d = 0.199 A, J_d = 13.28 A/m²"
+    }
+  ]
+}

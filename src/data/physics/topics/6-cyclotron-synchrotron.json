@@ -1,0 +1,85 @@
+{
+  "id": "em-cyclotron-synchrotron",
+  "unit": 6,
+  "unitTitle": "Electromagnetism",
+  "title": "Cyclotron & Synchrotron Particle Accelerators",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 14 times in 2067–2083 papers",
+  "definition": "A cyclotron is a cyclic particle accelerator that accelerates heavy positively charged ions (protons, deuterons, α-particles) to high energies using a perpendicular uniform magnetic field (for circular bending) and an alternating electric field across two hollow D-shaped electrodes (dees).",
+  "diagramSpec": "Draw top-view and side-view of a cyclotron: two hollow semicircular metallic 'dees' D1 and D2 separated by a small gap, connected to a high-frequency AC oscillator. Show a uniform perpendicular magnetic field B (dots/crosses) over the dees, an ion source S at the center, a spiral trajectory of increasing radius inside the dees (accelerated each time it crosses the gap), and an exit deflector plate at outer radius R.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Centripetal magnetic force & orbital radius",
+      "latex": "q v B = \\frac{m v^2}{r} \\implies r = \\frac{m v}{q B}",
+      "explain": "Dee bhitra electric field zero huncha; magnetic force qvB le circular path ma ghumauncha, ra radius r ∝ v badhdai jancha."
+    },
+    {
+      "step": 2,
+      "title": "Time in a dee (semicircle) is independent of speed and radius",
+      "latex": "t_{\\text{semi}} = \\frac{\\pi r}{v} = \\frac{\\pi (mv / qB)}{v} = \\frac{\\pi m}{q B}",
+      "explain": "Fast ion le thulo radius r cover garcha tara speed v pani dherai bhayekole v ra r cancel huncha; t_semi constant huncha!"
+    },
+    {
+      "step": 3,
+      "title": "Cyclotron resonance frequency",
+      "latex": "T = 2 t_{\\text{semi}} = \\frac{2\\pi m}{q B} \\implies f_c = \\frac{1}{T} = \\frac{q B}{2\\pi m}",
+      "explain": "Resonance ko lagi AC oscillator frequency f_osc = f_c = qB/(2πm) rakhincha, jasma har half-cycle ma ion accelerate huncha."
+    },
+    {
+      "step": 4,
+      "title": "Maximum kinetic energy at exit radius R (independent of dee voltage)",
+      "latex": "v_{\\max} = \\frac{q B R}{m} \\implies K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = \\frac{q^2 B^2 R^2}{2 m}",
+      "explain": "Exit radius R ma velocity ra kinetic energy matra q, B, R, m ma depend garcha; oscillating electric field V0 le number of turns matra decide garcha, final energy hoina."
+    }
+  ],
+  "finalFormula": "f_c = \\frac{q B}{2\\pi m}, \\qquad K_{\\max} = \\frac{q^2 B^2 R^2}{2 m}",
+  "keyPoints": [
+    "Time spent inside each dee (πm/qB) is completely independent of the particle's speed and radius.",
+    "Final kinetic energy K_max = q²B²R²/(2m) is independent of the oscillating electric field voltage (a smaller voltage simply requires more revolutions to reach radius R).",
+    "Limitation of Cyclotron: Cannot accelerate electrons (tiny mass → relativistic mass m = m₀/√(1 - v²/c²) increases rapidly, throwing f_c out of resonance) or neutral particles (neutrons).",
+    "Synchrotron overcomes this limitation by synchronously varying both the magnetic field B and the RF frequency f as particle energy/relativistic mass increases, keeping orbit radius R fixed."
+  ],
+  "commonMistakes": [
+    "Using proton mass (1.67 × 10⁻²⁷ kg) for a deuteron — a deuteron has 1 proton + 1 neutron, so m_d ≈ 3.32 × 10⁻²⁷ kg (or 3.34 × 10⁻²⁷ kg) and q = +e.",
+    "Forgetting to divide K_max (in Joules) by 1.6 × 10⁻¹⁹ when the question asks for kinetic energy in eV or MeV."
+  ],
+  "relatedQuestions": [
+    "Describe the working mechanism of cyclotron. Find the expression for maximum energy of a rotating particle in a cyclotron. Write its limitation. How can you overcome its limitation? (2083 Baishakh, 2081 Baishakh, 2074 Chaitra)",
+    "Define the cyclotron and cyclotron frequency. Show that energy of a charged particle in a cyclotron is independent to the oscillating electric field. (2082 Shrawan, 2075 Chaitra)",
+    "Describe the principle and working of Cyclotron. Show that the time taken by the ion in a Dee to travel a semicircle is exactly same whatever be its radius and velocity. (2069 Chaitra, 2068 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Deuterons in a cyclotron describe a circle of radius 0.3 m just before emerging from dees. The frequency of the applied emf is 10 MHz. Find the flux density of the magnetic field and the velocity of deuterons emerging out of the cyclotron. (Mass of deuteron 3.32 × 10⁻²⁷ kg and charge 1.6 × 10⁻¹⁹ C). (2082 Baishakh, 2078 Kartik, 2074 Ashwin)",
+      "given": {
+        "R": "0.3 m",
+        "f": "10 MHz = 1e7 Hz",
+        "m": "3.32e-27 kg",
+        "q": "1.6e-19 C"
+      },
+      "formula": "f = \\frac{q B}{2\\pi m} \\implies B = \\frac{2\\pi m f}{q}, \\qquad v = \\frac{q B R}{m} = 2\\pi f R",
+      "solution": [
+        "Magnetic flux density: B = (2π × 3.32 × 10⁻²⁷ × 10⁷) / (1.6 × 10⁻¹⁹) = 2.086 × 10⁻¹⁹ / (1.6 × 10⁻¹⁹) = 1.304 T.",
+        "Emerging velocity: v = 2π f R = 2π × 10⁷ × 0.3 = 1.885 × 10⁷ m/s."
+      ],
+      "answer": "B = 1.30 T, v = 1.885 × 10⁷ m/s"
+    },
+    {
+      "problem": "A physicist designed a cyclotron to accelerate protons to 1/10th the speed of light. The magnet used will produce a field of 1.4 T. Calculate (i) the radius of the cyclotron (ii) the corresponding oscillator frequency. (m_p = 1.67 × 10⁻²⁷ kg). (2081 Bhadra)",
+      "given": {
+        "v": "0.1 c = 3e7 m/s",
+        "B": "1.4 T",
+        "m_p": "1.67e-27 kg",
+        "q": "1.6e-19 C"
+      },
+      "formula": "R = \\frac{m_p v}{q B}, \\qquad f = \\frac{q B}{2\\pi m_p}",
+      "solution": [
+        "(i) Radius of cyclotron: R = (1.67 × 10⁻²⁷ × 3 × 10⁷) / (1.6 × 10⁻¹⁹ × 1.4) = 5.01 × 10⁻²⁰ / (2.24 × 10⁻¹⁹) = 0.2237 m = 22.4 cm.",
+        "(ii) Oscillator frequency: f = (1.6 × 10⁻¹⁹ × 1.4) / (2π × 1.67 × 10⁻²⁷) = 2.24 × 10⁻¹⁹ / (1.0493 × 10⁻²⁶) = 2.135 × 10⁷ Hz = 21.35 MHz."
+      ],
+      "answer": "(i) R = 0.224 m (22.4 cm), (ii) f = 21.35 MHz"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "em-inductance-lr",
+  "unit": 6,
+  "unitTitle": "Electromagnetism",
+  "title": "Faraday/Lenz Laws, Self-Inductance (Solenoid & Toroid), LR Circuit & Magnetic Energy",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "Self-induction is the property of a coil by which a changing current induces an opposing back emf (ε = -L dI/dt) in the same coil. In an LR circuit, current grows and decays exponentially with inductive time constant τ_L = L/R, storing energy U = ½LI² in the magnetic field with energy density u_B = B²/(2μ0).",
+  "diagramSpec": "Draw three figures: (1) Long solenoid of length l, cross-sectional area A, and N turns (n = N/l) with rectangular Amperian loop straddling the windings; and a toroid of N turns and mean radius R (or inner radius a, outer b, height h). (2) LR series circuit with battery ε, switch S (a for growth, b for decay), resistor R, and inductor L. (3) Current I(t) vs time t curves for growth I0(1 - e^(-t/τ)) and decay I0 e^(-t/τ) marking τ = L/R.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Faraday's law, Lenz's law & induced electric field",
+      "latex": "\\varepsilon = -\\frac{d\\Phi_B}{dt} \\implies \\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d}{dt}\\int \\vec{B}\\cdot d\\vec{A}",
+      "explain": "Changing magnetic flux le non-conservative induced electric field E create garcha, jasle flux change lai oppose garcha (Lenz's law)."
+    },
+    {
+      "step": 2,
+      "title": "Self-inductance of a long solenoid",
+      "latex": "B = \\mu_0 n I, \\quad \\Phi_{\\text{total}} = N B A = (n l)(\\mu_0 n I)A = \\mu_0 n^2 A l I \\implies L = \\frac{\\Phi_{\\text{total}}}{I} = \\mu_0 n^2 A l = \\frac{\\mu_0 N^2 A}{l}",
+      "explain": "Solenoid ko L = μ0 n² A l matra permeability μ0 ra geometry (n, A, l) ma depend garcha, current I ma hoina."
+    },
+    {
+      "step": 3,
+      "title": "Self-inductance of a toroid",
+      "latex": "B = \\frac{\\mu_0 N I}{2\\pi R} \\implies \\Phi_{\\text{total}} = N B A = \\frac{\\mu_0 N^2 A}{2\\pi R} I \\implies L = \\frac{\\mu_0 N^2 A}{2\\pi R} \\;\\;\\left(\\text{exact rect.: } \\frac{\\mu_0 N^2 h}{2\\pi}\\ln\\frac{b}{a}\\right)",
+      "explain": "Mean radius R ra cross-section A bhayeko toroid ma L = μ0 N² A / (2πR) huncha; rectangular cross-section ma ∫dr/r le ln(b/a) dincha."
+    },
+    {
+      "step": 4,
+      "title": "Growth of current in LR series circuit",
+      "latex": "\\varepsilon - L\\frac{dI}{dt} = I R \\implies \\int_0^I \\frac{dI'}{\\varepsilon/R - I'} = \\int_0^t \\frac{R}{L}\\,dt' \\implies I(t) = I_0\\left(1 - e^{-t/\\tau_L}\\right), \\quad I_0 = \\frac{\\varepsilon}{R}, \\; \\tau_L = \\frac{L}{R}",
+      "explain": "t = τ_L = L/R ma current steady value I0 ko 63.2% ma pugcha; initial rate (t=0) ma dI/dt = ε/L huncha."
+    },
+    {
+      "step": 5,
+      "title": "Decay of current in LR circuit",
+      "latex": "L\\frac{dI}{dt} + I R = 0 \\implies I(t) = I_0 e^{-t/\\tau_L}, \\qquad \\frac{dI}{dt} = -\\frac{I_0}{\\tau_L}e^{-t/\\tau_L}",
+      "explain": "Battery hatauda current exponentially decay huncha ra t = τ_L ma 36.8% (1/e) ma jharcha."
+    },
+    {
+      "step": 6,
+      "title": "Energy stored in an inductor & magnetic energy density",
+      "latex": "U_B = \\int_0^I L I'\\,dI' = \\frac{1}{2}L I^2, \\qquad u_B = \\frac{U_B}{A l} = \\frac{\\frac{1}{2}(\\mu_0 n^2 A l)(B/\\mu_0 n)^2}{A l} = \\frac{B^2}{2\\mu_0}",
+      "explain": "Solenoid ko volume Al le divide garda magnetic energy density u_B = B²/(2μ0) (∝ B²) aaucha, electric energy density u_E = ½ε0 E² (∝ E²) jastai."
+    }
+  ],
+  "finalFormula": "L_{\\text{sol}} = \\mu_0 n^2 A l, \\qquad L_{\\text{tor}} = \\frac{\\mu_0 N^2 A}{2\\pi R}, \\qquad I(t) = I_0\\left(1 - e^{-Rt/L}\\right), \\qquad u_B = \\frac{B^2}{2\\mu_0}",
+  "keyPoints": [
+    "Self-inductance L depends solely on the permeability of the core medium and the geometry of the coil (turns, area, length), never on the current.",
+    "At t = 0 when battery is connected to LR circuit, I = 0 so V_L = ε and initial rate of current rise is (dI/dt)₀ = ε / L.",
+    "For induced electric field inside a long solenoid (r < R) vs outside (r > R): E(2πr) = πr²(dB/dt) for r < R, and πR²(dB/dt) for r > R.",
+    "Both electric and magnetic energy densities are proportional to the square of their respective field strengths: u_E = ½ε₀E² and u_B = B²/(2μ₀)."
+  ],
+  "commonMistakes": [
+    "Writing τ = L R instead of τ = L / R for inductive time constant.",
+    "Using r instead of R (solenoid radius) when computing induced E outside a solenoid (r > R) — the magnetic flux only exists inside r ≤ R!"
+  ],
+  "relatedQuestions": [
+    "Derive expression for inductance of a solenoid and show that the inductance depends on the geometry of the solenoid. (2083 Baishakh, 2080 Baishakh, 2075 Ashwin)",
+    "Find an expression of the self inductance of a toroid having N number of turns, radius r and carrying current i. (2078 Kartik, 2076 Chaitra, 2074 Chaitra)",
+    "Derive an expression for the growth and decay of current in LR circuit. Explain the meaning of inductive time constant. (2078 Bhadra, 2070 Chaitra)",
+    "Determine the energy stored in an inductor. Also, determine the energy density in magnetic field. Compare this result with electric energy density. (2074 Chaitra, 2072 Chaitra, 2069 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A series circuit has 25 Ω resistance and 0.1 H inductance. What will be initial rate of increase of current if the circuit contains a 12 V steady source? What time is required for the current to attain a value of 100 mA? (2082 Shrawan, 2076 Ashwin)",
+      "given": {
+        "R": "25 ohm",
+        "L": "0.1 H",
+        "V": "12 V",
+        "I": "100 mA = 0.1 A"
+      },
+      "formula": "\\left(\\frac{dI}{dt}\\right)_0 = \\frac{V}{L}, \\qquad I(t) = \\frac{V}{R}\\left(1 - e^{-Rt/L}\\right)",
+      "solution": [
+        "Initial rate of increase of current (at t = 0, I = 0): (dI/dt)₀ = V / L = 12 / 0.1 = 120 A/s.",
+        "Steady-state current: I₀ = V / R = 12 / 25 = 0.48 A.",
+        "0.1 = 0.48 (1 - e^(-25t/0.1)) ⇒ e^(-250t) = 1 - 0.1/0.48 = 0.79167.",
+        "t = -ln(0.79167) / 250 = 0.2336 / 250 = 9.345 × 10⁻⁴ s = 0.934 ms."
+      ],
+      "answer": "Initial rate = 120 A/s; Time = 0.934 ms"
+    },
+    {
+      "problem": "A solenoid having an inductance of 6.3 μH is connected in series with a 1.2 kΩ resistor. If a 14 V battery is connected across the pair, how long will it take for the current through the resistor to reach 90% of its final value? (2081 Bhadra)",
+      "given": {
+        "L": "6.3 μH = 6.3e-6 H",
+        "R": "1.2 kΩ = 1200 ohm",
+        "I/I0": "0.90"
+      },
+      "formula": "I = I_0\\left(1 - e^{-Rt/L}\\right) \\implies t = -\\frac{L}{R}\\ln\\left(1 - \\frac{I}{I_0}\\right)",
+      "solution": [
+        "Time constant: τ = L / R = 6.3 × 10⁻⁶ / 1200 = 5.25 × 10⁻⁹ s.",
+        "For I = 0.90 I₀: e^(-t/τ) = 0.10 ⇒ t = τ ln(10) = 5.25 × 10⁻⁹ × 2.3026 = 1.209 × 10⁻⁸ s = 12.1 ns."
+      ],
+      "answer": "1.21 × 10⁻⁸ s (12.1 ns)"
+    }
+  ]
+}

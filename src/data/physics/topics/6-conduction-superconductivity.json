@@ -1,0 +1,106 @@
+{
+  "id": "em-conduction-superconductivity",
+  "unit": 6,
+  "unitTitle": "Electromagnetism",
+  "title": "Microscopic View of Conduction & Superconductivity",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 18 times in 2067–2083 papers",
+  "definition": "In the Drude/free-electron model of metallic conduction, free electrons drift opposite to an applied electric field E with average drift speed v_d, yielding Ohm's law J = σE with resistivity ρ = m/(n e² τ) independent of E. Superconductivity is the phenomenon where a material's electrical resistance drops abruptly to zero below a critical temperature T_c and expels magnetic flux (Meissner effect).",
+  "diagramSpec": "Draw two diagrams: (1) Metal conductor of cross-section A with electric field E to the right and electrons drifting left with velocity v_d, undergoing random thermal collisions with mean free time τ and mean free path λ. (2) Resistance R_θ vs temperature T plot comparing normal metal (linear rise down to residual resistance) vs superconductor (drops sharply to 0 at T_c), plus Type I vs Type II magnetization/B-field curves.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Current density J in terms of drift velocity v_d",
+      "latex": "I = n e A v_d \\implies \\vec{J} = n e \\vec{v}_d",
+      "explain": "Number density n, electron charge e ra drift speed v_d bhaye current density J = nev_d huncha."
+    },
+    {
+      "step": 2,
+      "title": "Drift velocity from mean free time (relaxation time) τ",
+      "latex": "\\vec{a} = -\\frac{e\\vec{E}}{m} \\implies \\vec{v}_d = \\vec{a}\\tau = -\\frac{e\\tau}{m}\\vec{E}",
+      "explain": "Thermal velocity random bhayekole average zero huncha; field E le τ time ma drift velocity v_d = (eE/m)τ dincha."
+    },
+    {
+      "step": 3,
+      "title": "Microscopic Ohm's law J = σE and resistivity ρ",
+      "latex": "J = n e \\left(\\frac{e\\tau}{m}E\\right) = \\left(\\frac{n e^2 \\tau}{m}\\right)E = \\sigma E \\implies \\rho = \\frac{1}{\\sigma} = \\frac{m}{n e^2 \\tau}",
+      "explain": "Conductivity σ = ne²τ/m ra resistivity ρ = m/(ne²τ) ma E chaina, tesaile ρ applied field ma depend gardaina."
+    },
+    {
+      "step": 4,
+      "title": "Why resistivity ρ increases with temperature T",
+      "latex": "\\tau = \\frac{\\lambda}{v_{\\text{eff}}}, \\qquad T \\uparrow \\implies \\text{lattice vibrations } \\uparrow \\implies \\tau \\downarrow \\implies \\rho = \\frac{m}{n e^2 \\tau} \\uparrow",
+      "explain": "Temperature badhda lattice ions ko thermal vibration badhcha, collision chhito huncha (τ ghatincha), tesaile resistivity ρ badhcha."
+    },
+    {
+      "step": 5,
+      "title": "Superconductivity: Critical magnetic field H_c(T)",
+      "latex": "H_c(T) = H_0\\left[1 - \\left(\\frac{T}{T_c}\\right)^2\\right]",
+      "explain": "T < T_c ma pani H > H_c(T) external magnetic field lagayema superconductivity destroy bhayera normal state ma farkincha."
+    }
+  ],
+  "finalFormula": "\\vec{J} = \\sigma\\vec{E}, \\qquad \\rho = \\frac{m}{n e^2 \\tau}, \\qquad H_c(T) = H_0\\left[1 - \\left(\\frac{T}{T_c}\\right)^2\\right]",
+  "keyPoints": [
+    "Superconductor vs Perfect Conductor: Both have zero resistance (R = 0), but a superconductor actively expels magnetic flux when cooled below T_c in a magnetic field (Meissner effect, B = 0 inside — perfect diamagnetism), whereas a perfect conductor merely traps existing flux.",
+    "Type I superconductors (e.g., Pb, Hg, Sn) show complete Meissner effect up to a single H_c; Type II superconductors (e.g., NbTi, YBCO) have two critical fields H_c1 and H_c2 (mixed/vortex state between them, used in MRI/high-field magnets).",
+    "For intrinsic semiconductors: σ = n_i e (μ_e + μ_h) and ρ = 1/σ.",
+    "Mean free path λ = v_eff × τ (where v_eff is Fermi/effective electron speed)."
+  ],
+  "commonMistakes": [
+    "Forgetting to convert atomic mass M from g/mol to kg/mol (e.g. 63.5 g/mol = 0.0635 kg/mol) and density from g/cm³ to kg/m³ (multiply by 1000) when finding n = ρ_m N_A / M.",
+    "Using T in °C instead of Kelvin in H_c(T) = H₀[1 - (T/T_c)²]."
+  ],
+  "relatedQuestions": [
+    "Discuss microscopic view of conduction. Show that resistivity and conductivity are independent of applied field and depends on nature of material. (2083 Baishakh, 2078 Kartik, 2073 Shrawan, 2069 Chaitra)",
+    "Explain superconductivity and its types with examples. Write the difference(s) between superconductor and perfect conductor. (2075 Ashwin, 2074 Ashwin, 2069 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Calculate the mean free time and mean free path between the collisions for the free electrons in copper with number density of the electron 8.5 × 10²⁸ m⁻³ and resistivity 1.7 × 10⁻⁸ Ω·m. (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg and effective speed of the electron = 1.6 × 10⁶ m/s). (2082 Shrawan, 2079 Bhadra, 2076 Ashwin, 2075 Chaitra)",
+      "given": {
+        "n": "8.5e28 m^-3",
+        "rho": "1.7e-8 ohm m",
+        "v_eff": "1.6e6 m/s",
+        "e": "1.6e-19 C",
+        "m_e": "9.1e-31 kg"
+      },
+      "formula": "\\tau = \\frac{m_e}{n e^2 \\rho}, \\qquad \\lambda = v_{\\text{eff}} \\tau",
+      "solution": [
+        "Mean free time: τ = (9.1 × 10⁻³¹) / (8.5 × 10²⁸ × (1.6 × 10⁻¹⁹)² × 1.7 × 10⁻⁸) = 9.1 × 10⁻³¹ / (3.6992 × 10⁻¹⁷) = 2.460 × 10⁻¹⁴ s.",
+        "Mean free path: λ = v_eff × τ = 1.6 × 10⁶ × 2.460 × 10⁻¹⁴ = 3.936 × 10⁻⁸ m = 39.4 nm."
+      ],
+      "answer": "τ = 2.46 × 10⁻¹⁴ s, λ = 3.94 × 10⁻⁸ m"
+    },
+    {
+      "problem": "A typical copper wire of household wiring has a cross-sectional area 3.31 × 10⁻⁶ m² and carries a current of 5 A. What is the drift speed of the electrons? Given, density of copper 8.95 g/cm³, Avogadro's number 6.02 × 10²³ mol⁻¹, molar mass of copper 63.5 gm. (2082 Baishakh, 2081 Bhadra, 2080 Baishakh)",
+      "given": {
+        "A": "3.31e-6 m^2",
+        "I": "5 A",
+        "density": "8.95 g/cm^3 = 8950 kg/m^3",
+        "M": "63.5 g/mol = 0.0635 kg/mol",
+        "NA": "6.02e23 mol^-1"
+      },
+      "formula": "n = \\frac{\\rho_m N_A}{M}, \\qquad v_d = \\frac{I}{n e A}",
+      "solution": [
+        "Electron number density (1 free electron per Cu atom): n = (8950 × 6.02 × 10²³) / 0.0635 = 8.485 × 10²⁸ m⁻³.",
+        "Drift speed: v_d = 5 / (8.485 × 10²⁸ × 1.6 × 10⁻¹⁹ × 3.31 × 10⁻⁶) = 5 / 44936.5 = 1.113 × 10⁻⁴ m/s = 0.111 mm/s."
+      ],
+      "answer": "1.11 × 10⁻⁴ m/s (0.111 mm/s)"
+    },
+    {
+      "problem": "The superconducting state of a lead specimen has critical temperature 6.2 K at zero magnetic field and the critical field is 0.064 × 10⁶ A/m at 0 K. Estimate the critical field at 5 K. What is the meaning of estimated value? (2080 Bhadra)",
+      "given": {
+        "Tc": "6.2 K",
+        "H0": "0.064e6 A/m",
+        "T": "5 K"
+      },
+      "formula": "H_c(T) = H_0\\left[1 - \\left(\\frac{T}{T_c}\\right)^2\\right]",
+      "solution": [
+        "H_c(5 K) = 0.064 × 10⁶ × [1 - (5 / 6.2)²] = 64000 × (1 - 0.65036) = 64000 × 0.34964 = 22376.7 A/m ≈ 2.24 × 10⁴ A/m.",
+        "Meaning: At 5 K, any applied magnetic field exceeding 2.24 × 10⁴ A/m will destroy the superconducting state of lead and revert it to a normal conductor."
+      ],
+      "answer": "2.24 × 10⁴ A/m (maximum magnetic field lead can withstand at 5 K without losing superconductivity)"
+    }
+  ]
+}

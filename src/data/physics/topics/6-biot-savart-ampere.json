@@ -1,0 +1,89 @@
+{
+  "id": "em-biot-savart-ampere",
+  "unit": 6,
+  "unitTitle": "Electromagnetism",
+  "title": "Biot-Savart Law, Ampere's Law & Magnetic Field of Coil and Wire",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 24 times in 2067–2083 papers",
+  "definition": "Biot-Savart law gives the differential magnetic field dB produced by a current element I dl at position r. Ampere's circuital law states that the line integral of B around any closed Amperian loop equals μ0 times the net steady current I_enc enclosed by the loop: ∮ B · dl = μ0 I_enc.",
+  "diagramSpec": "Draw two figures: (1) Circular coil of radius R with N turns carrying current I in the yz-plane, and axial point P at distance x from center O. Show opposite elements dl at top and bottom at distance r = √(R² + x²), with dB vectors perpendicular to r; vertical dB cosθ components cancel and axial dB sinθ components add. (2) Cross-section of a long straight cylindrical wire of radius R carrying uniform current I, showing Amperian circular loops for r < R (inside) and r > R (outside), plus a B vs r graph rising linearly from 0 to μ0I/(2πR) at r = R and decaying as 1/r for r > R.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Biot-Savart Law & elemental field due to circular loop",
+      "latex": "d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,(d\\vec{l} \\times \\hat{r})}{r^2} \\implies dB = \\frac{\\mu_0 I\\,dl}{4\\pi(R^2 + x^2)}",
+      "explain": "Circular loop ko element dl ra position vector r bich angle 90° bhayekole sin90° = 1 huncha."
+    },
+    {
+      "step": 2,
+      "title": "Integrate axial component dB sinθ around the N-turn coil",
+      "latex": "B = \\int dB\\sin\\theta = \\frac{\\mu_0 N I}{4\\pi(R^2 + x^2)}\\frac{R}{\\sqrt{R^2 + x^2}}(2\\pi R) = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}",
+      "explain": "sinθ = R/√(R²+x²) constant bhayekole bahira aaucha ra ∫dl = 2πR (for N turns, multiply by N)."
+    },
+    {
+      "step": 3,
+      "title": "Magnetic dipole behavior at large distance (x >> R)",
+      "latex": "B(x) \\xrightarrow{x \\gg R} \\frac{\\mu_0 N I R^2}{2 x^3} = \\frac{\\mu_0}{4\\pi}\\frac{2 (N I A)}{x^3} = \\frac{\\mu_0}{4\\pi}\\frac{2 m}{x^3}",
+      "explain": "A = πR² ra magnetic dipole moment m = NIA rakhda yo electric dipole axial field jastai ∝ 1/x³ aaucha."
+    },
+    {
+      "step": 4,
+      "title": "Ampere's law: Magnetic field outside a long straight wire (r > R)",
+      "latex": "\\oint \\vec{B}\\cdot d\\vec{l} = B(2\\pi r) = \\mu_0 I \\implies B_{\\text{out}} = \\frac{\\mu_0 I}{2\\pi r}",
+      "explain": "Wire bahira r > R ma purai current I enclosed huncha, so B ∝ 1/r."
+    },
+    {
+      "step": 5,
+      "title": "Ampere's law: Magnetic field inside a long straight wire (r < R)",
+      "latex": "I_{\\text{enc}} = I\\left(\\frac{\\pi r^2}{\\pi R^2}\\right) = I\\frac{r^2}{R^2} \\implies B(2\\pi r) = \\mu_0 I\\frac{r^2}{R^2} \\implies B_{\\text{in}} = \\frac{\\mu_0 I r}{2\\pi R^2}",
+      "explain": "Uniform current distribution huda bhitra enclosed current r²/R² le scale huncha, so B_in ∝ r linear huncha ra surface r = R ma maximum huncha."
+    }
+  ],
+  "finalFormula": "B_{\\text{axis}} = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}, \\qquad B_{\\text{center}} = \\frac{\\mu_0 N I}{2R}, \\qquad B_{\\text{wire, in}} = \\frac{\\mu_0 I r}{2\\pi R^2}, \\qquad B_{\\text{wire, out}} = \\frac{\\mu_0 I}{2\\pi r}",
+  "keyPoints": [
+    "Biot-Savart vs Ampere's Law: Biot-Savart is universal (works for any current shape, finite segments, or asymmetric coils) using vector cross product + integration; Ampere's law is simpler and faster but only useful for highly symmetric infinite geometries (long wire, solenoid, toroid, sheet).",
+    "At the center of a circular coil (x = 0): B_center = μ₀ N I / (2R).",
+    "In a long straight wire of radius R, B is 0 at the axis (r = 0), increases linearly inside (B ∝ r), reaches maximum μ₀I/(2πR) at the surface (r = R), and falls as 1/r outside."
+  ],
+  "commonMistakes": [
+    "Forgetting to convert diameter to radius (e.g., diameter 100 cm → R = 0.50 m).",
+    "Omitting N (number of turns) in B_center or B_axis."
+  ],
+  "relatedQuestions": [
+    "Compare Biot-Savart law with Ampere's law to calculate magnetic field due to current carrying conductor. Calculate the magnetic flux density at an axial distance 'x' from the centre of the coil of radius 'R' carrying a current 'i'. (2082 Shrawan, 2079 Bhadra, 2078 Bhadra)",
+    "State Ampere's law. Use it to determine the magnetic field at a point (i) inside and (ii) outside due to current I through a straight wire. Also plot B versus r graph. (2083 Baishakh, 2081 Baishakh, 2080 Bhadra, 2076 Chaitra)",
+    "Derive the expression of magnetic flux density at a point on the axis of a circular coil carrying current with N number of turns. Explain how the coil behaves for large distance. (2078 Kartik, 2074 Ashwin, 2070 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "What is magnetic flux density at the center of a circular coil of radius 2 cm and with 20 turns carrying current of 2 A? (2082 Baishakh)",
+      "given": {
+        "R": "2 cm = 0.02 m",
+        "N": "20",
+        "I": "2 A",
+        "mu0": "4pi e-7 T m/A"
+      },
+      "formula": "B = \\frac{\\mu_0 N I}{2 R}",
+      "solution": [
+        "B = (4π × 10⁻⁷ × 20 × 2) / (2 × 0.02) = (1.6π × 10⁻⁵) / 0.04 = 4π × 10⁻⁴ = 1.257 × 10⁻³ T."
+      ],
+      "answer": "1.26 × 10⁻³ T (1.26 mT)"
+    },
+    {
+      "problem": "A long coil consisting of 100 turns with diameter 100 cm carries a current of 5 A. Find the magnetic field at a point along the axis 100 cm from the center. (2080 Baishakh)",
+      "given": {
+        "N": "100",
+        "R": "100 cm / 2 = 0.50 m",
+        "I": "5 A",
+        "x": "100 cm = 1.00 m"
+      },
+      "formula": "B = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}",
+      "solution": [
+        "R² + x² = 0.5² + 1.0² = 1.25 m² ⇒ (1.25)^(3/2) = 1.3975 m³.",
+        "B = (4π × 10⁻⁷ × 100 × 5 × 0.25) / (2 × 1.3975) = (1.5708 × 10⁻⁴) / 2.7951 = 5.620 × 10⁻⁵ T."
+      ],
+      "answer": "5.62 × 10⁻⁵ T (56.2 μT)"
+    }
+  ]
+}

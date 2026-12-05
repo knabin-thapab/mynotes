@@ -82,7 +82,14 @@
       "title": "Electromagnetism",
       "hours": 6,
       "examWeightage": "10-15 marks",
-      "topics": []
+      "topics": [
+        "em-conduction-superconductivity",
+        "em-hall-effect",
+        "em-biot-savart-ampere",
+        "em-inductance-lr",
+        "em-displacement-eddy",
+        "em-cyclotron-synchrotron"
+      ]
     },
     {
       "unit": 7,

@@ -1,0 +1,100 @@
+{
+  "id": "em-hall-effect",
+  "unit": 6,
+  "unitTitle": "Electromagnetism",
+  "title": "Hall Effect, Hall Coefficient, Hall Resistance & Mobility",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 14 times in 2067–2083 papers",
+  "definition": "When a current-carrying conductor or semiconductor strip is placed in a perpendicular magnetic field B, a transverse electric field (Hall field E_H) and potential difference (Hall voltage V_H) develop across the width of the strip perpendicular to both current and magnetic field. This is the Hall effect.",
+  "diagramSpec": "Draw a rectangular conducting strip of width w (along y) and thickness t (along z) carrying current I along +x. Show magnetic field B along +z (into/out of page). For electrons drifting along -x with velocity v_d, show Lorentz magnetic force F_B = -e(v_d × B) deflecting electrons toward the top/bottom edge, creating a transverse Hall electric field E_H and Hall voltage V_H = E_H w across the width. Also draw a stepped plateau graph of Hall resistance R_xy vs magnetic field B showing classical linear line and quantum Hall plateaus at h/(i e²).",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Equilibrium between electric and magnetic forces on charge carriers",
+      "latex": "q E_H = q v_d B \\implies E_H = v_d B",
+      "explain": "Steady state ma transverse Hall electric force qE_H le magnetic Lorentz force qv_d B lai balance garcha."
+    },
+    {
+      "step": 2,
+      "title": "Express drift velocity v_d in terms of current density J",
+      "latex": "J = n q v_d \\implies v_d = \\frac{J}{n q} \\implies E_H = \\frac{J B}{n q}",
+      "explain": "v_d = J/(nq) rakhda Hall electric field E_H = JB/(nq) aaucha."
+    },
+    {
+      "step": 3,
+      "title": "Hall coefficient R_H for electrons (q = -e)",
+      "latex": "R_H = \\frac{E_H}{J B} = \\frac{1}{n q} = -\\frac{1}{n e}",
+      "explain": "Electron ko lagi q = -e bhayekole Hall coefficient R_H = -1/(ne) negative huncha; hole (p-type) ko lagi positive +1/(pe) huncha."
+    },
+    {
+      "step": 4,
+      "title": "Hall voltage V_H in terms of current I, B, and strip thickness t",
+      "latex": "V_H = E_H w = \\frac{J B w}{n e} = \\frac{(I / wt) B w}{n e} = \\frac{I B}{n e t}",
+      "explain": "Cross-sectional area A = w × t bhayekole width w cancel huncha ra V_H = IB/(net) aaucha."
+    },
+    {
+      "step": 5,
+      "title": "Hall resistance R_Hall and Quantization",
+      "latex": "R_{\\text{Hall}} = \\frac{V_H}{I} = \\frac{B}{n e t} = \\frac{B}{n_{2D} e}, \\qquad R_H(\\text{quantum}) = \\frac{h}{i e^2} \\; (i = 1, 2, 3, \\dots)",
+      "explain": "Classical ma R_Hall ∝ B linear huncha; 2D electron gas ma low T ra high B huda Landau levels le garda R_Hall = h/(ie²) plateaus (quantized) dekhincha."
+    },
+    {
+      "step": 6,
+      "title": "Carrier mobility μ in terms of R_H and conductivity σ",
+      "latex": "\\sigma = n e \\mu \\implies \\mu = \\frac{\\sigma}{n e} = |R_H| \\sigma = \\frac{|R_H|}{\\rho}",
+      "explain": "Hall coefficient |R_H| = 1/(ne) ra conductivity σ = 1/ρ combine garda Hall mobility μ = |R_H|/ρ aaucha."
+    }
+  ],
+  "finalFormula": "R_H = -\\frac{1}{ne}, \\qquad V_H = \\frac{I B}{n e t}, \\qquad R_{\\text{Hall}} = \\frac{V_H}{I} = \\frac{B}{net}, \\qquad \\mu = |R_H|\\sigma = \\frac{|R_H|}{\\rho}",
+  "keyPoints": [
+    "Sign of V_H / R_H determines the sign of majority charge carriers: negative R_H for electrons (n-type / metals), positive R_H for holes (p-type).",
+    "Magnitude of R_H gives the carrier concentration n = 1 / (e |R_H|) = IB / (e t V_H).",
+    "Combining Hall measurement with resistivity ρ gives carrier mobility μ = |R_H| / ρ.",
+    "Quantum Hall Effect: at cryogenic temperatures and strong magnetic fields in 2D systems, Hall resistance is quantized in plateaus R_xy = h/(i e²) (von Klitzing constant R_K = h/e² ≈ 25.81 kΩ)."
+  ],
+  "commonMistakes": [
+    "Using width w instead of thickness t in V_H = IB/(net) — width w cancels out! Thickness t is the dimension parallel to B.",
+    "Confusing Hall coefficient R_H = E_H/(JB) (units m³/C) with Hall resistance R_Hall = V_H/I (units Ω)."
+  ],
+  "relatedQuestions": [
+    "What is Hall effect? Derive the expressions for Hall coefficient and Hall resistance. Also show the variation of Hall resistance with magnetic field. (2082 Baishakh, 2081 Bhadra, 2080 Bhadra, 2071 Shawan)",
+    "What is Hall mobility? Explain how will you determine the carrier charge density and sign of charge carrier from Hall experiment. (2080 Baishakh, 2073 Shrawan)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "A flat silver strip of width 1.5 cm and thickness 1.5 mm carries a current of 150 A. A magnetic field of 2.0 Tesla is applied perpendicular to the flat face of the strip. The emf developed across the width of strip is measured to be 17.9 μV. Estimate the number density of free electrons in the silver. (2081 Baishakh, 2069 Ashad)",
+      "given": {
+        "w": "1.5 cm",
+        "t": "1.5 mm = 1.5e-3 m",
+        "I": "150 A",
+        "B": "2.0 T",
+        "V_H": "17.9 μV = 17.9e-6 V",
+        "e": "1.6e-19 C"
+      },
+      "formula": "n = \\frac{I B}{e t V_H}",
+      "solution": [
+        "n = (150 × 2.0) / (1.6 × 10⁻¹⁹ × 1.5 × 10⁻³ × 17.9 × 10⁻⁶).",
+        "n = 300 / (4.296 × 10⁻²⁷) = 6.983 × 10²⁸ m⁻³."
+      ],
+      "answer": "6.98 × 10²⁸ m⁻³"
+    },
+    {
+      "problem": "A copper strip 3.0 cm wide and 2.0 mm thick is placed in a magnetic field 1.75 T. If a current of 150 A is set up in the strip, calculate (i) Hall voltage and (ii) Hall mobility if the number of electrons per unit volume is 8.4 × 10²⁸ m⁻³ and resistivity is 1.72 × 10⁻⁸ Ω·m. (2072 Chaitra)",
+      "given": {
+        "w": "3.0 cm",
+        "t": "2.0 mm = 2.0e-3 m",
+        "B": "1.75 T",
+        "I": "150 A",
+        "n": "8.4e28 m^-3",
+        "rho": "1.72e-8 ohm m"
+      },
+      "formula": "V_H = \\frac{I B}{n e t}, \\qquad \\mu = \\frac{1}{n e \\rho}",
+      "solution": [
+        "(i) Hall voltage: V_H = (150 × 1.75) / (8.4 × 10²⁸ × 1.6 × 10⁻¹⁹ × 2.0 × 10⁻³) = 262.5 / (2.688 × 10⁷) = 9.766 × 10⁻⁶ V = 9.77 μV.",
+        "(ii) Hall mobility: μ = 1 / (n e ρ) = 1 / (8.4 × 10²⁸ × 1.6 × 10⁻¹⁹ × 1.72 × 10⁻⁸) = 1 / 231.17 = 4.326 × 10⁻³ m²/(V·s)."
+      ],
+      "answer": "(i) 9.77 μV, (ii) 4.33 × 10⁻³ m²/(V·s)"
+    }
+  ]
+}
