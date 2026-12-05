@@ -97,7 +97,10 @@
       "title": "Electromagnetic Waves",
       "hours": 6,
       "examWeightage": "5-10 marks",
-      "topics": []
+      "topics": [
+        "emwaves-maxwell-wave-eq",
+        "emwaves-poynting-radiation"
+      ]
     },
     {
       "unit": 8,

@@ -1,0 +1,104 @@
+{
+  "id": "emwaves-poynting-radiation",
+  "unit": 7,
+  "unitTitle": "Electromagnetic Waves",
+  "title": "Poynting Vector, Intensity & Radiation Pressure",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 20 times in 2067–2083 papers",
+  "definition": "The Poynting vector S = (1/μ0)(E × B) represents the directional energy flux density (rate of electromagnetic energy transfer per unit area per unit time, in W/m²) of an electromagnetic wave, pointing in the direction of wave propagation.",
+  "diagramSpec": "Draw a rectangular volume element or flat absorbing/reflecting surface of area A perpendicular to the propagation direction x of an EM wave. Show orthogonal vectors E (along y) and B (along z), with Poynting vector S = (1/μ0)(E × B) along +x hitting the surface and exerting radiation pressure P_rad = F/A.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Work-energy rate on charges from Maxwell's equations",
+      "latex": "\\vec{J}\\cdot\\vec{E} = \\vec{E}\\cdot\\left(\\frac{1}{\\mu_0}\\nabla\\times\\vec{B} - \\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}\\right)",
+      "explain": "Ampere-Maxwell law bata J nikalera E sanga dot product line."
+    },
+    {
+      "step": 2,
+      "title": "Apply vector identity ∇·(E × B) = B·(∇×E) - E·(∇×B)",
+      "latex": "\\vec{E}\\cdot(\\nabla\\times\\vec{B}) = \\vec{B}\\cdot(\\nabla\\times\\vec{E}) - \\nabla\\cdot(\\vec{E}\\times\\vec{B}) = -\\vec{B}\\cdot\\frac{\\partial\\vec{B}}{\\partial t} - \\nabla\\cdot(\\vec{E}\\times\\vec{B})",
+      "explain": "Faraday's law ∇×E = -∂B/∂t use garera E·(∇×B) substitute garne."
+    },
+    {
+      "step": 3,
+      "title": "Poynting's Theorem (energy conservation in EM field)",
+      "latex": "-\\vec{J}\\cdot\\vec{E} = \\frac{\\partial}{\\partial t}\\left(\\frac{1}{2}\\varepsilon_0 E^2 + \\frac{B^2}{2\\mu_0}\\right) + \\nabla\\cdot\\left(\\frac{\\vec{E}\\times\\vec{B}}{\\mu_0}\\right)",
+      "explain": "Volume integral garda stored EM energy ghatne rate = Joule dissipation + outward energy flux through surface, jaha S = (E × B)/μ0 Poynting vector ho."
+    },
+    {
+      "step": 4,
+      "title": "Average intensity I ∝ E_rms² for plane EM wave",
+      "latex": "I = \\langle S \\rangle = \\frac{1}{\\mu_0}\\langle E B \\rangle = \\frac{E_0 B_0}{2\\mu_0} = \\frac{E_0^2}{2\\mu_0 c} = \\frac{E_{\\text{rms}}^2}{\\mu_0 c} \\propto E_{\\text{rms}}^2",
+      "explain": "B0 = E0/c ra E_rms = E0/√2 rakhda intensity I = E_rms²/(μ0 c) ∝ E_rms² prove huncha."
+    },
+    {
+      "step": 5,
+      "title": "Radiation pressure and force on a surface",
+      "latex": "P_{\\text{rad}} = \\frac{I}{c} \\; (\\text{perfect absorber}), \\qquad P_{\\text{rad}} = \\frac{2 I}{c} \\; (\\text{perfect reflector}), \\qquad F = P_{\\text{rad}} A",
+      "explain": "EM wave ko momentum p = U/c bhayekole absorber ma pressure I/c ra reflector ma 2I/c lagcha."
+    }
+  ],
+  "finalFormula": "\\vec{S} = \\frac{1}{\\mu_0}(\\vec{E} \\times \\vec{B}), \\qquad I = \\frac{E_0^2}{2\\mu_0 c} = \\frac{E_{\\text{rms}}^2}{\\mu_0 c}, \\qquad P_{\\text{rad}} = \\frac{I}{c} \\; (\\text{absorber})",
+  "keyPoints": [
+    "Direction of energy transfer is given by E × B, which is perpendicular to both E and B (along the wave propagation direction).",
+    "For an isotropic point source of power P at distance r: I = P / (4πr²).",
+    "Radiation pressure is I/c for complete absorption and 2I/c for complete reflection."
+  ],
+  "commonMistakes": [
+    "Forgetting the factor of 2 in I = E₀² / (2μ₀c) when given peak electric field E₀ (whereas I = E_rms² / (μ₀c) has no 2).",
+    "Using 2I/c instead of I/c when the problem specifies 'perfect absorber'."
+  ],
+  "relatedQuestions": [
+    "Define Poynting vector. Prove that S = (1/μ0)(E × B), where the symbols have their usual meanings. Also point out the direction along which electromagnetic wave transfers energy. (2080 Bhadra, 2073 Shrawan, 2072 Chaitra, 2067 Ashadh)",
+    "What is Poynting vector? Show that the intensity of electromagnetic wave in free space is proportional to square of the amplitude of electric field. (2081 Bhadra, 2068 Chaitra)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "The sun delivers about 10³ W/m² of energy to the earth's surface through electromagnetic radiation. Calculate (i) the total power incident on a roof of dimensions 8 m × 20 m, (ii) radiation pressure and (iii) force exerted on the roof, assuming roof is perfect absorber. (2082 Shrawan, 2075 Ashwin)",
+      "given": {
+        "I": "1000 W/m^2",
+        "A": "8 m * 20 m = 160 m^2",
+        "c": "3e8 m/s"
+      },
+      "formula": "P = I A, \\qquad P_{\\text{rad}} = \\frac{I}{c}, \\qquad F = P_{\\text{rad}} A",
+      "solution": [
+        "(i) Total power: P = 10³ × 160 = 1.6 × 10⁵ W = 160 kW.",
+        "(ii) Radiation pressure (perfect absorber): P_rad = I / c = 10³ / (3 × 10⁸) = 3.33 × 10⁻⁶ N/m² (Pa).",
+        "(iii) Force exerted: F = P_rad × A = 3.333 × 10⁻⁶ × 160 = 5.33 × 10⁻⁴ N."
+      ],
+      "answer": "(i) 1.6 × 10⁵ W, (ii) 3.33 × 10⁻⁶ Pa, (iii) 5.33 × 10⁻⁴ N"
+    },
+    {
+      "problem": "Sunlight just outside the earth atmosphere has an intensity of 1.4 kW/m². Calculate the maximum electric and magnetic fields for the sunlight, assuming it to be plane wave. (2081 Baishakh, 2078 Bhadra)",
+      "given": {
+        "I": "1.4 kW/m^2 = 1400 W/m^2",
+        "mu0": "4pi e-7 T m/A",
+        "c": "3e8 m/s"
+      },
+      "formula": "E_0 = \\sqrt{2 \\mu_0 c I}, \\qquad B_0 = \\frac{E_0}{c}",
+      "solution": [
+        "E₀ = √(2 × 4π × 10⁻⁷ × 3 × 10⁸ × 1400) = √(1.0556 × 10⁶) = 1027.4 V/m.",
+        "B₀ = E₀ / c = 1027.4 / (3 × 10⁸) = 3.425 × 10⁻⁶ T = 3.42 μT."
+      ],
+      "answer": "E₀ = 1027 V/m, B₀ = 3.42 μT"
+    },
+    {
+      "problem": "The maximum electric field 20 m from an isotropic point source is 1.5 V/m. Determine: (a) the maximum value of magnetic field, (b) average intensity of light, (c) power of the source. (2078 Kartik)",
+      "given": {
+        "r": "20 m",
+        "E0": "1.5 V/m",
+        "c": "3e8 m/s",
+        "mu0": "4pi e-7 T m/A"
+      },
+      "formula": "B_0 = \\frac{E_0}{c}, \\qquad I = \\frac{E_0^2}{2\\mu_0 c}, \\qquad P = 4\\pi r^2 I",
+      "solution": [
+        "(a) B₀ = 1.5 / (3 × 10⁸) = 5.0 × 10⁻⁹ T.",
+        "(b) I = (1.5)² / (2 × 4π × 10⁻⁷ × 3 × 10⁸) = 2.25 / 753.98 = 2.984 × 10⁻³ W/m².",
+        "(c) P = 4π × (20)² × 2.984 × 10⁻³ = 15.00 W."
+      ],
+      "answer": "(a) 5.0 × 10⁻⁹ T, (b) 2.98 × 10⁻³ W/m², (c) 15.0 W"
+    }
+  ]
+}

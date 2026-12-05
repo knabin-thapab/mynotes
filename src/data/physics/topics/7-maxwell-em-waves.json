@@ -1,0 +1,81 @@
+{
+  "id": "emwaves-maxwell-wave-eq",
+  "unit": 7,
+  "unitTitle": "Electromagnetic Waves",
+  "title": "Maxwell's Equations, Continuity Equation & EM Wave Propagation",
+  "type": "derivation",
+  "marksWeight": 5,
+  "frequency": "appeared 18 times in 2067–2083 papers",
+  "definition": "Maxwell's equations are four fundamental coupled partial differential (or integral) equations governing all classical electromagnetic phenomena, predicting that time-varying electric and magnetic fields propagate through space as transverse electromagnetic waves at speed c = 1/√(μ0 ε0).",
+  "diagramSpec": "Draw a 3D right-handed coordinate system (x, y, z) showing a plane electromagnetic wave propagating along +x with E = E0 sin(kx - ωt) oscillating along y-axis and B = B0 sin(kx - ωt) oscillating in phase along z-axis, perpendicular to each other and to the direction of propagation x.",
+  "derivationSteps": [
+    {
+      "step": 1,
+      "title": "Maxwell's Equations in Integral Form",
+      "latex": "\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q}{\\varepsilon_0}, \\quad \\oint \\vec{B}\\cdot d\\vec{A} = 0, \\quad \\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}, \\quad \\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)",
+      "explain": "(1) Gauss's law (E), (2) Gauss's law (B, no monopoles), (3) Faraday's law, (4) Ampere-Maxwell law."
+    },
+    {
+      "step": 2,
+      "title": "Convert Integral to Differential Form (Gauss's Divergence & Stokes' Theorems)",
+      "latex": "\\nabla\\cdot\\vec{E} = \\frac{\\rho}{\\varepsilon_0}, \\qquad \\nabla\\cdot\\vec{B} = 0, \\qquad \\nabla\\times\\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}, \\qquad \\nabla\\times\\vec{B} = \\mu_0\\left(\\vec{J} + \\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}\\right)",
+      "explain": "First dui equations ma Gauss divergence theorem (∮F·dA = ∫∇·F dV) ra last dui ma Stokes' theorem (∮F·dl = ∫(∇×F)·dA) lagayera differential form aaucha."
+    },
+    {
+      "step": 3,
+      "title": "Continuity equation (Charge Conservation Theorem)",
+      "latex": "\\nabla\\cdot(\\nabla\\times\\vec{B}) = 0 \\implies \\mu_0\\left(\\nabla\\cdot\\vec{J} + \\varepsilon_0\\frac{\\partial}{\\partial t}(\\nabla\\cdot\\vec{E})\\right) = 0 \\implies \\nabla\\cdot\\vec{J} + \\frac{\\partial\\rho}{\\partial t} = 0",
+      "explain": "Ampere-Maxwell equation ko divergence zero garda ra ∇·E = ρ/ε0 rakhda charge conservation (continuity equation) prove huncha."
+    },
+    {
+      "step": 4,
+      "title": "EM wave equation in free space (ρ = 0, J = 0) & dielectric medium",
+      "latex": "\\nabla\\times(\\nabla\\times\\vec{E}) = \\nabla(\\nabla\\cdot\\vec{E}) - \\nabla^2\\vec{E} = -\\frac{\\partial}{\\partial t}(\\nabla\\times\\vec{B}) \\implies \\nabla^2\\vec{E} = \\mu\\varepsilon\\frac{\\partial^2\\vec{E}}{\\partial t^2}, \\quad \\nabla^2\\vec{B} = \\mu\\varepsilon\\frac{\\partial^2\\vec{B}}{\\partial t^2}",
+      "explain": "Curl of Faraday's law ma Ampere-Maxwell rakhda E ra B dubai ko 3D wave equation banchha."
+    },
+    {
+      "step": 5,
+      "title": "Speed of EM wave in free space vs dielectric medium",
+      "latex": "c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} \\approx 3 \\times 10^8\\text{ m/s}, \\qquad v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}} = \\frac{c}{n} < c",
+      "explain": "Dielectric medium ma κ = εr > 1 bhayekole EM wave speed v = c/√κ < c huncha."
+    },
+    {
+      "step": 6,
+      "title": "Plane wave solution & E/B ratio",
+      "latex": "E_y = E_0\\sin(kx - \\omega t), \\quad B_z = B_0\\sin(kx - \\omega t) \\xrightarrow{\\partial E_y/\\partial x = -\\partial B_z/\\partial t} k E_0 = \\omega B_0 \\implies \\frac{E}{B} = \\frac{\\omega}{k} = c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}",
+      "explain": "Plane wave solution Faraday's law ma rakhda E/B = ω/k = c = 1/√(μ0ε0) prove huncha."
+    }
+  ],
+  "finalFormula": "\\nabla\\cdot\\vec{E} = \\frac{\\rho}{\\varepsilon_0}, \\;\\; \\nabla\\cdot\\vec{B} = 0, \\;\\; \\nabla\\times\\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}, \\;\\; \\nabla\\times\\vec{B} = \\mu_0\\vec{J} + \\mu_0\\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}, \\;\\; \\frac{E}{B} = c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}",
+  "keyPoints": [
+    "Physical significance: (1) Electric charges are sources/sinks of E; (2) Magnetic monopoles do not exist (field lines are closed loops); (3) Changing B induces E; (4) Steady currents and changing E produce B.",
+    "In free space, ρ = 0 and J = 0; in a non-conducting dielectric, ρ_free = 0, J = 0, and ε₀ → ε = κε₀, μ₀ → μ.",
+    "EM waves are transverse (E ⊥ B ⊥ direction of propagation), with E and B oscillating in phase and E/B = c."
+  ],
+  "commonMistakes": [
+    "Writing ∇ · (∇ × B) ≠ 0 when deriving the continuity equation — the divergence of a curl is identically zero.",
+    "Forgetting the minus sign in Faraday's law ∇ × E = -∂B/∂t."
+  ],
+  "relatedQuestions": [
+    "Write Maxwell's equations in integral form. Convert them into differential form. Explain the physical significance of each of them. (2083 Baishakh, 2082 Baishakh, 2080 Baishakh, 2076 Ashwin, 2072 Kartik)",
+    "Write Maxwell's equations for non-conducting medium. Find the equation of propagation of plane electromagnetic wave for E-field and B-field for such medium. Show that electromagnetic wave travels with velocity less than velocity of light in such medium. (2074 Ashwin, 2071 Shawan)",
+    "Prove that E/B = 1/√(μ0ε0) where E is electric field, B is magnetic field; μ0 and ε0 are the permeability and permittivity of free space. (2079 Bhadra)",
+    "Write Maxwell's equations in free space and dielectric medium. With the help of Maxwell's equations, derive charge conservation theorem (continuity equation). (2069 Chaitra, 2069 Ashad)"
+  ],
+  "numericalTemplates": [
+    {
+      "problem": "Verify the speed of electromagnetic waves in free space and in a non-magnetic glass dielectric of dielectric constant κ = 2.25 using μ0 = 4π × 10⁻⁷ H/m and ε0 = 8.854 × 10⁻¹² F/m.",
+      "given": {
+        "mu0": "4pi e-7 H/m",
+        "eps0": "8.854e-12 F/m",
+        "kappa": "2.25"
+      },
+      "formula": "c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}, \\qquad v = \\frac{c}{\\sqrt{\\kappa}}",
+      "solution": [
+        "c = 1 / √(4π × 10⁻⁷ × 8.854 × 10⁻¹²) = 1 / √(1.1126 × 10⁻¹⁷) = 2.998 × 10⁸ m/s.",
+        "In glass (κ = 2.25): v = c / √2.25 = 2.998 × 10⁸ / 1.5 = 1.999 × 10⁸ m/s < c."
+      ],
+      "answer": "c = 3.00 × 10⁸ m/s; v = 2.00 × 10⁸ m/s"
+    }
+  ]
+}
